@@ -71,6 +71,9 @@ flowchart LR
   market --> td["Twelve Data<br/>quotes and charts"]
   market --> fh["Finnhub<br/>table prices, earnings"]
   market --> bn["Binance<br/>crypto, when not blocked"]
+  sec ~~~ corner[" "]
+  %% the empty corner keeps GitHub's zoom buttons off the boxes
+  style corner fill:none,stroke:none
 ```
 
 **Once a day** GitHub Actions prepares what would be too slow or too costly on a visit: the Flips board and the brief.

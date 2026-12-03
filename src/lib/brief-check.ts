@@ -71,7 +71,7 @@ const SCALE: Record<string, number> = {
 
 /**
  * Dollar figures in the text with their implied precision.
- * "$40.39 million" has two decimals of a million → ±$5,000.
+ * "$40.39 million" has two decimals of a million → ±$10,000.
  * "$1,074,337" is exact → ±$1.
  */
 export function findFigures(text: string): Figure[] {
