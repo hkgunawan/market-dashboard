@@ -27,6 +27,7 @@ Once a day, a job gives the newest insider purchases to Google Gemini and asks f
 
 - **Tickers:** every ticker must come from those rows.
 - **Dollar figures:** every figure must match one row, within the rounding the sentence uses.
+- **Rankings:** a sentence with "largest" or "most" must name the ticker that really is first. Code works that out, not the model.
 - **Advice:** no recommendations and no price forecasts.
 
 If something is wrong, the job tries again, up to four times. If nothing passes, the last good brief stays up. The result is saved in the repo, so visitors never cause an LLM call.
@@ -48,6 +49,14 @@ On 3 December 2026 the page still showed the brief of 29 November. The first 80 
 | 1 | The data source did not answer | The same four tries |
 
 The bigger mistake was that nobody could see it. A job that keeps the old text and stays green looks the same as a job that works. Now the run fails when the brief is more than 3 days old, and that opens an alert.
+
+### Real numbers, wrong sentence
+
+The first brief after that fix passed every check, and it was still wrong. It said that COHR's $53 million "dwarfs every other group transaction on the dashboard", above a table that starts with BORR's $84 million. The number was real. But the prompt held only the 12 newest of the 25 rows in each table, so "the largest" was only the largest of those 12.
+
+All 16 texts that could be compared with the full table of their day had at least one wrong "largest" or "most". The evals had missed it, because they looked at the same 12 rows.
+
+Now the model gets every row, and code works out who is first. A brief is held back when a sentence says "largest" or "most" without naming that ticker. Ten real briefs, read by hand first, are the [test set](src/lib/brief-replay.test.ts) of the check itself.
 
 ## Jobs that say when they are broken
 
