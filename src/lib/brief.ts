@@ -24,6 +24,13 @@ export interface BriefFile {
   brief: Brief;
 }
 
+/** Days since the brief was written. Infinity when there is no brief. */
+export function briefAgeDays(brief: Brief | null, now: Date): number {
+  const written = Date.parse(brief?.generatedAt ?? "");
+  if (!brief?.text || Number.isNaN(written)) return Infinity;
+  return (now.getTime() - written) / 86_400_000;
+}
+
 const MODEL = "gemini-3.6-flash";
 
 /**

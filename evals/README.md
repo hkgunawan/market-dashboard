@@ -6,8 +6,9 @@ The `/insiders` page carries a daily paragraph written by an LLM (Gemini, free t
 
 | | When | What |
 |---|---|---|
-| **Grounding check** (`src/lib/brief-check.ts`) | every daily run, before publishing | Every ticker-like token must be one of the rows the model was shown. Every dollar figure must match a row value within the precision the sentence uses ("$40.39 million" → ±$10k). No buy/sell or forecast language. **If any check fails, yesterday's brief stays up.** |
+| **Grounding check** (`src/lib/brief-check.ts`) | every daily run, before publishing | Every ticker-like token must come from the rows the model was shown. Every dollar figure must match a row value within the precision the sentence uses ("$40.39 million" → ±$10k). No buy/sell or forecast language. **If any check fails, the job tries again, up to four times. If nothing passes, the last good brief stays up.** |
 | **Fixtures** (`fixtures/YYYY-MM-DD.json`) | saved by every daily run | The exact feed each brief was written from. The eval set grows by one real day at a time, with no hand-made examples. |
+| **False alarms** (`false-alarms.json`) | every test run | Real briefs that the check held back by mistake, replayed against the real rows of their day (`src/lib/brief-replay.test.ts`). |
 | **Eval** (`npm run eval`, or the *Evaluate insider brief* workflow) | on demand | Generates the brief several times per saved feed (temperature 0.3, so one sample proves little) and scores each output: complete · length · grounded · mentions the largest purchase. Results go to `results/`. |
 
 All checks are deterministic code, not a second LLM grading the first, so a result is reproducible and costs nothing.
@@ -21,8 +22,12 @@ All checks are deterministic code, not a second LLM grading the first, so a resu
 
 - **19 Nov 2026, second eval (prompt v2, same feed, 10 calls):** **5/5 returned briefs were grounded**, complete, the right length, and mentioned the largest purchase. No computed totals appeared. The other 5 calls failed at the provider (Gemini 503 "high demand", then 429 quota), not on quality. **v1 → v2: grounded 4/7 → 5/5.** That's a small sample on a single day's feed, so it's encouraging, not proof. Re-run as fixtures accumulate.
 
+- **3 Dec 2026, the check had false alarms, and the job hid them:** the page still showed the brief of 29 November. The logs of all 80 daily runs since 14 September were green, but only 48 runs had published a new brief. 26 runs hit a Gemini 503 and asked only once. 1 run could not read the feed. The other 5 briefs were held back by this check, and **all 5 were correct**: it read "Eric **L** Oliver" and "Saba Capital Management, **L.P.**" as unknown tickers. → Capitals that the rows themselves contain are accepted now, the job tries up to four times, and the run fails (and opens an alert) when the brief is more than 3 days old. All briefs published since the feeds are saved still pass, and so do the eval answers above.
+
 ## Limits (stated plainly)
 
-- The check verifies **facts**, not insight. A grounded brief can still be dull.
+- The check covers tickers and dollar figures. It does not check counts ("four insiders"), or whether a figure stands next to the right company.
+- It says nothing about insight. A grounded brief can still be dull.
 - Ticker detection is pattern-based. A new all-caps word can be a false positive, which fails safe: the brief is held back, never published wrong.
-- The eval set is small and young. Pass rates get more meaningful as fixtures accumulate.
+- An invented one-letter ticker passes if that letter is also someone's initial in the rows. Its dollar figure is still checked.
+- The eval set is small and young, and the feed barely changes at weekends: the first 13 saved days hold 8 different feeds. Pass rates get more meaningful as fixtures accumulate.

@@ -1,5 +1,7 @@
 import { describe, it, expect } from "vitest";
-import { extractText, tidy, buildPrompt, toPromptRows, looksComplete, BriefError } from "./brief";
+import {
+  extractText, tidy, buildPrompt, toPromptRows, looksComplete, briefAgeDays, BriefError,
+} from "./brief";
 import type { InsiderBuy } from "./openinsider";
 
 const row = (over: Partial<InsiderBuy> = {}): InsiderBuy => ({
@@ -93,6 +95,21 @@ describe("looksComplete", () => {
 
   it("ignores trailing whitespace", () => {
     expect(looksComplete("Ends properly.   ")).toBe(true);
+  });
+});
+
+describe("briefAgeDays", () => {
+  const brief = { text: "Three insiders bought.", generatedAt: "2026-11-29T07:30:00Z", model: "m" };
+
+  it("counts the days since the brief was written", () => {
+    expect(briefAgeDays(brief, new Date("2026-12-02T19:30:00Z"))).toBe(3.5);
+  });
+
+  it("treats a missing, empty or undated brief as infinitely old", () => {
+    const now = new Date("2026-12-02T00:00:00Z");
+    expect(briefAgeDays(null, now)).toBe(Infinity);
+    expect(briefAgeDays({ ...brief, text: "" }, now)).toBe(Infinity);
+    expect(briefAgeDays({ ...brief, generatedAt: "soon" }, now)).toBe(Infinity);
   });
 });
 

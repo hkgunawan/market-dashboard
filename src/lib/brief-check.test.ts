@@ -40,6 +40,18 @@ describe("checkBrief", () => {
     expect(r.problems).toContain("unknown ticker: NVDA");
   });
 
+  it("accepts capitals copied from a name or a job title in the rows", () => {
+    const named = [
+      row("SJT", "+$1,825,877", { insiders: "Oliver Eric L", title: "COB, 10%" }),
+      row("DXYZ", "+$3,947,084", { insiders: "Saba Capital Management, L.P.", title: "10%" }),
+    ];
+    expect(checkBrief("Eric L Oliver, the COB, led at SJT; Saba Capital Management, L.P. bought DXYZ.", named).ok).toBe(true);
+  });
+
+  it("still flags the same capitals when no row contains them", () => {
+    expect(checkBrief("Eric L Oliver led at BPRE.", rows).problems).toEqual(["unknown ticker: L"]);
+  });
+
   it("flags a dollar figure that matches no row", () => {
     const r = checkBrief("BPRE led with $52.1 million across three insiders.", rows);
     expect(r.problems).toContain("figure not in data: $52.1 million");

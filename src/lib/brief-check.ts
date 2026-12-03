@@ -6,7 +6,7 @@
 // looksComplete() catches truncation. This catches made-up content.
 //
 // Three checks, all deterministic and offline (no second LLM call):
-//   1. tickers   — every ticker-looking token must be one of the rows sent
+//   1. tickers   — every ticker-looking token must come from the rows sent
 //   2. figures   — every dollar amount must match a row's value, within the
 //                  precision the sentence itself uses ("$40.39 million" ≈ ±$10k)
 //   3. advice    — no buy/sell recommendations or price forecasts
@@ -37,6 +37,19 @@ const NOT_TICKERS = new Set([
 export function findTickers(text: string): string[] {
   const found = text.match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g) ?? [];
   return [...new Set(found)].filter((t) => !NOT_TICKERS.has(t));
+}
+
+/**
+ * Capitals the rows themselves contain: a middle initial ("Oliver Eric L"), a
+ * company form ("Saba Capital Management, L.P."), a job title ("COB"). They look
+ * like tickers, but the model copied them, it didn't make them up.
+ *
+ * Without this the check held back five correct briefs in November 2026
+ * (evals/false-alarms.json). The price: an invented one-letter ticker passes if
+ * that letter is also someone's initial. Its dollar figure is still checked.
+ */
+function copiedCapitals(rows: InsiderBuy[]): string[] {
+  return rows.flatMap((r) => findTickers(`${r.company} ${r.insiders} ${r.title}`));
 }
 
 /** "+$4,941,950" → 4941950. Returns null when the cell isn't a dollar value. */
@@ -98,7 +111,7 @@ const ADVICE = [
 export function checkBrief(text: string, rows: InsiderBuy[]): CheckResult {
   const problems: string[] = [];
 
-  const known = new Set(rows.map((r) => r.ticker.toUpperCase()));
+  const known = new Set([...rows.map((r) => r.ticker.toUpperCase()), ...copiedCapitals(rows)]);
   for (const t of findTickers(text)) {
     if (!known.has(t)) problems.push(`unknown ticker: ${t}`);
   }

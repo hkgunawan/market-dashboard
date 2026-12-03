@@ -11,6 +11,7 @@
     "test:watch": "vitest",
     "scan": "tsx scripts/scan-signals.ts",
     "brief": "tsx scripts/write-brief.ts",
+    "brief:age": "tsx scripts/check-brief-age.ts",
     "eval": "tsx scripts/eval-brief.ts"
   },
   "dependencies": {

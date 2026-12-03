@@ -9,8 +9,9 @@ import { writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { getInsiderReport } from "../src/lib/openinsider";
-import { writeBrief, looksComplete, shownRows, type BriefFile } from "../src/lib/brief";
+import { writeBrief, looksComplete, shownRows, type Brief, type BriefFile } from "../src/lib/brief";
 import { checkBrief } from "../src/lib/brief-check";
+import { retry } from "../src/lib/retry";
 import { saveSnapshot } from "./lib/snapshot";
 
 const KEY = process.env.GEMINI_API_KEY;
@@ -27,17 +28,23 @@ const OUT = join(ROOT, "src/data/brief.json");
 // written from three rows reads worse than no brief at all.
 const MIN_ROWS = 6;
 
+// The free tier is often overloaded (503), the feed sometimes drops a connection,
+// and the model samples, so a brief that fails a check can pass next time. Asking
+// only once lost 27 of the first 80 days: 26 times a 503, once the feed.
+const RETRY_WAITS_MS = [60_000, 5 * 60_000, 15 * 60_000];
+
 function keepExisting(why: string): never {
   console.error(`\n${why}`);
   if (existsSync(OUT)) {
     console.error("src/data/brief.json is untouched; the page keeps the last good brief.\n");
-    process.exit(0); // not a failure — yesterday's brief is still valid
+    process.exit(0); // one bad day is not a failure; check-brief-age.ts catches many in a row
   }
   console.error("No existing brief to fall back on; the page will render without one.\n");
   process.exit(0);
 }
 
-async function main() {
+/** One complete try: read the feed, write the brief, check it. Throws if it can't be published. */
+async function attempt(): Promise<Brief> {
   const report = await getInsiderReport();
   const rows = report.clusterBuys.length + report.bigBuys.length;
   console.log(`feed: ${report.clusterBuys.length} cluster, ${report.bigBuys.length} notable`);
@@ -47,21 +54,25 @@ async function main() {
   // hand-made examples, and the set grows by one day at a time.
   saveSnapshot(report);
 
-  if (rows < MIN_ROWS) keepExisting(`Only ${rows} rows — too thin to summarise.`);
+  if (rows < MIN_ROWS) throw new Error(`only ${rows} rows, too thin to summarise`);
 
   const brief = await writeBrief(report.clusterBuys, report.bigBuys, KEY!);
   console.log(`\n${brief.text}\n`);
 
   // A truncated or degenerate generation must never replace a good brief.
-  if (brief.text.length < 80) keepExisting(`Generated text is only ${brief.text.length} chars.`);
-  if (!looksComplete(brief.text)) keepExisting("Generated text ends mid-sentence (truncated).");
+  if (brief.text.length < 80) throw new Error(`the text is only ${brief.text.length} characters`);
+  if (!looksComplete(brief.text)) throw new Error("the text ends mid-sentence (truncated)");
 
   // A brief that names a ticker or figure not in the data is worse than a
   // stale one: it's wrong in a way readers can't see.
   const check = checkBrief(brief.text, shownRows(report.clusterBuys, report.bigBuys));
-  if (!check.ok) keepExisting(`Grounding check failed:\n  - ${check.problems.join("\n  - ")}`);
+  if (!check.ok) throw new Error(`grounding check\n  - ${check.problems.join("\n  - ")}`);
 
-  const file: BriefFile = { brief };
+  return brief;
+}
+
+async function main() {
+  const file: BriefFile = { brief: await retry(attempt, RETRY_WAITS_MS) };
   writeFileSync(OUT, `${JSON.stringify(file, null, 2)}\n`);
   console.log(`wrote ${OUT}`);
 }
@@ -69,5 +80,5 @@ async function main() {
 main().catch((err) => {
   // Never fail the pipeline over the brief: it's an enhancement, and the
   // insider tables are the actual product. A stale paragraph beats a red build.
-  keepExisting(`Brief generation failed: ${(err as Error).message}`);
+  keepExisting(`No publishable brief today. Last reason: ${(err as Error).message}`);
 });
