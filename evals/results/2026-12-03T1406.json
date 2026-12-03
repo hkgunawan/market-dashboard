@@ -1,0 +1,75 @@
+{
+  "ranAt": "2026-12-03T14:13:53.644Z",
+  "prompt": "v3",
+  "summary": {
+    "calls": 5,
+    "failedCalls": 4,
+    "samples": 1,
+    "complete": 1,
+    "length": 1,
+    "grounded": 1,
+    "ranked": 1,
+    "mentionsTop": 1,
+    "passedAllGates": 1
+  },
+  "scores": [
+    {
+      "fixture": "2026-12-03.json",
+      "complete": true,
+      "length": true,
+      "grounded": true,
+      "ranked": true,
+      "mentionsTop": true,
+      "problems": [],
+      "text": "Closed-End Funds stand out as a recurring industry across today's activity, appearing repeatedly through cluster buys in GAM, OTF, SCM, and BPRE. BORR recorded the largest cluster total at $84.0 million, placing it ahead of COHR at $53.3 million, while GNL saw the most insiders buy into a single company, with eight individuals purchasing $701,270 worth of stock. Among single buyers, Clearlake Private Markets Fund (LAKEX) logged the largest individual purchase at $9.9 million, followed closely by Stride (LRN) at $9.7 million."
+    },
+    {
+      "fixture": "2026-12-02.json",
+      "complete": false,
+      "length": false,
+      "grounded": false,
+      "ranked": false,
+      "mentionsTop": false,
+      "problems": [
+        "call failed: fetch failed"
+      ],
+      "text": ""
+    },
+    {
+      "fixture": "2026-12-01.json",
+      "complete": false,
+      "length": false,
+      "grounded": false,
+      "ranked": false,
+      "mentionsTop": false,
+      "problems": [
+        "call failed: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      ],
+      "text": ""
+    },
+    {
+      "fixture": "2026-11-30.json",
+      "complete": false,
+      "length": false,
+      "grounded": false,
+      "ranked": false,
+      "mentionsTop": false,
+      "problems": [
+        "call failed: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      ],
+      "text": ""
+    },
+    {
+      "fixture": "2026-11-27.json",
+      "complete": false,
+      "length": false,
+      "grounded": false,
+      "ranked": false,
+      "mentionsTop": false,
+      "problems": [
+        "call failed: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      ],
+      "text": ""
+    }
+  ]
+}
