@@ -5,15 +5,18 @@
 // with a ticker that wasn't in the feed or a dollar figure that doesn't exist.
 // looksComplete() catches truncation. This catches made-up content.
 //
-// Three checks, all deterministic and offline (no second LLM call):
+// Four checks, all deterministic and offline (no second LLM call):
 //   1. tickers   — every ticker-looking token must come from the rows sent
 //   2. figures   — every dollar amount must match a row's value, within the
 //                  precision the sentence itself uses ("$40.39 million" ≈ ±$10k)
-//   3. advice    — no buy/sell recommendations or price forecasts
+//   3. rankings  — a sentence that says "largest" or "most" must name the ticker
+//                  that really is first
+//   4. advice    — no buy/sell recommendations or price forecasts
 //
-// Used in two places: write-brief.ts (a failed check keeps yesterday's brief)
-// and the eval script (pass rate across saved real feeds).
+// Used in two places: write-brief.ts (a brief that fails is never published) and
+// the eval script (pass rate across saved real feeds).
 
+import { parseValue, rankFeed, type Feed, type Ranking } from "./insider-ranking";
 import type { InsiderBuy } from "./openinsider";
 
 export interface CheckResult {
@@ -44,18 +47,13 @@ export function findTickers(text: string): string[] {
  * company form ("Saba Capital Management, L.P."), a job title ("COB"). They look
  * like tickers, but the model copied them, it didn't make them up.
  *
- * Without this the check held back five correct briefs in November 2026
- * (evals/false-alarms.json). The price: an invented one-letter ticker passes if
- * that letter is also someone's initial. Its dollar figure is still checked.
+ * Without this the check held back five briefs in November 2026 for a ticker that
+ * wasn't one (evals/real-briefs.json). The price: an invented one-letter ticker
+ * passes if that letter is also someone's initial. Its dollar figure is still
+ * checked.
  */
 function copiedCapitals(rows: InsiderBuy[]): string[] {
   return rows.flatMap((r) => findTickers(`${r.company} ${r.insiders} ${r.title}`));
-}
-
-/** "+$4,941,950" → 4941950. Returns null when the cell isn't a dollar value. */
-export function parseValue(cell: string): number | null {
-  const n = Number(cell.replace(/[^0-9.]/g, ""));
-  return cell.includes("$") && Number.isFinite(n) && n > 0 ? n : null;
 }
 
 export interface Figure {
@@ -92,6 +90,78 @@ export function findFigures(text: string): Figure[] {
   return out;
 }
 
+// Words that claim a place in a ranking. "Led by" and "dominates" are left out on
+// purpose: real briefs use them for themes and for parts of a table ("Saba's
+// filings, led by $4.4 million in DXYZ"), so they would hold back good text.
+const RANK = new RegExp(
+  [
+    String.raw`\b(?:(?:next|second)[- ])?(?:largest|biggest|highest|greatest|broadest|widest|table-topping)\b`,
+    String.raw`\bmost(?= (?:\w+ )?(?:insiders|buyers|participants)\b)`,
+    String.raw`\b(?:dwarf\w* )?(?:(?:every|all|any) other|the rest)\b`,
+    String.raw`\bdwarf\w*`,
+    String.raw`\bpeak(?:s|ed)\b`,
+  ].join("|"),
+  "gi",
+);
+
+// What is being ranked stands right after the ranking word: "largest overall
+// cluster buy | at $15 million". The first of these subjects decides.
+const CLAUSE_END = /[,;:—–(]| (?:at|with|across|from|by|in|on|among|for|as|where|which|that|while|and|came|was|is)\b/;
+const SUBJECTS: [keyof Ranking, RegExp][] = [
+  ["buyers", /\b(?:insiders?|buyers?|participa\w+|breadth|consensus|count|group of \w+ (?:insiders|buyers))\b/i],
+  ["single", /\bindividual(?! (?:insiders|buyers))\b|\b(?:single|solo|standalone)[- ](?:insider|purchase|transaction|trade|filing|buy|commitment)\b/i],
+  ["group", /\b(?:cluster|group\w*|totals?|volume)\b/i],
+];
+
+/** Split into sentences, but not after "Corp." or an initial. */
+export function sentences(text: string): string[] {
+  return text.split(/(?<=(?<!\b(?:Inc|Corp|Co|Ltd|Bros|Jr|Sr|Dr|Mr|Ms|St|[A-Z]))[.!?])\s+(?=[A-Z$"“])/);
+}
+
+/** Which rankings can a claim mean? `after` is the text behind the ranking word. */
+function claimKinds(word: string, after: string): (keyof Ranking)[] {
+  if (/^(?:broadest|widest|most)$/i.test(word)) return ["buyers"];
+  const subject = after.split(CLAUSE_END)[0];
+  let first: { kind: keyof Ranking; at: number } | null = null;
+  for (const [kind, re] of SUBJECTS) {
+    const at = subject.search(re);
+    if (at >= 0 && (!first || at < first.at)) first = { kind, at };
+  }
+  if (first) return [first.kind];
+  // "The largest commitment" is about dollars. "Every other name" can mean anything.
+  return /largest|biggest/i.test(word) ? ["group", "single"] : ["group", "buyers", "single"];
+}
+
+/**
+ * A sentence that claims a ranking must name the ticker that really is first (for
+ * "next largest": first or second).
+ *
+ * Why this exists: every figure in a brief can be real while the sentence is wrong.
+ * Until 3 December 2026 the model saw only the 12 newest rows of each table. It
+ * wrote that COHR's $53 million "dwarfs every other group transaction on the
+ * dashboard", above a table that starts with BORR's $84 million.
+ *
+ * The price: a true claim about a part of the table ("the largest outside of
+ * funds") is held back too, because code can't confirm it. The prompt forbids them.
+ */
+export function checkRankings(text: string, ranking: Ranking): string[] {
+  const problems = new Set<string>();
+  for (const sentence of sentences(text)) {
+    for (const m of sentence.matchAll(RANK)) {
+      const after = sentence.slice(m.index + m[0].length);
+      const depth = /^(?:next|second)/i.test(m[0]) ? 2 : 1;
+      const first = claimKinds(m[0], after)
+        .flatMap((kind) => ranking[kind].slice(0, depth))
+        .flatMap((place) => place.tickers);
+      const named = first.some((ticker) => new RegExp(`\\b${ticker.replace(/\W/g, "\\$&")}\\b`).test(sentence));
+      if (named) continue;
+      const phrase = `${m[0]}${after.split(CLAUSE_END)[0]}`.replace(/[.!?]$/, "");
+      problems.add(`ranking not confirmed: "${phrase}" (first is ${[...new Set(first)].slice(0, 4).join(" or ") || "nobody"})`);
+    }
+  }
+  return [...problems];
+}
+
 // Phrases that turn a description into a recommendation or a forecast.
 // Plain "buy"/"bought" is NOT here: the whole feed is insider buys.
 const ADVICE = [
@@ -103,13 +173,10 @@ const ADVICE = [
   /\bguarantee[ds]?\b/i,
 ];
 
-/**
- * Validate a brief against the exact rows the model was shown.
- * Pass the same sliced rows that went into the prompt, not the whole feed:
- * a ticker from row 40 can only appear if the model invented it.
- */
-export function checkBrief(text: string, rows: InsiderBuy[]): CheckResult {
+/** Validate a brief against the feed it was written from. */
+export function checkBrief(text: string, feed: Feed): CheckResult {
   const problems: string[] = [];
+  const rows = [...feed.clusterBuys, ...feed.bigBuys];
 
   const known = new Set([...rows.map((r) => r.ticker.toUpperCase()), ...copiedCapitals(rows)]);
   for (const t of findTickers(text)) {
@@ -121,6 +188,8 @@ export function checkBrief(text: string, rows: InsiderBuy[]): CheckResult {
     const match = values.some((v) => Math.abs(v - f.amount) <= f.tolerance);
     if (!match) problems.push(`figure not in data: ${f.raw}`);
   }
+
+  problems.push(...checkRankings(text, rankFeed(feed)));
 
   for (const re of ADVICE) {
     const hit = text.match(re);

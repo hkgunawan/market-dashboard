@@ -9,7 +9,7 @@ import { writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { getInsiderReport } from "../src/lib/openinsider";
-import { writeBrief, looksComplete, shownRows, type Brief, type BriefFile } from "../src/lib/brief";
+import { writeBrief, looksComplete, type Brief, type BriefFile } from "../src/lib/brief";
 import { checkBrief } from "../src/lib/brief-check";
 import { retry } from "../src/lib/retry";
 import { saveSnapshot } from "./lib/snapshot";
@@ -56,16 +56,16 @@ async function attempt(): Promise<Brief> {
 
   if (rows < MIN_ROWS) throw new Error(`only ${rows} rows, too thin to summarise`);
 
-  const brief = await writeBrief(report.clusterBuys, report.bigBuys, KEY!);
+  const brief = await writeBrief(report, KEY!);
   console.log(`\n${brief.text}\n`);
 
   // A truncated or degenerate generation must never replace a good brief.
   if (brief.text.length < 80) throw new Error(`the text is only ${brief.text.length} characters`);
   if (!looksComplete(brief.text)) throw new Error("the text ends mid-sentence (truncated)");
 
-  // A brief that names a ticker or figure not in the data is worse than a
-  // stale one: it's wrong in a way readers can't see.
-  const check = checkBrief(brief.text, shownRows(report.clusterBuys, report.bigBuys));
+  // A brief with a ticker, figure or ranking that the data doesn't support is
+  // worse than a stale one: it's wrong in a way readers can't see.
+  const check = checkBrief(brief.text, report);
   if (!check.ok) throw new Error(`grounding check\n  - ${check.problems.join("\n  - ")}`);
 
   return brief;

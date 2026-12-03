@@ -1,40 +1,46 @@
 import { readFileSync } from "node:fs";
 import { describe, it, expect } from "vitest";
 import { checkBrief } from "./brief-check";
-import { shownRows } from "./brief";
 import type { InsiderReport } from "./openinsider";
 
-// Replays real briefs against the real rows they were written from. In November
-// 2026 the daily job held back these five, and all five were correct: the check
-// read "Eric L Oliver" as the ticker L and "Saba Capital Management, L.P." as L.P.
+// Ten real briefs of November 2026, replayed against the real tables of their day.
+// They are the test set of the checker itself: what it must find in each one was
+// first worked out by hand.
+//
+// Five went live. Five were held back, but for the wrong reason: the check read
+// "Eric L Oliver" as the ticker L and "Saba Capital Management, L.P." as L.P.
+// All ten have a "largest" or "most" that is wrong for the whole table, because
+// the model saw only the 12 newest rows of each.
 
-interface FalseAlarm {
+interface RealBrief {
   day: string;
-  saidToBeWrong: string[];
+  published: boolean;
+  /** What the check said at the time. */
+  heldBackFor?: string[];
+  /** What it must say now, and nothing else. */
+  expected: string[];
   text: string;
 }
 
 const evals = new URL("../../evals/", import.meta.url);
 const read = <T>(path: string) => JSON.parse(readFileSync(new URL(path, evals), "utf8")) as T;
 
-const alarms = read<FalseAlarm[]>("false-alarms.json");
-const rowsOf = (day: string) => {
-  const { clusterBuys, bigBuys } = read<InsiderReport>(`fixtures/${day}.json`);
-  return shownRows(clusterBuys, bigBuys);
-};
+const briefs = read<RealBrief[]>("real-briefs.json");
+const feedOf = (day: string) => read<InsiderReport>(`fixtures/${day}.json`);
 
-describe("briefs that were wrongly held back", () => {
-  it.each(alarms)("$day passes now ($saidToBeWrong)", ({ day, text }) => {
-    expect(checkBrief(text, rowsOf(day))).toEqual({ ok: true, problems: [] });
+describe("real briefs", () => {
+  it.each(briefs)("$day: finds the wrong rankings and raises no false alarm", ({ day, text, expected }) => {
+    expect(checkBrief(text, feedOf(day)).problems).toEqual(expected);
   });
 
-  it.each(alarms)("$day still fails with a ticker that is not in its rows", ({ day, text }) => {
-    const { problems } = checkBrief(`${text} NVDA drew three insiders.`, rowsOf(day));
-    expect(problems).toEqual(["unknown ticker: NVDA"]);
+  it.each(briefs)("$day: still finds a ticker that is not in its rows", ({ day, text }) => {
+    const { problems } = checkBrief(`${text} NVDA drew three insiders.`, feedOf(day));
+    expect(problems).toContain("unknown ticker: NVDA");
   });
 
-  it.each(alarms)("$day still fails when one figure is changed", ({ day, text }) => {
+  it.each(briefs)("$day: still finds a figure that was changed", ({ day, text }) => {
     const wrong = text.replace(/\$\d/, (m) => (m === "$9" ? "$8" : "$9"));
-    expect(checkBrief(wrong, rowsOf(day)).ok).toBe(false);
+    const { problems } = checkBrief(wrong, feedOf(day));
+    expect(problems.filter((p) => p.startsWith("figure not in data"))).toHaveLength(1);
   });
 });

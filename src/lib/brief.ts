@@ -9,6 +9,7 @@
 // src/data/brief.json, so page views cost zero LLM calls and the free-tier
 // quota can never be exhausted by traffic.
 
+import { rankFeed, type Feed, type Place } from "./insider-ranking";
 import type { InsiderBuy } from "./openinsider";
 
 export interface Brief {
@@ -40,8 +41,11 @@ const MODEL = "gemini-3.6-flash";
  *   v2 — quote figures exactly, never add rows together (eval, 19 Nov 2026:
  *        3 of 7 samples wrote "$19.8 million", a total of two rows the model
  *        computed itself; LLM arithmetic isn't trustworthy on a finance page)
+ *   v3 — every row the page shows, not the 12 newest of each table, and the
+ *        ranking is worked out in code (3 Dec 2026: "the largest" was often only
+ *        the largest of those 12)
  */
-export const PROMPT_VERSION = "v2";
+export const PROMPT_VERSION = "v3";
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 
 // Hard ceiling on the reply. The prompt asks for ~90 words (~130 tokens), but
@@ -50,50 +54,52 @@ const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODE
 // headroom is for that thinking, not for a longer brief.
 const MAX_OUTPUT_TOKENS = 4000;
 
-// The feed is long and most of it is noise for summarising purposes. Sending
-// the top slice keeps the prompt small (cost, latency) and focuses the model on
-// what actually carries signal.
-const CLUSTER_ROWS = 12;
-const BIG_ROWS = 12;
-
-/**
- * The exact rows the model is shown. The grounding check validates against
- * these, not the whole feed: anything outside them can only be invented.
- */
-export function shownRows(clusterBuys: InsiderBuy[], bigBuys: InsiderBuy[]): InsiderBuy[] {
-  return [...clusterBuys.slice(0, CLUSTER_ROWS), ...bigBuys.slice(0, BIG_ROWS)];
-}
-
 /**
  * Compact the feed into the few fields the model needs.
  * Sending whole objects wastes tokens on keys the brief will never mention.
  */
-export function toPromptRows(rows: InsiderBuy[], limit: number): string {
+export function toPromptRows(rows: InsiderBuy[]): string {
   return rows
-    .slice(0, limit)
-    .map((r) => [r.ticker, r.company, r.insiders, r.title, r.value].join(" | "))
+    .map((r) => [r.ticker, r.company, r.insiders, r.title, r.value.replace(/^\+/, "")].join(" | "))
     .join("\n");
 }
 
-export function buildPrompt(clusterBuys: InsiderBuy[], bigBuys: InsiderBuy[]): string {
+/** First three places of a ranking. A wide tie ("3 insiders" at nine firms) says nothing, so it is left out. */
+function topPlaces(places: Place[], show: (value: number) => string): string {
+  return places
+    .slice(0, 3)
+    .filter((p, i) => i === 0 || p.tickers.length <= 4)
+    .map((p) => `${p.tickers.join(", ")} (${show(p.value)})`)
+    .join("; ");
+}
+
+/** The model gets every row the page shows: "the largest" must be the largest of the whole table. */
+export function buildPrompt(feed: Feed): string {
+  const ranking = rankFeed(feed);
+  const dollars = (n: number) => `$${n.toLocaleString("en-US")}`;
   // Task first, constraints last. An earlier version led with a block of
   // prohibitions and the model echoed the rules back instead of writing.
   return `Below is today's SEC Form 4 insider-purchase data from a market dashboard.
 
 CLUSTER BUYS — multiple insiders bought the same stock
 ticker | company | insider count | industry | total value
-${toPromptRows(clusterBuys, CLUSTER_ROWS)}
+${toPromptRows(feed.clusterBuys)}
 
 NOTABLE INDIVIDUAL PURCHASES
 ticker | company | who bought | role | total value
-${toPromptRows(bigBuys, BIG_ROWS)}
+${toPromptRows(feed.bigBuys)}
+
+RANKING — already worked out from all the rows above
+largest cluster totals: ${topPlaces(ranking.group, dollars)}
+most insiders in one stock: ${topPlaces(ranking.buyers, (n) => `${n} insiders`)}
+largest individual purchases: ${topPlaces(ranking.single, dollars)}
 
 Write one paragraph of 2-3 sentences (roughly 90 words) describing what stands out, naming specific tickers and dollar figures from the rows above. Point out things a reader would miss while scanning the tables: an industry several names share, one company where an unusual number of insiders bought, or a purchase far larger than the rest.
 
 Example of the tone and shape wanted:
-"Pharmaceutical names dominate this week's cluster activity, with CYBN, RLMD and QNRX all drawing multiple independent buyers. The largest single commitment came from LILA at $47.8 million across six insiders, roughly double the next biggest. ANGX stands out for size relative to existing holdings, where three insiders grew their stake by 314%."
+"Pharmaceutical names keep coming back in this week's cluster buys, with CYBN, RLMD and QNRX all drawing several independent buyers. LILA has the largest cluster total at $47.8 million across six insiders, ahead of QNRX at $21.3 million, while ANGX drew the most insiders, with nine."
 
-Describe only what the rows show — no motives, forecasts, or buy/sell language. Quote every dollar figure exactly as it appears in a single row (you may shorten it, e.g. $18.73 million); never add rows together or compute totals of your own. Return the paragraph alone, with no heading, label, or markdown.`;
+Describe only what the rows show — no motives, forecasts, or buy/sell language. Quote every dollar figure exactly as it appears in a single row (you may shorten it, e.g. $18.73 million); never add rows together or compute totals of your own. Call something the largest, highest, broadest or most only if it is first in the RANKING, name its ticker in the same sentence, and never rank inside a smaller group (no "largest outside of funds"). Return the paragraph alone, with no heading, label, or markdown.`;
 }
 
 /** Thrown when the API responds but the payload isn't usable. */
@@ -148,16 +154,12 @@ export function tidy(text: string): string {
     .trim();
 }
 
-export async function writeBrief(
-  clusterBuys: InsiderBuy[],
-  bigBuys: InsiderBuy[],
-  apiKey: string,
-): Promise<Brief> {
+export async function writeBrief(feed: Feed, apiKey: string): Promise<Brief> {
   const res = await fetch(`${ENDPOINT}?key=${encodeURIComponent(apiKey)}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
-      contents: [{ parts: [{ text: buildPrompt(clusterBuys, bigBuys) }] }],
+      contents: [{ parts: [{ text: buildPrompt(feed) }] }],
       generationConfig: {
         // Low but not zero: deterministic enough to be reproducible, varied
         // enough that consecutive days don't read identically.

@@ -3,7 +3,10 @@
 // For each feed it generates the brief several times (the model samples at
 // temperature 0.3, so one run proves little) and scores every output on the
 // same checks the daily job enforces, plus one quality check the job doesn't:
-// does the brief mention the single largest purchase it was shown?
+// does the brief mention the single largest purchase on the page?
+//
+// "Grounded" (tickers, figures, advice) and "ranked" ("largest", "most") are
+// counted apart, so results from before the ranking check stay comparable.
 //
 //   GEMINI_API_KEY=xxxx npm run eval            # ~15 calls, free tier
 //   GEMINI_API_KEY=xxxx npm run eval -- --calls 30
@@ -12,9 +15,9 @@
 // prompt change can be compared before vs after with real numbers.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { writeBrief, looksComplete, shownRows, PROMPT_VERSION } from "../src/lib/brief";
-import { checkBrief, parseValue } from "../src/lib/brief-check";
-import type { InsiderBuy } from "../src/lib/openinsider";
+import { writeBrief, looksComplete, PROMPT_VERSION } from "../src/lib/brief";
+import { checkBrief } from "../src/lib/brief-check";
+import { rankFeed, type Feed } from "../src/lib/insider-ranking";
 import { FIXTURES, loadSnapshots } from "./lib/snapshot";
 
 const KEY = process.env.GEMINI_API_KEY;
@@ -32,18 +35,17 @@ interface Score {
   complete: boolean;
   length: boolean;
   grounded: boolean;
+  ranked: boolean;
   mentionsTop: boolean;
   problems: string[];
   text: string;
 }
 
-function topTicker(rows: InsiderBuy[]): string | null {
-  let best: { t: string; v: number } | null = null;
-  for (const r of rows) {
-    const v = parseValue(r.value);
-    if (v !== null && (!best || v > best.v)) best = { t: r.ticker.toUpperCase(), v };
-  }
-  return best?.t ?? null;
+/** The ticker with the largest dollar value in either table. */
+function topTicker(feed: Feed): string | null {
+  const { group, single } = rankFeed(feed);
+  const [best] = [group[0], single[0]].filter(Boolean).sort((a, b) => b.value - a.value);
+  return best?.tickers[0] ?? null;
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -51,21 +53,28 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 // The free tier returns 503 "overloaded" and drops connections at busy times
 // (3 of 10 calls on the first run). One retry after a pause separates a
 // transient outage from a real failure without burning the quota.
-async function generate(report: { clusterBuys: InsiderBuy[]; bigBuys: InsiderBuy[] }) {
+async function generate(feed: Feed) {
   try {
-    return await writeBrief(report.clusterBuys, report.bigBuys, KEY!);
+    return await writeBrief(feed, KEY!);
   } catch (err) {
     const msg = (err as Error).message;
     if (!/503|fetch failed|ECONNRESET|timeout/i.test(msg)) throw err;
     console.log(`    transient (${msg.slice(0, 40)}), retrying once in 15s`);
     await sleep(15_000);
-    return writeBrief(report.clusterBuys, report.bigBuys, KEY!);
+    return writeBrief(feed, KEY!);
   }
 }
 
 async function main() {
-  // Most recent feeds first: they reflect the current data shape.
-  const fixtures = loadSnapshots().reverse();
+  // Most recent feeds first: they reflect the current data shape. The tables stand
+  // still at weekends, so a day with the same rows as a newer one is left out.
+  const seen = new Set<string>();
+  const fixtures = loadSnapshots().reverse().filter(({ report }) => {
+    const rows = JSON.stringify([report.clusterBuys, report.bigBuys]);
+    if (seen.has(rows)) return false;
+    seen.add(rows);
+    return true;
+  });
   if (fixtures.length === 0) {
     console.error(`No fixtures in ${FIXTURES}. They are saved by each \`npm run brief\`.`);
     process.exit(1);
@@ -77,18 +86,19 @@ async function main() {
 
   const scores: Score[] = [];
   for (const { name, report } of use) {
-    const rows = shownRows(report.clusterBuys, report.bigBuys);
-    const top = topTicker(rows);
+    const top = topTicker(report);
     for (let i = 0; i < perFixture; i++) {
       if (scores.length > 0) await sleep(GAP_MS);
       try {
         const { text } = await generate(report);
-        const check = checkBrief(text, rows);
+        const check = checkBrief(text, report);
+        const isRanking = (problem: string) => problem.startsWith("ranking");
         scores.push({
           fixture: name,
           complete: looksComplete(text),
           length: text.length >= 80 && text.length <= 900,
-          grounded: check.ok,
+          grounded: check.problems.every(isRanking),
+          ranked: !check.problems.some(isRanking),
           mentionsTop: top !== null && text.toUpperCase().includes(top),
           problems: check.problems,
           text,
@@ -96,7 +106,7 @@ async function main() {
       } catch (err) {
         // A failed call is a failed sample, not a crashed eval.
         scores.push({
-          fixture: name, complete: false, length: false, grounded: false, mentionsTop: false,
+          fixture: name, complete: false, length: false, grounded: false, ranked: false, mentionsTop: false,
           problems: [`call failed: ${(err as Error).message}`], text: "",
         });
       }
@@ -104,11 +114,11 @@ async function main() {
       const mark = (b: boolean) => (b ? "✓" : "✗");
       console.log(
         `${name} #${i + 1}  complete ${mark(s.complete)}  length ${mark(s.length)}  ` +
-          `grounded ${mark(s.grounded)}  top ${mark(s.mentionsTop)}` +
+          `grounded ${mark(s.grounded)}  ranked ${mark(s.ranked)}  top ${mark(s.mentionsTop)}` +
           (s.problems.length ? `\n    ${s.problems.join("\n    ")}` : "") +
-          // Print the text of a grounding failure: the problem list says
-          // *what* was wrong, the sentence shows *why* the model did it.
-          (!s.grounded && s.text ? `\n    text: ${s.text}` : ""),
+          // Print the text of a failure: the problem list says *what* was
+          // wrong, the sentence shows *why* the model did it.
+          (!(s.grounded && s.ranked) && s.text ? `\n    text: ${s.text}` : ""),
       );
       // Save after every sample, so a timeout or cancel keeps what was learned.
       save(scores);
@@ -129,7 +139,7 @@ function save(all: Score[], final = false) {
   const failedCalls = all.length - scores.length;
   const n = scores.length;
   const rate = (k: keyof Score) => scores.filter((s) => s[k] === true).length;
-  const passAll = scores.filter((s) => s.complete && s.length && s.grounded).length;
+  const passAll = scores.filter((s) => s.complete && s.length && s.grounded && s.ranked).length;
   const summary = {
     calls: all.length,
     failedCalls,
@@ -137,6 +147,7 @@ function save(all: Score[], final = false) {
     complete: rate("complete"),
     length: rate("length"),
     grounded: rate("grounded"),
+    ranked: rate("ranked"),
     mentionsTop: rate("mentionsTop"),
     passedAllGates: passAll,
   };
@@ -153,8 +164,9 @@ function save(all: Score[], final = false) {
   console.log(`complete      ${summary.complete}/${n}`);
   console.log(`length        ${summary.length}/${n}`);
   console.log(`grounded      ${summary.grounded}/${n}`);
+  console.log(`ranked        ${summary.ranked}/${n}`);
   console.log(`mentions top  ${summary.mentionsTop}/${n}`);
-  console.log(`would publish ${passAll}/${n}  (complete + length + grounded)`);
+  console.log(`would publish ${passAll}/${n}  (complete + length + grounded + ranked)`);
   console.log(`\nsaved ${RESULT_FILE}`);
 }
 

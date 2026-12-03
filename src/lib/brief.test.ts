@@ -115,27 +115,52 @@ describe("briefAgeDays", () => {
 
 describe("toPromptRows", () => {
   it("sends only the fields the brief can mention, to keep the prompt small", () => {
-    expect(toPromptRows([row()], 5)).toBe(
-      "CYBN | Cybin Inc. | 2 insiders | Pharmaceutical Preparations | +$4,941,950",
+    expect(toPromptRows([row()])).toBe(
+      "CYBN | Cybin Inc. | 2 insiders | Pharmaceutical Preparations | $4,941,950",
     );
   });
 
-  it("caps the row count", () => {
-    const rows = Array.from({ length: 30 }, (_, i) => row({ ticker: `T${i}` }));
-    expect(toPromptRows(rows, 12).split("\n")).toHaveLength(12);
-  });
-
   it("handles an empty feed without producing a stray newline", () => {
-    expect(toPromptRows([], 12)).toBe("");
+    expect(toPromptRows([])).toBe("");
   });
 });
 
 describe("buildPrompt", () => {
-  const prompt = buildPrompt([row()], [row({ ticker: "GME", company: "Gamestop Corp." })]);
+  const prompt = buildPrompt({
+    clusterBuys: [row()],
+    bigBuys: [row({ ticker: "GME", company: "Gamestop Corp.", insiders: "Cohen Ryan" })],
+  });
 
   it("includes both feeds", () => {
     expect(prompt).toContain("CYBN");
     expect(prompt).toContain("GME");
+  });
+
+  it("includes every row, so \"the largest\" is the largest of the whole table (v3)", () => {
+    const rows = (prefix: string) => Array.from({ length: 25 }, (_, i) => row({ ticker: `${prefix}${i}X` }));
+    const full = buildPrompt({ clusterBuys: rows("C"), bigBuys: rows("B") });
+    for (const { ticker } of [...rows("C"), ...rows("B")]) expect(full).toContain(`\n${ticker} | `);
+  });
+
+  it("includes the finished ranking, largest first, whatever the order of the rows (v3)", () => {
+    const ranked = buildPrompt({
+      clusterBuys: [
+        row({ ticker: "COHR", insiders: "3 insiders", value: "+$53,293,153" }),
+        row({ ticker: "GNL", insiders: "8 insiders", value: "+$701,270" }),
+        row({ ticker: "BORR", insiders: "2 insiders", value: "+$84,014,700" }),
+      ],
+      bigBuys: [row({ ticker: "LAKEX", insiders: "Clearlake", value: "+$9,900,000" })],
+    });
+    expect(ranked).toContain("largest cluster totals: BORR ($84,014,700); COHR ($53,293,153); GNL ($701,270)");
+    expect(ranked).toContain("most insiders in one stock: GNL (8 insiders); COHR (3 insiders); BORR (2 insiders)");
+    expect(ranked).toContain("largest individual purchases: LAKEX ($9,900,000)");
+  });
+
+  it("leaves a wide tie out of the ranking, because it says nothing", () => {
+    const tie = Array.from({ length: 6 }, (_, i) => row({ ticker: `T${i}X`, insiders: "3 insiders" }));
+    const { length } = buildPrompt({ clusterBuys: [row({ insiders: "9 insiders" }), ...tie], bigBuys: [] })
+      .match(/most insiders in one stock: (.*)/)![1].split(";");
+    expect(length).toBe(1);
   });
 
   // These assert the constraint is present, not its exact wording — the prompt
