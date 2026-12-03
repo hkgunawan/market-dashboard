@@ -254,10 +254,16 @@ export default function Dashboard() {
             <p className="mb-2 text-[#e6edf3]">How it&apos;s built</p>
             <ul className="space-y-1.5">
               <li>
-                <span className="text-[#3fb950]">Live data, resilient by design.</span> Quotes come from Finnhub with a
-                Twelve&nbsp;Data fallback; crypto falls back from Binance to Twelve&nbsp;Data (Binance blocks datacenter
-                IPs). A small in-memory TTL cache is rate-limit-aware and serves stale data on upstream errors, and bulk
-                price fetches use bounded concurrency with a retry so a dropped call never leaves a gap.
+                <span className="text-[#f85149]">An LLM that has to prove its numbers.</span> Once a day Google&nbsp;Gemini
+                writes a short brief about the insider buys. Plain code then compares every ticker and dollar figure with
+                the filings. If something is wrong, the job tries again. If nothing passes, the last good brief stays up. The
+                evals are in the repo.
+              </li>
+              <li>
+                <span className="text-[#3fb950]">Live data, resilient by design.</span> The watchlist and charts use
+                Twelve&nbsp;Data, the tables use Finnhub, and crypto falls back from Binance to Twelve&nbsp;Data (Binance
+                blocks datacenter IPs). A small in-memory TTL cache is rate-limit-aware and serves stale data on upstream
+                errors, and bulk price fetches use bounded concurrency with a retry so a dropped call rarely leaves a gap.
               </li>
               <li>
                 <span className="text-[#58a6ff]">Indicators are faithful community ports.</span> Supertrend
