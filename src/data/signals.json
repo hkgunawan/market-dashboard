@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T18:20:55.949Z",
+  "generatedAt": "2026-12-03T12:44:46.212Z",
   "symbols": [
     {
       "symbol": "AAPL",
       "name": "Apple",
       "class": "equity",
-      "close": 351.315,
+      "close": 350.95001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.28085958090094376,
+        "macdHist": -0.3067404799196223,
         "flippedAt": "2026-09-03"
       },
       "weekly": {
@@ -23,11 +23,11 @@
       "symbol": "ABBV",
       "name": "AbbVie",
       "class": "equity",
-      "close": 286.33,
+      "close": 286.20001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -1.1108743084237238,
+        "macdHist": -1.1200917063344367,
         "flippedAt": "2026-08-19"
       },
       "weekly": {
@@ -41,11 +41,11 @@
       "symbol": "ABT",
       "name": "Abbott Laboratories",
       "class": "equity",
-      "close": 106.44,
+      "close": 106.080002,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.0265010570660959,
+        "macdHist": -0.05202798077613756,
         "flippedAt": "2026-11-17"
       },
       "weekly": {
@@ -59,11 +59,11 @@
       "symbol": "ACN",
       "name": "Accenture",
       "class": "equity",
-      "close": 232.74,
+      "close": 235.42999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.9547889799359583,
+        "macdHist": -0.7640457827216475,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -77,11 +77,11 @@
       "symbol": "ADBE",
       "name": "Adobe",
       "class": "equity",
-      "close": 222.61,
+      "close": 222.81,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.08560509755999934,
+        "macdHist": -0.07142339448941115,
         "flippedAt": "2026-11-06"
       },
       "weekly": {
@@ -95,11 +95,11 @@
       "symbol": "AIG",
       "name": "American International Group",
       "class": "equity",
-      "close": 81.57,
+      "close": 81.48,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.035559380281463215,
+        "macdHist": -0.041941146663240336,
         "flippedAt": "2026-11-06"
       },
       "weekly": {
@@ -113,11 +113,11 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "class": "equity",
-      "close": 465.29,
+      "close": 457.75,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -1.6159425733494253,
+        "macdHist": -2.1505927791107347,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -131,11 +131,11 @@
       "symbol": "AMGN",
       "name": "Amgen",
       "class": "equity",
-      "close": 481.52,
+      "close": 482.39999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 2.0317485534232684,
+        "macdHist": 2.094147337848735,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -149,11 +149,11 @@
       "symbol": "AMT",
       "name": "American Tower",
       "class": "equity",
-      "close": 182.56,
+      "close": 182.89,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.6448698526162894,
+        "macdHist": -0.6214700425498196,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -167,11 +167,11 @@
       "symbol": "AMZN",
       "name": "Amazon",
       "class": "equity",
-      "close": 262.145,
+      "close": 262.47,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.19281425378797698,
+        "macdHist": 0.21585952127770724,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -185,11 +185,11 @@
       "symbol": "AVGO",
       "name": "Broadcom",
       "class": "equity",
-      "close": 342.84,
+      "close": 340.35999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 1.5763006787926521,
+        "macdHist": 1.4004468516321946,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -203,11 +203,11 @@
       "symbol": "AXP",
       "name": "American Express",
       "class": "equity",
-      "close": 321.84,
+      "close": 320.42999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.8486517178811508,
+        "macdHist": 0.7486700021483381,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -221,11 +221,11 @@
       "symbol": "BA",
       "name": "Boeing",
       "class": "equity",
-      "close": 174.79,
+      "close": 172.89999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 2.5755224299492046,
+        "macdHist": 2.441504626846956,
         "flippedAt": "2026-08-21"
       },
       "weekly": {
@@ -239,11 +239,11 @@
       "symbol": "BAC",
       "name": "Bank of America",
       "class": "equity",
-      "close": 49.165,
+      "close": 48.5,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.19682904299674275,
+        "macdHist": 0.1496748802870198,
         "flippedAt": "2026-08-27"
       },
       "weekly": {
@@ -257,11 +257,11 @@
       "symbol": "BK",
       "name": "BNY Mellon",
       "class": "equity",
-      "close": 148.28,
-      "asOf": "2026-11-30",
+      "close": 150.37,
+      "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.2588305389593428,
+        "macdHist": 0.39068190314026513,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -275,11 +275,11 @@
       "symbol": "BKNG",
       "name": "Booking Holdings",
       "class": "equity",
-      "close": 152.19,
+      "close": 151.39999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.3767890844619868,
+        "macdHist": 0.3207706482479957,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -293,11 +293,11 @@
       "symbol": "BLK",
       "name": "BlackRock",
       "class": "equity",
-      "close": 1175.97,
+      "close": 1167.60999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -1.5984636799506813,
+        "macdHist": -2.191259577386366,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -311,11 +311,11 @@
       "symbol": "BMY",
       "name": "Bristol-Myers Squibb",
       "class": "equity",
-      "close": 62.755,
+      "close": 63.080002,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.2689897356986077,
+        "macdHist": 0.29203514500534156,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -329,11 +329,11 @@
       "symbol": "BRK.B",
       "name": "Berkshire Hathaway B",
       "class": "equity",
-      "close": 574.22,
+      "close": 575.96002,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -3.0917807001534356,
+        "macdHist": -2.968398465268983,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -347,11 +347,11 @@
       "symbol": "C",
       "name": "Citigroup",
       "class": "equity",
-      "close": 119.895,
+      "close": 119.17,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.6621734652929803,
+        "macdHist": 0.6107647916620871,
         "flippedAt": "2026-07-14"
       },
       "weekly": {
@@ -365,11 +365,11 @@
       "symbol": "CAT",
       "name": "Caterpillar",
       "class": "equity",
-      "close": 594.11,
+      "close": 586.15997,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 13.677140276252402,
+        "macdHist": 13.113415451940938,
         "flippedAt": "2026-10-13"
       },
       "weekly": {
@@ -383,11 +383,11 @@
       "symbol": "CHTR",
       "name": "Charter Communications",
       "class": "equity",
-      "close": 152.06,
+      "close": 152.3,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 1.6233357438169396,
+        "macdHist": 1.6403537875016445,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -401,11 +401,11 @@
       "symbol": "CL",
       "name": "Colgate-Palmolive",
       "class": "equity",
-      "close": 98.255,
+      "close": 98.58,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.42770506498564953,
+        "macdHist": -0.4046597974959445,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -419,11 +419,11 @@
       "symbol": "CMCSA",
       "name": "Comcast",
       "class": "equity",
-      "close": 25.48,
+      "close": 25.29,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.04814497484687286,
+        "macdHist": -0.061617592763934415,
         "flippedAt": "2026-10-22"
       },
       "weekly": {
@@ -437,11 +437,11 @@
       "symbol": "COF",
       "name": "Capital One",
       "class": "equity",
-      "close": 184.5,
+      "close": 182.88,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.3465348613251251,
+        "macdHist": 0.2316630664533399,
         "flippedAt": "2026-11-12"
       },
       "weekly": {
@@ -455,11 +455,11 @@
       "symbol": "COP",
       "name": "ConocoPhillips",
       "class": "equity",
-      "close": 140.92,
+      "close": 140.67999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.6177011270389068,
+        "macdHist": 0.6006823742690319,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -473,11 +473,11 @@
       "symbol": "COST",
       "name": "Costco",
       "class": "equity",
-      "close": 1089.98,
+      "close": 1090.29004,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -7.721495299189101,
+        "macdHist": -7.699510823089163,
         "flippedAt": "2026-10-06"
       },
       "weekly": {
@@ -491,11 +491,11 @@
       "symbol": "CRM",
       "name": "Salesforce",
       "class": "equity",
-      "close": 192.69,
+      "close": 192.37,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 1.4233868237837726,
+        "macdHist": 1.4006960988708315,
         "flippedAt": "2026-11-06"
       },
       "weekly": {
@@ -509,11 +509,11 @@
       "symbol": "CSCO",
       "name": "Cisco",
       "class": "equity",
-      "close": 101.835,
+      "close": 101.44,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 1.4488986414852891,
+        "macdHist": 1.4208897779208658,
         "flippedAt": "2026-10-16"
       },
       "weekly": {
@@ -527,11 +527,11 @@
       "symbol": "CVS",
       "name": "CVS Health",
       "class": "equity",
-      "close": 83.24,
+      "close": 84.2,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.1668786021491604,
+        "macdHist": 0.23495077688799393,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -545,11 +545,11 @@
       "symbol": "CVX",
       "name": "Chevron",
       "class": "equity",
-      "close": 216.135,
+      "close": 215.67,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.8563531915702671,
+        "macdHist": 0.8233807319311506,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -563,11 +563,11 @@
       "symbol": "DE",
       "name": "Deere",
       "class": "equity",
-      "close": 647.88,
+      "close": 645.51001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 1.9584346143343634,
+        "macdHist": 1.7903821420329677,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -581,11 +581,11 @@
       "symbol": "DHR",
       "name": "Danaher",
       "class": "equity",
-      "close": 229.445,
+      "close": 228.67999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.21793470587548805,
+        "macdHist": -0.27218042920568075,
         "flippedAt": "2026-07-27"
       },
       "weekly": {
@@ -599,11 +599,11 @@
       "symbol": "DIS",
       "name": "Walt Disney",
       "class": "equity",
-      "close": 130.9,
+      "close": 131.35001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 1.1179792493797325,
+        "macdHist": 1.1498887903737116,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -617,11 +617,11 @@
       "symbol": "DUK",
       "name": "Duke Energy",
       "class": "equity",
-      "close": 131.555,
+      "close": 131.31,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.1938462014646012,
+        "macdHist": -0.2112187877261218,
         "flippedAt": "2026-10-13"
       },
       "weekly": {
@@ -635,11 +635,11 @@
       "symbol": "EMR",
       "name": "Emerson Electric",
       "class": "equity",
-      "close": 169.52,
+      "close": 167.8,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 1.29238597353467,
+        "macdHist": 1.1704233271275908,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -653,11 +653,11 @@
       "symbol": "F",
       "name": "Ford",
       "class": "equity",
-      "close": 11.77,
+      "close": 11.47,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.11216358341574523,
+        "macdHist": 0.09089102880985736,
         "flippedAt": "2026-11-27"
       },
       "weekly": {
@@ -671,11 +671,11 @@
       "symbol": "FDX",
       "name": "FedEx",
       "class": "equity",
-      "close": 325.96,
+      "close": 323.98999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.30476369307225104,
+        "macdHist": 0.16507320874179277,
         "flippedAt": "2026-10-27"
       },
       "weekly": {
@@ -689,11 +689,11 @@
       "symbol": "GD",
       "name": "General Dynamics",
       "class": "equity",
-      "close": 373.1,
+      "close": 371.48001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 2.2754920507946585,
+        "macdHist": 2.1606209650080674,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -707,11 +707,11 @@
       "symbol": "GE",
       "name": "GE Aerospace",
       "class": "equity",
-      "close": 340.11,
+      "close": 338.16,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 1.4821157145485637,
+        "macdHist": 1.3438441096102829,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
@@ -725,11 +725,11 @@
       "symbol": "GILD",
       "name": "Gilead Sciences",
       "class": "equity",
-      "close": 175.04,
+      "close": 174.21001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.16565261706702783,
+        "macdHist": 0.1067992584092079,
         "flippedAt": "2026-07-07"
       },
       "weekly": {
@@ -743,11 +743,11 @@
       "symbol": "GM",
       "name": "General Motors",
       "class": "equity",
-      "close": 84.14,
+      "close": 81.86,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.19335669818102966,
+        "macdHist": 0.03168528317627939,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -761,11 +761,11 @@
       "symbol": "GOOG",
       "name": "Alphabet C",
       "class": "equity",
-      "close": 289.58,
+      "close": 288.48999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 4.364368631521566,
+        "macdHist": 4.287077640701645,
         "flippedAt": "2026-10-22"
       },
       "weekly": {
@@ -779,11 +779,11 @@
       "symbol": "GOOGL",
       "name": "Alphabet A",
       "class": "equity",
-      "close": 292.75,
+      "close": 291.63,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 4.538271527830652,
+        "macdHist": 4.458853990635362,
         "flippedAt": "2026-10-22"
       },
       "weekly": {
@@ -797,11 +797,11 @@
       "symbol": "GS",
       "name": "Goldman Sachs",
       "class": "equity",
-      "close": 850.43,
+      "close": 846.95001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.5186020332572276,
+        "macdHist": 0.2718411089140176,
         "flippedAt": "2026-07-29"
       },
       "weekly": {
@@ -815,11 +815,11 @@
       "symbol": "HD",
       "name": "Home Depot",
       "class": "equity",
-      "close": 356.53,
+      "close": 356.32999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.38092915111304926,
+        "macdHist": 0.36674673895734244,
         "flippedAt": "2026-10-15"
       },
       "weekly": {
@@ -833,11 +833,11 @@
       "symbol": "HON",
       "name": "Honeywell",
       "class": "equity",
-      "close": 235.82,
+      "close": 236.28,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 1.7003707648291817,
+        "macdHist": 1.7329886818915332,
         "flippedAt": "2026-10-01"
       },
       "weekly": {
@@ -851,11 +851,11 @@
       "symbol": "IBM",
       "name": "IBM",
       "class": "equity",
-      "close": 252.395,
+      "close": 252.66,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 2.4888384017499288,
+        "macdHist": 2.507629158318483,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -869,11 +869,11 @@
       "symbol": "INTC",
       "name": "Intel",
       "class": "equity",
-      "close": 61.025,
+      "close": 60.5,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 2.626742592903078,
+        "macdHist": 2.589515622342761,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -887,11 +887,11 @@
       "symbol": "INTU",
       "name": "Intuit",
       "class": "equity",
-      "close": 273.66,
+      "close": 276.53,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -5.266907726809121,
+        "macdHist": -5.0634002877461874,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -905,11 +905,11 @@
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "class": "equity",
-      "close": 267.94,
+      "close": 267.53,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -1.5439933617843862,
+        "macdHist": -1.5730658530790909,
         "flippedAt": "2026-10-27"
       },
       "weekly": {
@@ -923,11 +923,11 @@
       "symbol": "JPM",
       "name": "JPMorgan Chase",
       "class": "equity",
-      "close": 326.605,
+      "close": 325.10001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.3276711523339735,
+        "macdHist": 0.22095454581294582,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -941,11 +941,11 @@
       "symbol": "KHC",
       "name": "Kraft Heinz",
       "class": "equity",
-      "close": 25.44,
+      "close": 25.55,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.032575685007061594,
+        "macdHist": -0.024775748318235202,
         "flippedAt": "2026-10-20"
       },
       "weekly": {
@@ -959,11 +959,11 @@
       "symbol": "KO",
       "name": "Coca-Cola",
       "class": "equity",
-      "close": 95.535,
+      "close": 94.58,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.6442383169563297,
+        "macdHist": -0.7119559491183987,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -977,11 +977,11 @@
       "symbol": "LIN",
       "name": "Linde",
       "class": "equity",
-      "close": 522.815,
+      "close": 523.15997,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.40673917116450653,
+        "macdHist": 0.4312004817058881,
         "flippedAt": "2026-10-05"
       },
       "weekly": {
@@ -995,11 +995,11 @@
       "symbol": "LLY",
       "name": "Eli Lilly",
       "class": "equity",
-      "close": 1408.55,
+      "close": 1410.55005,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -6.313856283218431,
+        "macdHist": -6.172035707086554,
         "flippedAt": "2026-10-15"
       },
       "weekly": {
@@ -1013,11 +1013,11 @@
       "symbol": "LMT",
       "name": "Lockheed Martin",
       "class": "equity",
-      "close": 604.96,
+      "close": 606.65002,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 2.0854948412050285,
+        "macdHist": 2.205331650321884,
         "flippedAt": "2026-11-05"
       },
       "weekly": {
@@ -1031,11 +1031,11 @@
       "symbol": "LOW",
       "name": "Lowe's",
       "class": "equity",
-      "close": 237.395,
+      "close": 236.47,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.6605309491113349,
+        "macdHist": 0.5949405724098416,
         "flippedAt": "2026-10-15"
       },
       "weekly": {
@@ -1049,11 +1049,11 @@
       "symbol": "MA",
       "name": "Mastercard",
       "class": "equity",
-      "close": 674.33,
+      "close": 672.19,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 1.7705274528416837,
+        "macdHist": 1.6187832299862954,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -1067,11 +1067,11 @@
       "symbol": "MCD",
       "name": "McDonald's",
       "class": "equity",
-      "close": 277.71,
+      "close": 278.60001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -1.0863361895019228,
+        "macdHist": -1.0232269017526887,
         "flippedAt": "2026-10-20"
       },
       "weekly": {
@@ -1085,11 +1085,11 @@
       "symbol": "MDLZ",
       "name": "Mondelez",
       "class": "equity",
-      "close": 67.225,
+      "close": 66.96,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.13276978798360672,
+        "macdHist": -0.1515605445521354,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -1103,11 +1103,11 @@
       "symbol": "MDT",
       "name": "Medtronic",
       "class": "equity",
-      "close": 93.92,
+      "close": 94.56,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -1.4376475010884584,
+        "macdHist": -1.3922660512625527,
         "flippedAt": "2026-11-24"
       },
       "weekly": {
@@ -1121,11 +1121,11 @@
       "symbol": "MET",
       "name": "MetLife",
       "class": "equity",
-      "close": 101.21,
+      "close": 100.92,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.19150104749664998,
+        "macdHist": 0.17093757804428517,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -1139,11 +1139,11 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "class": "equity",
-      "close": 643.35,
+      "close": 646.29999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 8.898111613306696,
+        "macdHist": 9.107291024512797,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -1157,11 +1157,11 @@
       "symbol": "MMM",
       "name": "3M",
       "class": "equity",
-      "close": 191.83,
+      "close": 191.92,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.7290353049116995,
+        "macdHist": 0.735417071293464,
         "flippedAt": "2026-10-20"
       },
       "weekly": {
@@ -1175,11 +1175,11 @@
       "symbol": "MO",
       "name": "Altria",
       "class": "equity",
-      "close": 77.16,
+      "close": 77.34,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.11402159596427142,
+        "macdHist": -0.10125806320074249,
         "flippedAt": "2026-11-23"
       },
       "weekly": {
@@ -1193,11 +1193,11 @@
       "symbol": "MRK",
       "name": "Merck",
       "class": "equity",
-      "close": 142.84,
+      "close": 142.72,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.5970154593185681,
+        "macdHist": 0.5885064374762154,
         "flippedAt": "2026-10-05"
       },
       "weekly": {
@@ -1211,11 +1211,11 @@
       "symbol": "MS",
       "name": "Morgan Stanley",
       "class": "equity",
-      "close": 175.65,
+      "close": 174.78999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.061987537161311224,
+        "macdHist": -0.12296956945000836,
         "flippedAt": "2026-07-29"
       },
       "weekly": {
@@ -1229,11 +1229,11 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "class": "equity",
-      "close": 473.605,
+      "close": 476.54001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -3.5999698656714454,
+        "macdHist": -3.391852664025375,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -1247,11 +1247,11 @@
       "symbol": "NEE",
       "name": "NextEra Energy",
       "class": "equity",
-      "close": 87.815,
+      "close": 87.47,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.08288898364497754,
+        "macdHist": 0.0584255458482138,
         "flippedAt": "2026-10-16"
       },
       "weekly": {
@@ -1265,11 +1265,11 @@
       "symbol": "NFLX",
       "name": "Netflix",
       "class": "equity",
-      "close": 60.36,
+      "close": 60.2,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.5849597719612123,
+        "macdHist": 0.5736144095047484,
         "flippedAt": "2026-10-21"
       },
       "weekly": {
@@ -1283,11 +1283,11 @@
       "symbol": "NKE",
       "name": "Nike",
       "class": "equity",
-      "close": 35.55,
+      "close": 35.46,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.029571158846148915,
+        "macdHist": 0.023189392464378233,
         "flippedAt": "2026-11-17"
       },
       "weekly": {
@@ -1301,11 +1301,11 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "class": "equity",
-      "close": 152.77,
+      "close": 151.72,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 2.948783470636659,
+        "macdHist": 2.874329529516025,
         "flippedAt": "2026-10-14"
       },
       "weekly": {
@@ -1319,11 +1319,11 @@
       "symbol": "ORCL",
       "name": "Oracle",
       "class": "equity",
-      "close": 107.39,
+      "close": 107.19,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.1681382320667204,
+        "macdHist": 0.15395652899612067,
         "flippedAt": "2026-11-05"
       },
       "weekly": {
@@ -1337,11 +1337,11 @@
       "symbol": "PEP",
       "name": "PepsiCo",
       "class": "equity",
-      "close": 142.86,
+      "close": 141.37,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.35384918185303293,
+        "macdHist": -0.4595028697289365,
         "flippedAt": "2026-10-19"
       },
       "weekly": {
@@ -1355,11 +1355,11 @@
       "symbol": "PFE",
       "name": "Pfizer",
       "class": "equity",
-      "close": 28.515,
+      "close": 28.61,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.06659991057802372,
+        "macdHist": 0.07333621953655606,
         "flippedAt": "2026-11-17"
       },
       "weekly": {
@@ -1373,11 +1373,11 @@
       "symbol": "PG",
       "name": "Procter & Gamble",
       "class": "equity",
-      "close": 174.15,
+      "close": 174.32001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.20178350106383247,
+        "macdHist": -0.18972834436866348,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
@@ -1391,11 +1391,11 @@
       "symbol": "PLTR",
       "name": "Palantir",
       "class": "equity",
-      "close": 182.32,
+      "close": 183.84,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 4.58985435958308,
+        "macdHist": 4.697635302919571,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -1409,11 +1409,11 @@
       "symbol": "PM",
       "name": "Philip Morris International",
       "class": "equity",
-      "close": 185.65,
+      "close": 185.55,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.7102527037362703,
+        "macdHist": -0.7173435552715639,
         "flippedAt": "2026-11-09"
       },
       "weekly": {
@@ -1427,11 +1427,11 @@
       "symbol": "PYPL",
       "name": "PayPal",
       "class": "equity",
-      "close": 60,
+      "close": 58.99,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.3503541788569654,
+        "macdHist": 0.2787365783504722,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -1445,11 +1445,11 @@
       "symbol": "QCOM",
       "name": "Qualcomm",
       "class": "equity",
-      "close": 168.025,
+      "close": 166.60001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 1.495700988117878,
+        "macdHist": 1.3946570628250594,
         "flippedAt": "2026-10-14"
       },
       "weekly": {
@@ -1463,11 +1463,11 @@
       "symbol": "RTX",
       "name": "RTX",
       "class": "equity",
-      "close": 202.83,
+      "close": 203.75999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.7277745043939332,
+        "macdHist": 0.793718714587047,
         "flippedAt": "2026-10-16"
       },
       "weekly": {
@@ -1481,11 +1481,11 @@
       "symbol": "SBUX",
       "name": "Starbucks",
       "class": "equity",
-      "close": 111.27,
+      "close": 110.010002,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.18312034311860104,
+        "macdHist": 0.09377575559091467,
         "flippedAt": "2026-10-20"
       },
       "weekly": {
@@ -1499,11 +1499,11 @@
       "symbol": "SCHW",
       "name": "Charles Schwab",
       "class": "equity",
-      "close": 93.06,
+      "close": 92.36,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.35035923197092067,
+        "macdHist": 0.3007232712238511,
         "flippedAt": "2026-09-08"
       },
       "weekly": {
@@ -1517,11 +1517,11 @@
       "symbol": "SO",
       "name": "Southern Company",
       "class": "equity",
-      "close": 96.06,
+      "close": 95.89,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.015404780768892845,
+        "macdHist": 0.003350333158893326,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -1535,11 +1535,11 @@
       "symbol": "SPG",
       "name": "Simon Property Group",
       "class": "equity",
-      "close": 231.99,
+      "close": 230.67999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.4847154069252957,
+        "macdHist": -0.5776062711228143,
         "flippedAt": "2026-10-22"
       },
       "weekly": {
@@ -1553,11 +1553,11 @@
       "symbol": "T",
       "name": "AT&T",
       "class": "equity",
-      "close": 23.135,
+      "close": 23.049999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.17895315228129227,
+        "macdHist": 0.1729258575677781,
         "flippedAt": "2026-11-27"
       },
       "weekly": {
@@ -1571,11 +1571,11 @@
       "symbol": "TGT",
       "name": "Target",
       "class": "equity",
-      "close": 175.2,
+      "close": 176.25999,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.7512857774746258,
+        "macdHist": 0.8264480946636468,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -1589,11 +1589,11 @@
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific",
       "class": "equity",
-      "close": 702.21,
+      "close": 702.5,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.9726507202913883,
+        "macdHist": -0.9520872508389857,
         "flippedAt": "2026-05-28"
       },
       "weekly": {
@@ -1607,11 +1607,11 @@
       "symbol": "TMUS",
       "name": "T-Mobile US",
       "class": "equity",
-      "close": 173.81,
+      "close": 173.62,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.5437372875527728,
+        "macdHist": 0.5302646696357147,
         "flippedAt": "2026-11-09"
       },
       "weekly": {
@@ -1625,11 +1625,11 @@
       "symbol": "TSLA",
       "name": "Tesla",
       "class": "equity",
-      "close": 423.93,
+      "close": 424.59,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 6.51137249724238,
+        "macdHist": 6.558172117375319,
         "flippedAt": "2026-11-30"
       },
       "weekly": {
@@ -1643,11 +1643,11 @@
       "symbol": "TXN",
       "name": "Texas Instruments",
       "class": "equity",
-      "close": 287.445,
+      "close": 284.85001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.0006948743222019438,
+        "macdHist": -0.18331201393357954,
         "flippedAt": "2026-11-05"
       },
       "weekly": {
@@ -1661,11 +1661,11 @@
       "symbol": "UNH",
       "name": "UnitedHealth",
       "class": "equity",
-      "close": 358.75,
+      "close": 359.25,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": -0.06183097317412134,
+        "macdHist": -0.026376715497601566,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -1679,11 +1679,11 @@
       "symbol": "UNP",
       "name": "Union Pacific",
       "class": "equity",
-      "close": 301.4,
+      "close": 303.54001,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.49551049049389606,
+        "macdHist": 0.6472554224343539,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -1697,11 +1697,11 @@
       "symbol": "UPS",
       "name": "United Parcel Service",
       "class": "equity",
-      "close": 118.025,
+      "close": 117.76,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.4648580362979735,
+        "macdHist": 0.44606727972943183,
         "flippedAt": "2026-10-20"
       },
       "weekly": {
@@ -1715,11 +1715,11 @@
       "symbol": "USB",
       "name": "U.S. Bancorp",
       "class": "equity",
-      "close": 58.775,
+      "close": 58.49,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.03998726192667035,
+        "macdHist": 0.019778335051076568,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -1733,29 +1733,29 @@
       "symbol": "V",
       "name": "Visa",
       "class": "equity",
-      "close": 431.245,
+      "close": 433.10999,
       "asOf": "2026-12-02",
       "daily": {
-        "trend": -1,
-        "macdHist": 1.1391774187621309,
-        "flippedAt": "2026-11-19"
+        "trend": 1,
+        "macdHist": 1.2714210908102679,
+        "flippedAt": "2026-12-02"
       },
       "weekly": {
         "trend": 1,
         "macdHist": 4.288561259742469,
         "flippedAt": "2026-06-29"
       },
-      "alignment": "mixed"
+      "alignment": "up"
     },
     {
       "symbol": "VZ",
       "name": "Verizon",
       "class": "equity",
-      "close": 47.595,
+      "close": 47.82,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": 0.11850113979590543,
+        "macdHist": 0.1344555557503166,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -1769,11 +1769,11 @@
       "symbol": "WFC",
       "name": "Wells Fargo",
       "class": "equity",
-      "close": 82.55,
+      "close": 81.86,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.0506901154334779,
+        "macdHist": 0.001763239839937758,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -1787,11 +1787,11 @@
       "symbol": "WMT",
       "name": "Walmart",
       "class": "equity",
-      "close": 127.53,
+      "close": 126.64,
       "asOf": "2026-12-02",
       "daily": {
         "trend": 1,
-        "macdHist": -0.5456845227075684,
+        "macdHist": -0.6087931013716834,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
@@ -1805,11 +1805,11 @@
       "symbol": "XOM",
       "name": "Exxon Mobil",
       "class": "equity",
-      "close": 163.69,
+      "close": 163.059998,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.419695059344968,
+        "macdHist": 0.37502255285556263,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -1823,11 +1823,11 @@
       "symbol": "GLD",
       "name": "Gold (SPDR Gold Shares)",
       "class": "metal",
-      "close": 334.77,
+      "close": 335.41,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.2592659370997197,
+        "macdHist": 0.3046473869256001,
         "flippedAt": "2026-11-12"
       },
       "weekly": {
@@ -1841,11 +1841,11 @@
       "symbol": "SLV",
       "name": "Silver (iShares Silver Trust)",
       "class": "metal",
-      "close": 40.19,
+      "close": 40.25,
       "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 0.3191066177093549,
+        "macdHist": 0.32336112863053135,
         "flippedAt": "2026-09-14"
       },
       "weekly": {
@@ -1859,11 +1859,11 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "class": "crypto",
-      "close": 59696.32,
-      "asOf": "2026-12-01",
+      "close": 58934.83,
+      "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 572.2368368795505,
+        "macdHist": 568.377275380326,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
@@ -1877,11 +1877,11 @@
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "class": "crypto",
-      "close": 1663.52,
-      "asOf": "2026-12-01",
+      "close": 1647.16,
+      "asOf": "2026-12-02",
       "daily": {
         "trend": -1,
-        "macdHist": 20.07907620688357,
+        "macdHist": 20.59060067921112,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
