@@ -42,6 +42,32 @@ describe("dropInProgressDaily", () => {
     expect(dropInProgressDaily(bars, "metal", now)).toHaveLength(3);
   });
 
+  // GitHub can start a scheduled job many hours late. On 2 December 2026 the
+  // 23:30 run started at 18:19 UTC, which is 13:19 in New York, and the page
+  // showed prices and flips of a day that was not finished.
+  it("drops today's US bar while the market is open", () => {
+    const late = new Date("2026-12-02T18:19:00Z");
+    const us = [bar("2026-12-01"), bar("2026-12-02")];
+    for (const cls of ["equity", "metal"] as const) {
+      const out = dropInProgressDaily(us, cls, late);
+      expect(out.map((b) => utcDate(new Date(b.time * 1000)))).toEqual(["2026-12-01"]);
+    }
+  });
+
+  it("counts a US day as finished one hour after the close, in winter and in summer", () => {
+    const winter = [bar("2026-12-01"), bar("2026-12-02")];
+    expect(dropInProgressDaily(winter, "equity", new Date("2026-12-02T21:59:00Z"))).toHaveLength(1);
+    expect(dropInProgressDaily(winter, "equity", new Date("2026-12-02T22:00:00Z"))).toHaveLength(2);
+    const summer = [bar("2026-08-13"), bar("2026-08-14")];
+    expect(dropInProgressDaily(summer, "equity", new Date("2026-08-14T20:59:00Z"))).toHaveLength(1);
+    expect(dropInProgressDaily(summer, "equity", new Date("2026-08-14T21:00:00Z"))).toHaveLength(2);
+  });
+
+  it("keeps yesterday's US bar before the market opens", () => {
+    const us = [bar("2026-11-30"), bar("2026-12-01")];
+    expect(dropInProgressDaily(us, "equity", new Date("2026-12-02T11:57:00Z"))).toHaveLength(2);
+  });
+
   it("leaves crypto alone when its last bar is already a past day", () => {
     const past = [bar("2026-08-12"), bar("2026-08-13")];
     expect(dropInProgressDaily(past, "crypto", now)).toHaveLength(2);

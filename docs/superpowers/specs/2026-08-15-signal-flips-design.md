@@ -1,7 +1,7 @@
 # Signal Flips — design
 
 **Date:** 2026-08-15
-**Status:** v2 — rewritten after provider testing invalidated v1. Not implemented.
+**Status:** v2 — rewritten after provider testing invalidated v1. Built and live at `/flips` since 15 August 2026.
 **Repo:** market-dashboard
 
 ## Problem
@@ -148,6 +148,9 @@ period has closed:
   falls in the current ISO week.
 - **Daily, `equity`/`metal`** — the scan runs at 23:30 UTC, after the US close.
   The last daily bar is a completed session. Keep it.
+  *Changed on 3 December 2026:* this trusted the schedule. On 2 December GitHub
+  started the job 19 hours late, in the middle of the next session. The last bar
+  is now dropped until one hour after the New York close.
 - **Daily, `crypto`** — trades 24/7, so the current UTC day is always partial.
   **Drop the final daily bar.** Costs up to a day of lag; buys correctness.
 

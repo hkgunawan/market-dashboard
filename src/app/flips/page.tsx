@@ -26,7 +26,7 @@ export default function Flips() {
       <p className="mb-6 max-w-3xl font-mono text-xs leading-relaxed text-[#8b949e]">
         Which large caps, gold (GLD), silver (SLV) and crypto recently changed{" "}
         <span className="text-[#3fb950]">Supertrend</span> direction, and whether the weekly
-        timeframe agrees. Scanned once a day after the US close.{" "}
+        timeframe agrees. Scanned once a day, using finished trading days only.{" "}
         <span className="text-[#d29922]">Indicator output, not financial advice.</span>
       </p>
 
