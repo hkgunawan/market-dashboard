@@ -1,7 +1,7 @@
 // Provider facade with graceful degradation:
 //   crypto (X-USD)      -> Binance (no key), then Twelve Data
-//   stock prices        -> Finnhub (60 calls a minute), then Twelve Data (8 a minute),
-//                          which also knows forex and some foreign shares
+//   stock prices        -> Finnhub (60 calls a minute), then Twelve Data (8 a minute)
+//   gold, currencies    -> Twelve Data (XAU/USD, EUR/USD)
 //   stock charts        -> Twelve Data: Finnhub has no free history
 //   no keys at all      -> Yahoo, the keyless local-dev path only. It is NOT a fallback
 //                          in production: Yahoo blanket-429s datacenter IPs (Vercel,
@@ -11,8 +11,8 @@
 
 import { cached } from "./cache";
 import { getBinanceHistory, getBinanceQuote, toBinancePair } from "./binance";
-import { getTdHistory, getTdQuote, hasTwelveData } from "./twelvedata";
-import { getEarnings, getFinnhubQuote, hasFinnhub, type EarningsInfo } from "./finnhub";
+import { getTdHistory, getTdQuote, hasTwelveData, tdInterval } from "./twelvedata";
+import { getEarnings, getFinnhubQuote, hasFinnhub, NoSuchTicker, type EarningsInfo } from "./finnhub";
 import { getHistory as yahooHistory, getQuote as yahooQuote, type Candle, type Quote, type Range } from "./yahoo";
 
 export type { Candle, Quote, Range };
@@ -21,6 +21,9 @@ export type { Candle, Quote, Range };
 function toTdCrypto(symbol: string): string {
   return symbol.toUpperCase().replace(/-USD$/, "/USD");
 }
+
+// EUR/USD or XAU/USD, but not BRK/B, which is a class of shares.
+const isPair = (symbol: string) => /^[A-Z0-9]{2,10}\/[A-Z]{3}$/.test(symbol.toUpperCase());
 
 // The page calls every price "now". So a price that is clearly old counts as missing,
 // whatever went wrong on the way here. Around a holiday the US market can be closed for
@@ -46,11 +49,13 @@ export async function getQuote(symbol: string): Promise<Quote> {
       }
     });
   }
-  if (hasFinnhub()) {
+  if (hasFinnhub() && !isPair(symbol)) {
     try {
       return await cached(`quote:${symbol}`, 60_000, async () => recent(await getFinnhubQuote(symbol)));
     } catch (e) {
-      if (!hasTwelveData()) throw e;
+      // What Finnhub doesn't have, Twelve Data's free plan doesn't have either, and it charges
+      // a call for every invented ticker. One request can name 20.
+      if (e instanceof NoSuchTicker || !hasTwelveData()) throw e;
     }
   }
   // kept for 10 minutes: Twelve Data's 8 calls a minute also have to feed the charts
@@ -58,22 +63,25 @@ export async function getQuote(symbol: string): Promise<Quote> {
   return cached(`quote:yahoo:${symbol}`, 10 * 60_000, () => yahooQuote(symbol));
 }
 
+// The bars for a chart, with some older ones that only the indicators need: chart-data.ts
+// cuts them off.
 export async function getHistory(symbol: string, range: Range): Promise<Candle[]> {
-  const isCrypto = Boolean(toBinancePair(symbol));
-  // stocks/ETFs: cache 30 min (daily candles barely move intraday) to stay inside the free-tier quota
-  const ttl = isCrypto ? 90_000 : 30 * 60_000;
-  return cached(`history:${symbol}:${range}`, ttl, async () => {
-    if (isCrypto) {
+  if (toBinancePair(symbol)) {
+    return cached(`history:${symbol}:${range}`, 90_000, async () => {
       try {
         return await getBinanceHistory(symbol, range);
       } catch (e) {
-        if (hasTwelveData()) return await getTdHistory(toTdCrypto(symbol), range);
+        if (hasTwelveData()) return getTdHistory(toTdCrypto(symbol), range);
         throw e;
       }
-    }
-    if (hasTwelveData()) return getTdHistory(symbol, range);
-    return yahooHistory(symbol, range);
-  });
+    });
+  }
+  // Stocks: 30 minutes, to stay inside the free plan. 1M, 6M and 1Y are the same daily bars,
+  // so whoever looks at all three uses one call.
+  const series = hasTwelveData() ? tdInterval(range) : range;
+  return cached(`history:${symbol}:${series}`, 30 * 60_000, () =>
+    hasTwelveData() ? getTdHistory(symbol, range) : yahooHistory(symbol, range)
+  );
 }
 
 export async function getQuotes(symbols: string[]): Promise<{ quotes: Quote[]; failed: string[] }> {

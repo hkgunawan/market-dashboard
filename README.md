@@ -96,7 +96,7 @@ flowchart LR
   json --> pages(["/flips, and the brief<br/>on /insiders"])
 ```
 
-- **Free plans set the limits.** Every ticker is checked before it goes to a provider, because a list with commas would be billed as many calls. The CDN and a small cache answer repeated requests. Slightly old data is better than an error, but there is a limit: a price older than a week counts as missing.
+- **Free plans set the limits.** Every ticker is checked before it goes to a provider, because a list with commas would be billed as many calls. The CDN and a small cache answer repeated requests. Slightly old data is better than an error, but there is a limit: a price older than a week counts as missing. When the free minute for charts is used up, the page says so and loads the chart by itself in the next one.
 - **The watchlist has a second source.** If Finnhub or Binance doesn't answer, the app asks Twelve Data. Binance blocks cloud servers at its normal address, so the app uses its public address for market data.
 - **Indicators run on the server** as pure functions ([`indicators.ts`](src/lib/indicators.ts)). Supertrend and the Ultimate MACD are ported from their TradingView scripts and have unit tests.
 

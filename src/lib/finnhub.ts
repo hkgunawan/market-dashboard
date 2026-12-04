@@ -18,15 +18,18 @@ export function toFinnhubSymbol(symbol: string): string {
   return symbol.replace("/", ".").toUpperCase();
 }
 
+/** Finnhub did answer: it has nothing on this ticker. */
+export class NoSuchTicker extends Error {}
+
 export async function getFinnhubQuote(symbol: string): Promise<Quote> {
   const token = process.env.FINNHUB_API_KEY;
   if (!token) throw new Error("FINNHUB_API_KEY not set");
   const sym = toFinnhubSymbol(symbol);
   const res = await fetch(`${BASE}/quote?symbol=${encodeURIComponent(sym)}&token=${token}`, { cache: "no-store" });
-  if (!res.ok) throw new Error(`Finnhub responded ${res.status} for ${symbol}`);
-  const d = (await res.json()) as { c: number; d: number | null; dp: number | null; pc: number; t: number };
-  // c = current price; an unknown symbol comes back all-zero
-  if (!d || !d.c) throw new Error(`Finnhub: no data for ${symbol}`);
+  // It says so in three ways: 403, an "error" text, or zeros. c is the current price.
+  if (!res.ok && res.status !== 403) throw new Error(`Finnhub responded ${res.status} for ${symbol}`);
+  const d = (await res.json()) as { c?: number; d: number | null; dp: number | null; pc: number; t: number };
+  if (!d.c) throw new NoSuchTicker(`Finnhub has nothing on ${symbol}`);
   return {
     symbol: symbol.toUpperCase(),
     name: symbol.toUpperCase(),

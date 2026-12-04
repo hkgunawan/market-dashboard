@@ -18,13 +18,15 @@ export function toBinancePair(symbol: string): string | null {
   return m ? `${m[1]}USDT` : null;
 }
 
+// What the chart shows, plus the bars before it that the indicators need (chart-data.ts).
+const BEFORE = 120;
 const RANGE_KLINES: Record<Range, { interval: string; limit: number }> = {
-  "1d": { interval: "5m", limit: 288 },
-  "5d": { interval: "30m", limit: 240 },
-  "1mo": { interval: "4h", limit: 186 },
-  "6mo": { interval: "1d", limit: 183 },
-  "1y": { interval: "1d", limit: 365 },
-  "5y": { interval: "1w", limit: 261 },
+  "1d": { interval: "5m", limit: 288 + BEFORE },
+  "5d": { interval: "30m", limit: 336 + BEFORE },
+  "1mo": { interval: "4h", limit: 186 + BEFORE },
+  "6mo": { interval: "1d", limit: 183 + BEFORE },
+  "1y": { interval: "1d", limit: 365 + BEFORE },
+  "5y": { interval: "1w", limit: 261 + BEFORE },
 };
 
 export async function getBinanceQuote(symbol: string): Promise<Quote> {

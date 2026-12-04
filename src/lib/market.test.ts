@@ -68,7 +68,7 @@ describe("no saved answer without an age limit", () => {
     providers({
       finnhub: (u) =>
         u.pathname.endsWith("/quote")
-          ? finnhubQuote(u.searchParams.get("symbol") === "EURUSD" ? 0 : 346.02, secondsAgo(60))
+          ? finnhubQuote(346.02, secondsAgo(60))
           : u.pathname.endsWith("/calendar/earnings")
             ? { earningsCalendar: [{ date: "2027-01-28" }] }
             : u.pathname.endsWith("/stock/earnings")
@@ -79,7 +79,7 @@ describe("no saved answer without an age limit", () => {
     });
     const { getQuotes, getHistory, getBulkPrices, getBulkEarnings } = await load();
     const { getCompanyProfile } = await import("./finnhub");
-    await getQuotes(["AAPL", "BTC-USD", "EURUSD"]);
+    await getQuotes(["AAPL", "BTC-USD", "EUR/USD"]);
     await getHistory("AAPL", "6mo");
     await getHistory("BTC-USD", "6mo");
     await getBulkPrices(["NVDA"]);
@@ -132,12 +132,32 @@ describe("which source is asked", () => {
     expect(hosts().at(-1)).toBe("api.twelvedata.com");
   });
 
-  it("asks Twelve Data for what Finnhub doesn't know", async () => {
-    // an unknown symbol comes back from Finnhub with all figures at zero
-    providers({ finnhub: () => finnhubQuote(0, 0), twelvedata: () => tdQuote("3760.95", secondsAgo(60)) });
+  it("takes gold and currency pairs from Twelve Data at once, but not share classes", async () => {
+    providers({ finnhub: () => finnhubQuote(574.46, secondsAgo(60)), twelvedata: () => tdQuote("3760.95", secondsAgo(60)) });
     const { getQuote } = await load();
     expect((await getQuote("XAU/USD")).price).toBe(3760.95);
+    expect((await getQuote("BRK/B")).price).toBe(574.46);
+    expect(hosts()).toEqual(["api.twelvedata.com", "finnhub.io"]);
+  });
+
+  it("asks Twelve Data when Finnhub is busy", async () => {
+    providers({ finnhub: () => new Response("{}", { status: 429 }), twelvedata: () => tdQuote("346.02", secondsAgo(60)) });
+    const { getQuote } = await load();
+    expect((await getQuote("AAPL")).price).toBe(346.02);
     expect(hosts()).toEqual(["finnhub.io", "api.twelvedata.com"]);
+  });
+
+  // Real answers of 4 December 2026. Twelve Data's free plan had nothing on these tickers
+  // either, but it charges a call for each one, and a request can name 20.
+  it.each([
+    ["zeros", "ZZZZQ1", () => finnhubQuote(0, 0)],
+    ["no access", "7203.T", () => new Response('{"error":"You don\'t have access to this resource."}', { status: 403 })],
+    ["an error text", "^GSPC", () => ({ error: "Market data subscription required for CFD indices." })],
+  ])("doesn't ask Twelve Data about a ticker that Finnhub doesn't have: %s", async (_, symbol, answer) => {
+    providers({ finnhub: answer, twelvedata: () => tdQuote("1", secondsAgo(60)) });
+    const { getQuotes } = await load();
+    expect(await getQuotes([symbol])).toEqual({ quotes: [], failed: [symbol] });
+    expect(hosts()).toEqual(["finnhub.io"]);
   });
 
   it("takes crypto from Binance, and from Twelve Data when Binance refuses", async () => {

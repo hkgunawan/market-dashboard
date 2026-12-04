@@ -3,12 +3,13 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import type { Candle, Quote, Range } from "@/lib/yahoo";
-import type { Supertrend, MacdResult } from "@/lib/indicators";
+import type { Quote, Range } from "@/lib/yahoo";
 import type { CompanyProfile } from "@/lib/finnhub";
+import type { TdReason } from "@/lib/twelvedata";
 import QuoteCard from "@/components/quote-card";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
+import { useChart } from "@/components/use-chart";
 import { isValidSymbol } from "@/lib/symbols";
 import { DEFAULT_WATCHLIST, STORAGE_KEY, canRemove, loadWatchlist, type WatchItem } from "@/lib/watchlist";
 
@@ -28,11 +29,12 @@ const RANGES: { value: Range; label: string }[] = [
   { value: "5y", label: "5Y" },
 ];
 
-interface HistoryPayload {
-  candles: Candle[];
-  supertrend: Supertrend;
-  macd: MacdResult;
-}
+const NO_CHART: Record<TdReason, string> = {
+  busy: "The free chart data allows 8 charts a minute, and this minute is used up. The chart loads by itself in less than a minute.",
+  "used-up": "The free chart data for today is used up. It starts again at 00:00 UTC.",
+  unknown: "The free data sources have no chart for this ticker.",
+  down: "The chart data doesn't answer at the moment. Please try again in a few minutes.",
+};
 
 export default function Dashboard() {
   const [watchlist, setWatchlist] = useState<WatchItem[]>(DEFAULT_WATCHLIST);
@@ -43,8 +45,7 @@ export default function Dashboard() {
   const [candleType, setCandleType] = useState<"candles" | "ha">("ha");
   const [showBuild, setShowBuild] = useState(false);
   const [profile, setProfile] = useState<CompanyProfile | null>(null);
-  const [history, setHistory] = useState<HistoryPayload | null>(null);
-  const [historyError, setHistoryError] = useState<string | null>(null);
+  const { chart, problem } = useChart(selected, range, candleType);
   const [newTicker, setNewTicker] = useState("");
   const [addError, setAddError] = useState<string | null>(null);
 
@@ -116,27 +117,6 @@ export default function Dashboard() {
     };
   }, [symbolsKey]);
 
-  // history for selected symbol/range
-  useEffect(() => {
-    let cancelled = false;
-    // clear the previous symbol/range view while the new one loads
-    /* eslint-disable react-hooks/set-state-in-effect */
-    setHistory(null);
-    setHistoryError(null);
-    /* eslint-enable react-hooks/set-state-in-effect */
-    fetch(`/api/history?symbol=${encodeURIComponent(selected)}&range=${range}&type=${candleType}`)
-      .then(async (res) => {
-        const data = await res.json();
-        if (cancelled) return;
-        if (!res.ok) setHistoryError(data.error ?? "failed to load history");
-        else setHistory(data);
-      })
-      .catch(() => !cancelled && setHistoryError("failed to load history"));
-    return () => {
-      cancelled = true;
-    };
-  }, [selected, range, candleType]);
-
   // fundamentals snapshot for the selected symbol (equities only; crypto → null)
   useEffect(() => {
     let cancelled = false;
@@ -180,8 +160,8 @@ export default function Dashboard() {
   };
 
   const selectedLabel = watchlist.find((w) => w.symbol === selected)?.label ?? selected;
-  const lastTrend = history?.supertrend.direction.filter((v): v is 1 | -1 => v != null).at(-1);
-  const lastHist = history?.macd.hist.filter((v): v is number => v != null).at(-1);
+  const lastTrend = chart?.supertrend.direction.filter((v): v is 1 | -1 => v != null).at(-1);
+  const lastHist = chart?.macd.hist.filter((v): v is number => v != null).at(-1);
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
@@ -394,16 +374,16 @@ export default function Dashboard() {
           </div>
         </div>
         {profile && <CompanySnapshot p={profile} />}
-        {historyError ? (
-          <div className="py-24 text-center font-mono text-sm">
-            <p className="text-[#f85149]">{historyError}</p>
-            <p className="mt-3 text-xs text-[#8b949e]">
-              free-tier data quota may be used up for the moment —{" "}
+        {problem ? (
+          // as high as the chart, so nothing jumps when it comes
+          <div className="flex h-[500px] flex-col items-center justify-center px-4 text-center font-mono text-sm leading-relaxed">
+            <p className="max-w-md text-[#d29922]">{NO_CHART[problem]}</p>
+            <p className="mt-3 text-xs">
               <TvLink symbol={selected} label={`open ${selected} on TradingView ↗`} className="!text-[#58a6ff] hover:underline" />
             </p>
           </div>
-        ) : history ? (
-          <PriceChart candles={history.candles} supertrend={history.supertrend} macd={history.macd} />
+        ) : chart ? (
+          <PriceChart candles={chart.candles} supertrend={chart.supertrend} macd={chart.macd} />
         ) : (
           <div className="h-[500px] animate-pulse rounded bg-[#161b22]" />
         )}

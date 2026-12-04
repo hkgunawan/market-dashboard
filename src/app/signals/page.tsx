@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Quote } from "@/lib/yahoo";
-import type { Supertrend, MacdResult } from "@/lib/indicators";
+import { askChart } from "@/lib/ask-chart";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
 import { loadWatchlist } from "@/lib/watchlist";
@@ -56,6 +56,7 @@ export default function Signals() {
   // fund filings take about 20 seconds the first time, so nothing else waits for them.
   useEffect(() => {
     let cancelled = false;
+    const stop = new AbortController();
     const watch = loadWatchlist(); // the same list as on the home page
     const fill = (columns: (symbol: string) => Partial<Row>) => {
       if (!cancelled) setRows((prev) => prev.map((r) => ({ ...r, ...columns(r.symbol) })));
@@ -72,7 +73,7 @@ export default function Signals() {
       );
 
     for (const { symbol } of watch) {
-      getJson<{ supertrend: Supertrend; macd: MacdResult }>(`/api/history?symbol=${encodeURIComponent(symbol)}&range=6mo`)
+      askChart(symbol, "6mo", "candles", { signal: stop.signal })
         .then((h) => ({ trend: last(h.supertrend.direction), momentum: last(h.macd.hist) }))
         .catch(() => ({ trend: null, momentum: null }))
         .then((columns) => fill((s) => (s === symbol ? columns : {})));
@@ -90,6 +91,7 @@ export default function Signals() {
 
     return () => {
       cancelled = true;
+      stop.abort();
     };
   }, []);
 
