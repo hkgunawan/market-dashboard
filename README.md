@@ -108,6 +108,8 @@ The Flips page is a good example, because its documents are in the repo:
 2. **[The plan](docs/superpowers/plans/2026-08-15-signal-flips.md)** split the work into small tasks, each with its own tests.
 3. **Claude Code** worked through the tasks. The tests and CI decided when a task was done.
 
+Its working rules are in [`CLAUDE.md`](CLAUDE.md). Many of them come from a mistake that happened here.
+
 More than 200 unit tests and the linter run on every push.
 
 **Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · lightweight-charts · Google Gemini · Vitest · GitHub Actions · Vercel
