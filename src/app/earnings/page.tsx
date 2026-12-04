@@ -5,21 +5,11 @@ import Link from "next/link";
 import type { EarningsInfo } from "@/lib/finnhub";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
+import { loadWatchlist } from "@/lib/watchlist";
 
 // Upcoming earnings dates for the watchlist's stocks, with each company's recent
 // beat/miss track record. Crypto and ETFs (no earnings) are omitted. Reuses the
 // same watchlist the rest of the app shares — no separate state.
-
-interface WatchItem {
-  symbol: string;
-  label?: string;
-}
-const DEFAULT_WATCHLIST: WatchItem[] = [
-  { symbol: "PAXG-USD", label: "Gold (PAXG)" },
-  { symbol: "QQQ", label: "Nasdaq 100 (QQQ)" },
-  { symbol: "BTC-USD", label: "Bitcoin" },
-];
-const STORAGE_KEY = "md.watchlist.v2";
 
 const HOUR_LABEL: Record<string, string> = { bmo: "before open", amc: "after close", dmh: "during hours" };
 const HOUR_SHORT: Record<string, string> = { bmo: "BMO", amc: "AMC", dmh: "DMH" };
@@ -47,30 +37,41 @@ function whenLabel(date: string): string {
 const fmtDate = (d: string) =>
   new Date(d + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
 
+interface Payload {
+  earnings: EarningsInfo[];
+  failed: string[]; // no answer from the source, which is not the same as no earnings
+}
+
 export default function Earnings() {
-  const [earnings, setEarnings] = useState<EarningsInfo[] | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [data, setData] = useState<Payload | null>(null);
+  const [error, setError] = useState(false);
 
   useEffect(() => {
-    let watch: WatchItem[] = DEFAULT_WATCHLIST;
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) watch = JSON.parse(raw);
-    } catch {
-      /* defaults */
-    }
-    const symbols = watch.map((w) => w.symbol).join(",");
-    fetch(`/api/earnings?symbols=${encodeURIComponent(symbols)}`)
-      .then(async (res) => {
-        const data = await res.json();
-        if (!res.ok) setError(data.error ?? "failed to load");
-        else setEarnings(data.earnings ?? []);
-      })
-      .catch(() => setError("failed to load"));
+    const symbols = loadWatchlist().map((w) => w.symbol).join(",");
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+
+    // Finnhub's free plan allows 60 calls a minute. When they are used up, ask again a
+    // minute later, at most twice.
+    const load = async (triesLeft: number) => {
+      const answer: Payload | null = await fetch(`/api/earnings?symbols=${encodeURIComponent(symbols)}`)
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null);
+      if (cancelled) return;
+      if (answer) setData(answer);
+      setError(!answer);
+      if (triesLeft > 0 && (!answer || answer.failed.length > 0)) timer = setTimeout(() => load(triesLeft - 1), 60_000);
+    };
+
+    load(2);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
   }, []);
 
   // soonest report first; companies with no scheduled date go last
-  const sorted = [...(earnings ?? [])].sort((a, b) => {
+  const sorted = [...(data?.earnings ?? [])].sort((a, b) => {
     if (a.nextDate && b.nextDate) return a.nextDate.localeCompare(b.nextDate);
     if (a.nextDate) return -1;
     if (b.nextDate) return 1;
@@ -83,7 +84,7 @@ export default function Earnings() {
         <h1 className="font-mono text-lg text-[#e6edf3]">
           <span className="text-[#3fb950]">$</span> earnings
         </h1>
-        <nav className="flex gap-4 font-mono text-xs text-[#8b949e]">
+        <nav className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-[#8b949e]">
           <Link href="/" className="hover:text-[#e6edf3]">
             ← markets
           </Link>
@@ -115,16 +116,24 @@ export default function Earnings() {
         estimate · <span className="text-[#8b949e]">Track record</span>: last 4 quarters (▲ beat / ▼ miss)
       </p>
 
-      {error && <p className="py-12 text-center font-mono text-sm text-[#f85149]">{error}</p>}
+      {error && !data && (
+        <p className="py-12 text-center font-mono text-sm text-[#f85149]">couldn&apos;t load the earnings calendar</p>
+      )}
 
-      {!earnings && !error && (
+      {!data && !error && (
         <div className="py-16 text-center font-mono text-sm text-[#8b949e]">
           <p>checking the earnings calendar…</p>
           <div className="mx-auto mt-6 h-1 w-48 animate-pulse rounded bg-[#21262d]" />
         </div>
       )}
 
-      {earnings && sorted.length === 0 && !error && (
+      {data && data.failed.length > 0 && (
+        <p className="mb-4 font-mono text-xs text-[#d29922]">
+          no answer from the source for {data.failed.join(", ")} at the moment
+        </p>
+      )}
+
+      {data && sorted.length === 0 && data.failed.length === 0 && (
         <div className="rounded-lg border border-[#30363d] bg-[#0d1117] p-8 text-center font-mono text-sm text-[#8b949e]">
           <p>No stocks with earnings on your watchlist.</p>
           <p className="mt-2 text-xs text-[#7d8590]">
@@ -138,7 +147,7 @@ export default function Earnings() {
         </div>
       )}
 
-      {earnings && sorted.length > 0 && (
+      {sorted.length > 0 && (
         <section className="overflow-x-auto rounded-lg border border-[#30363d] bg-[#0d1117]">
           <table className="w-full text-left">
             <thead>

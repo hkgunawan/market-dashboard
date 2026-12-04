@@ -6,6 +6,7 @@ import type { InsiderBuy, InsiderReport } from "@/lib/openinsider";
 import { useTableSort, SortTh } from "@/components/sortable";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
+import { usePrices } from "@/components/use-prices";
 import BriefNote from "@/components/brief-note";
 import briefFile from "@/data/brief.json";
 
@@ -18,7 +19,7 @@ function parsePrice(s: string): number | null {
 // Lower = you'd pay near their entry; high = the move already happened (you'd be chasing).
 function VsNow({ buy, now }: { buy: number | null; now: number | undefined }) {
   if (buy == null) return <span className="font-mono text-xs text-[#7d8590]">—</span>;
-  if (now == null) return <span className="font-mono text-xs text-[#7d8590]" title="needs TWELVEDATA_API_KEY for US stock prices">—</span>;
+  if (now == null) return <span className="font-mono text-xs text-[#7d8590]" title="no current price">—</span>;
   const pct = ((now - buy) / buy) * 100;
   const color = pct <= 10 ? "text-[#3fb950]" : pct <= 40 ? "text-[#d29922]" : "text-[#f85149]";
   return (
@@ -156,7 +157,7 @@ function BuyTable({
                   )}
                 </div>
               ) : (
-                <span className="truncate">
+                <span className="block truncate">
                   {r.insiders}
                   {r.title && <span className="text-[#7d8590]"> · {r.title}</span>}
                 </span>
@@ -181,33 +182,17 @@ function BuyTable({
 
 export default function Insiders() {
   const [report, setReport] = useState<InsiderReport | null>(null);
-  const [prices, setPrices] = useState<Record<string, number>>({});
-  const [error, setError] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     fetch("/api/insider-buys")
-      .then(async (res) => {
-        const data = await res.json();
-        if (!res.ok) setError(data.error ?? "failed to load");
-        else setReport(data);
-      })
-      .catch(() => setError("failed to load"));
+      .then((res) => (res.ok ? res.json() : Promise.reject()))
+      .then(setReport)
+      .catch(() => setFailed(true));
   }, []);
 
-  // current prices for the listed tickers → "vs now" column (US equities need a Twelve Data key)
-  useEffect(() => {
-    if (!report) return;
-    const tickers = [...new Set([...report.clusterBuys, ...report.bigBuys].map((r) => r.ticker))].filter(Boolean);
-    if (tickers.length === 0) return;
-    fetch(`/api/prices?symbols=${encodeURIComponent(tickers.join(","))}`)
-      .then((res) => res.json())
-      .then((data: { quotes?: { symbol: string; price: number }[] }) => {
-        const map: Record<string, number> = {};
-        for (const q of data.quotes ?? []) map[q.symbol.toUpperCase()] = q.price;
-        setPrices(map);
-      })
-      .catch(() => {});
-  }, [report]);
+  // current prices for the listed tickers → "Now" and "vs now"
+  const prices = usePrices(report ? [...report.clusterBuys, ...report.bigBuys].map((r) => r.ticker).filter(Boolean) : []);
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
@@ -215,7 +200,7 @@ export default function Insiders() {
         <h1 className="font-mono text-lg text-[#e6edf3]">
           <span className="text-[#3fb950]">$</span> insider-buys
         </h1>
-        <nav className="flex gap-4 font-mono text-xs text-[#8b949e]">
+        <nav className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-[#8b949e]">
           <Link href="/" className="hover:text-[#e6edf3]">
             ← markets
           </Link>
@@ -252,8 +237,12 @@ export default function Insiders() {
 
       <BriefNote brief={briefFile.brief} />
 
-      {error && <p className="py-12 text-center font-mono text-sm text-[#f85149]">{error}</p>}
-      {!report && !error && (
+      {failed && (
+        <p className="py-12 text-center font-mono text-sm text-[#d29922]">
+          openinsider.com, the source of these tables, doesn&apos;t answer at the moment. Please try again in a few minutes.
+        </p>
+      )}
+      {!report && !failed && (
         <div className="py-16 text-center font-mono text-sm text-[#8b949e]">
           <p>reading Form 4 filings…</p>
           <div className="mx-auto mt-6 h-1 w-48 animate-pulse rounded bg-[#21262d]" />

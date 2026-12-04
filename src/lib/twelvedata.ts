@@ -28,7 +28,11 @@ async function td<T>(path: string, params: Record<string, string>, apiKey?: stri
   const key = apiKey ?? process.env.TWELVEDATA_API_KEY;
   if (!key) throw new Error("TWELVEDATA_API_KEY not set");
   const qs = new URLSearchParams({ ...params, apikey: key, timezone: "UTC" });
-  const res = await fetch(`${BASE}${path}?${qs}`, { next: { revalidate: 45 } });
+  // Never `next: { revalidate }` for a price or a chart. Next hands out the last saved
+  // answer first, however old it is, and asks for a new one afterwards. This site has few
+  // visitors, so the first one got prices from two weeks ago. The caches that are left
+  // (cache.ts and the CDN header) both have a hard limit on age.
+  const res = await fetch(`${BASE}${path}?${qs}`, { cache: "no-store" });
   const data = (await res.json()) as T & TdError;
   if (!res.ok || data.status === "error") {
     throw new Error(`Twelve Data: ${data.message ?? res.status}`);

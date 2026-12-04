@@ -1,6 +1,8 @@
 // Finnhub — real-time US stock quotes. Free tier: 60 calls/min, no card, free forever.
-// Used for the insider-buys / smart-money tables, which need many prices at once —
-// far more headroom than Twelve Data's 8/min. Active only when FINNHUB_API_KEY is set.
+// Used for the watchlist cards and for the insider-buys / smart-money tables, which need
+// many prices at once — far more headroom than Twelve Data's 8/min. Active only when
+// FINNHUB_API_KEY is set. Prices and company data are always fetched anew: see the note
+// in twelvedata.ts on why `next: { revalidate }` is not used for anything that moves.
 
 import type { Quote } from "./yahoo";
 
@@ -20,9 +22,7 @@ export async function getFinnhubQuote(symbol: string): Promise<Quote> {
   const token = process.env.FINNHUB_API_KEY;
   if (!token) throw new Error("FINNHUB_API_KEY not set");
   const sym = toFinnhubSymbol(symbol);
-  const res = await fetch(`${BASE}/quote?symbol=${encodeURIComponent(sym)}&token=${token}`, {
-    next: { revalidate: 600 },
-  });
+  const res = await fetch(`${BASE}/quote?symbol=${encodeURIComponent(sym)}&token=${token}`, { cache: "no-store" });
   if (!res.ok) throw new Error(`Finnhub responded ${res.status} for ${symbol}`);
   const d = (await res.json()) as { c: number; d: number | null; dp: number | null; pc: number; t: number };
   // c = current price; an unknown symbol comes back all-zero
@@ -52,37 +52,47 @@ export interface CompanyProfile {
   eps: number | null;
 }
 
+// One answer about a company. null means that the free plan has nothing on this symbol
+// (403, foreign shares). Any other refusal is thrown, above all "too many requests": it
+// must never be saved as "this is not a company" or "no earnings".
+async function ask<T>(path: string): Promise<T | null> {
+  const res = await fetch(`${BASE}/${path}&token=${process.env.FINNHUB_API_KEY}`, { cache: "no-store" });
+  if (res.status === 403) return null;
+  if (!res.ok) throw new Error(`Finnhub responded ${res.status} for ${path.split("&")[0]}`);
+  return res.json();
+}
+
+interface ProfileAnswer {
+  name?: string;
+  finnhubIndustry?: string;
+  marketCapitalization?: number;
+  exchange?: string;
+  weburl?: string;
+}
+
 // Fundamentals snapshot for an equity (free tier: profile2 + basic metrics).
-// Returns null for non-equities (crypto, unknown symbols) so the UI can hide it.
+// Returns null for non-equities (funds, unknown symbols) so the UI can hide it.
 export async function getCompanyProfile(symbol: string): Promise<CompanyProfile | null> {
-  const token = process.env.FINNHUB_API_KEY;
-  if (!token) return null;
-  const sym = toFinnhubSymbol(symbol);
-  try {
-    const [pRes, mRes] = await Promise.all([
-      fetch(`${BASE}/stock/profile2?symbol=${encodeURIComponent(sym)}&token=${token}`, { next: { revalidate: 86_400 } }),
-      fetch(`${BASE}/stock/metric?symbol=${encodeURIComponent(sym)}&metric=all&token=${token}`, {
-        next: { revalidate: 86_400 },
-      }),
-    ]);
-    const p = pRes.ok ? await pRes.json() : {};
-    if (!p || !p.name) return null; // no profile → not an equity we can describe
-    const m = (mRes.ok ? (await mRes.json())?.metric : {}) ?? {};
-    return {
-      name: p.name,
-      industry: p.finnhubIndustry || null,
-      marketCap: p.marketCapitalization ?? null,
-      exchange: p.exchange || null,
-      weburl: p.weburl || null,
-      peTTM: m.peTTM ?? null,
-      high52: m["52WeekHigh"] ?? null,
-      low52: m["52WeekLow"] ?? null,
-      divYield: m.dividendYieldIndicatedAnnual ?? null,
-      eps: m.epsTTM ?? null,
-    };
-  } catch {
-    return null;
-  }
+  if (!hasFinnhub()) return null;
+  const sym = encodeURIComponent(toFinnhubSymbol(symbol));
+  const [p, metrics] = await Promise.all([
+    ask<ProfileAnswer>(`stock/profile2?symbol=${sym}`),
+    ask<{ metric?: Record<string, number | null> }>(`stock/metric?symbol=${sym}&metric=all`),
+  ]);
+  if (!p?.name) return null; // no profile → not an equity we can describe
+  const m = metrics?.metric ?? {};
+  return {
+    name: p.name,
+    industry: p.finnhubIndustry || null,
+    marketCap: p.marketCapitalization ?? null,
+    exchange: p.exchange || null,
+    weburl: p.weburl || null,
+    peTTM: m.peTTM ?? null,
+    high52: m["52WeekHigh"] ?? null,
+    low52: m["52WeekLow"] ?? null,
+    divYield: m.dividendYieldIndicatedAnnual ?? null,
+    eps: m.epsTTM ?? null,
+  };
 }
 
 export interface EarningsSurprise {
@@ -101,49 +111,40 @@ export interface EarningsInfo {
   history: EarningsSurprise[]; // most recent first, up to 4 quarters
 }
 
+interface CalendarAnswer {
+  earningsCalendar?: { date?: string; hour?: string; epsEstimate?: number | null; revenueEstimate?: number | null }[];
+}
+
 // Next earnings date + recent EPS surprise history for an equity (free tier:
 // /calendar/earnings + /stock/earnings). Returns null for anything without
-// earnings — crypto, ETFs, unknown symbols — so the UI can omit it.
+// earnings — funds, unknown symbols — so the UI can omit it.
 export async function getEarnings(symbol: string): Promise<EarningsInfo | null> {
-  const token = process.env.FINNHUB_API_KEY;
-  if (!token) return null;
-  const sym = toFinnhubSymbol(symbol);
+  if (!hasFinnhub()) throw new Error("FINNHUB_API_KEY not set");
+  const sym = encodeURIComponent(toFinnhubSymbol(symbol));
   const from = new Date().toISOString().slice(0, 10);
   const to = new Date(Date.now() + 180 * 86_400_000).toISOString().slice(0, 10);
-  try {
-    const [calRes, histRes] = await Promise.all([
-      fetch(`${BASE}/calendar/earnings?from=${from}&to=${to}&symbol=${encodeURIComponent(sym)}&token=${token}`, {
-        next: { revalidate: 21_600 },
-      }),
-      fetch(`${BASE}/stock/earnings?symbol=${encodeURIComponent(sym)}&token=${token}`, { next: { revalidate: 21_600 } }),
-    ]);
-    const cal = calRes.ok ? await calRes.json() : null;
-    const hist = histRes.ok ? await histRes.json() : null;
-    type CalRow = { date?: string; hour?: string; epsEstimate?: number | null; revenueEstimate?: number | null };
-    const upcoming = ((cal?.earningsCalendar ?? []) as CalRow[])
-      .filter((e) => e.date && e.date >= from)
-      .sort((a, b) => a.date!.localeCompare(b.date!))[0];
-    type HistRow = { period: string; actual: number | null; estimate: number | null; surprisePercent: number | null };
-    const history: EarningsSurprise[] = Array.isArray(hist)
-      ? (hist as HistRow[]).slice(0, 4).map((h) => ({
-          period: h.period,
-          actual: h.actual ?? null,
-          estimate: h.estimate ?? null,
-          surprisePercent: h.surprisePercent ?? null,
-        }))
-      : [];
-    if (!upcoming && history.length === 0) return null; // no earnings → not an equity we track here
-    return {
-      symbol: symbol.toUpperCase(),
-      nextDate: upcoming?.date ?? null,
-      nextHour: upcoming?.hour || null,
-      epsEstimate: upcoming?.epsEstimate ?? null,
-      revenueEstimate: upcoming?.revenueEstimate ?? null,
-      history,
-    };
-  } catch {
-    return null;
-  }
+  const [calendar, reports] = await Promise.all([
+    ask<CalendarAnswer>(`calendar/earnings?symbol=${sym}&from=${from}&to=${to}`),
+    ask<EarningsSurprise[]>(`stock/earnings?symbol=${sym}`),
+  ]);
+  const upcoming = (calendar?.earningsCalendar ?? [])
+    .filter((e) => e.date && e.date >= from)
+    .sort((a, b) => a.date!.localeCompare(b.date!))[0];
+  const history: EarningsSurprise[] = (reports ?? []).slice(0, 4).map((h) => ({
+    period: h.period,
+    actual: h.actual ?? null,
+    estimate: h.estimate ?? null,
+    surprisePercent: h.surprisePercent ?? null,
+  }));
+  if (!upcoming && history.length === 0) return null; // no earnings → not an equity we track here
+  return {
+    symbol: symbol.toUpperCase(),
+    nextDate: upcoming?.date ?? null,
+    nextHour: upcoming?.hour || null,
+    epsEstimate: upcoming?.epsEstimate ?? null,
+    revenueEstimate: upcoming?.revenueEstimate ?? null,
+    history,
+  };
 }
 
 // Strip corporate-form noise that breaks Finnhub's search ("ASML HLDG NV" → "ASML").

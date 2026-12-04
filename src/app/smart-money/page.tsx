@@ -6,6 +6,7 @@ import type { FundMove, IssuerSignal, SmartMoneyReport } from "@/lib/edgar";
 import { useTableSort, SortTh } from "@/components/sortable";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
+import { usePrices } from "@/components/use-prices";
 
 const fmtM = (n: number) =>
   Math.abs(n) >= 1_000_000_000 ? `$${(n / 1_000_000_000).toFixed(1)}B` : `$${Math.round(n / 1_000_000)}M`;
@@ -49,7 +50,6 @@ function VsLevel({ held, now }: { held: number | null; now: number | undefined }
 export default function SmartMoney() {
   const [report, setReport] = useState<SmartMoneyReport | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [prices, setPrices] = useState<Record<string, number>>({});
 
   useEffect(() => {
     fetch("/api/smart-money")
@@ -61,20 +61,8 @@ export default function SmartMoney() {
       .catch(() => setError("failed to load"));
   }, []);
 
-  // current prices for the resolved tickers → "Now" / "vs" columns (bulk, fast — fills every row)
-  useEffect(() => {
-    if (!report) return;
-    const tickers = [...new Set(report.topAccumulated.map((s) => s.ticker))].filter((t): t is string => !!t);
-    if (tickers.length === 0) return;
-    fetch(`/api/prices?symbols=${encodeURIComponent(tickers.join(","))}`)
-      .then((res) => res.json())
-      .then((data: { quotes?: { symbol: string; price: number }[] }) => {
-        const map: Record<string, number> = {};
-        for (const q of data.quotes ?? []) map[q.symbol.toUpperCase()] = q.price;
-        setPrices(map);
-      })
-      .catch(() => {});
-  }, [report]);
+  // current prices for the resolved tickers → "Now" / "vs" columns
+  const prices = usePrices((report?.topAccumulated ?? []).map((s) => s.ticker).filter((t): t is string => !!t));
 
   const priceNow = (s: IssuerSignal) => (s.ticker ? prices[s.ticker.toUpperCase()] : undefined);
   const { sorted, sort, toggle } = useTableSort<IssuerSignal>(
@@ -99,7 +87,7 @@ export default function SmartMoney() {
         <h1 className="font-mono text-lg text-[#e6edf3]">
           <span className="text-[#3fb950]">$</span> smart-money
         </h1>
-        <nav className="flex gap-4 font-mono text-xs text-[#8b949e]">
+        <nav className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-[#8b949e]">
           <Link href="/" className="hover:text-[#e6edf3]">
             ← markets
           </Link>
@@ -180,7 +168,7 @@ export default function SmartMoney() {
                       sortKey="now"
                       sort={sort}
                       onSort={toggle}
-                      title="current price (US stocks need a free Twelve Data key)"
+                      title="current price"
                       className="py-2 pr-4 text-right"
                     />
                     <SortTh

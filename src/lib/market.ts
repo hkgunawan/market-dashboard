@@ -1,10 +1,12 @@
 // Provider facade with graceful degradation:
-//   crypto (X-USD)  -> Binance (no key)
-//   everything else -> Twelve Data when TWELVEDATA_API_KEY is set, else Yahoo
-//   Yahoo is the keyless local-dev path only. It is NOT a fallback when Twelve
-//   Data errors: Yahoo blanket-429s datacenter IPs (Vercel, GitHub Actions), so
-//   in production that fallback never succeeded — it only added up to ~2s of
-//   retry backoff to every request that was already failing.
+//   crypto (X-USD)      -> Binance (no key), then Twelve Data
+//   stock prices        -> Finnhub (60 calls a minute), then Twelve Data (8 a minute),
+//                          which also knows forex and some foreign shares
+//   stock charts        -> Twelve Data: Finnhub has no free history
+//   no keys at all      -> Yahoo, the keyless local-dev path only. It is NOT a fallback
+//                          in production: Yahoo blanket-429s datacenter IPs (Vercel,
+//                          GitHub Actions), so it only added ~2s of retry backoff to
+//                          every request that was already failing.
 // All results go through the TTL cache so UI polling never bursts the upstreams.
 
 import { cached } from "./cache";
@@ -15,33 +17,45 @@ import { getHistory as yahooHistory, getQuote as yahooQuote, type Candle, type Q
 
 export type { Candle, Quote, Range };
 
-// Crypto symbol in Twelve Data's notation: BTC-USD -> BTC/USD (used as the
-// fallback when Binance blocks the caller — e.g. it rejects datacenter IPs,
-// so Binance works in local dev but not from Vercel's serverless region).
+// Crypto symbol in Twelve Data's notation: BTC-USD -> BTC/USD.
 function toTdCrypto(symbol: string): string {
   return symbol.toUpperCase().replace(/-USD$/, "/USD");
 }
 
+// The page calls every price "now". So a price that is clearly old counts as missing,
+// whatever went wrong on the way here. Around a holiday the US market can be closed for
+// four days in a row, so the limit is a week.
+const MAX_PRICE_AGE_S = 7 * 86_400;
+
+function recent(q: Quote): Quote {
+  if (q.marketTime && Date.now() / 1000 - q.marketTime > MAX_PRICE_AGE_S) {
+    throw new Error(`${q.symbol}: the last price is from ${new Date(q.marketTime * 1000).toISOString().slice(0, 10)}`);
+  }
+  return q;
+}
+
 export async function getQuote(symbol: string): Promise<Quote> {
-  const isCrypto = Boolean(toBinancePair(symbol));
-  // crypto (Binance, no limit) stays fresh; stocks/ETFs cache longer to respect Twelve Data's 8 req/min free tier
-  const ttl = isCrypto ? 45_000 : 10 * 60_000;
-  return cached(`quote:${symbol}`, ttl, async () => {
-    if (isCrypto) {
+  if (toBinancePair(symbol)) {
+    return cached(`quote:${symbol}`, 45_000, async () => {
       try {
-        return await getBinanceQuote(symbol);
+        return recent(await getBinanceQuote(symbol));
       } catch (e) {
-        // Binance is blocked from some hosts (e.g. Vercel) — fall back to Twelve Data
-        if (hasTwelveData()) {
-          const q = await getTdQuote(toTdCrypto(symbol));
-          return { ...q, symbol: symbol.toUpperCase() }; // normalize BTC/USD back to BTC-USD
-        }
-        throw e;
+        if (!hasTwelveData()) throw e;
+        const q = await getTdQuote(toTdCrypto(symbol));
+        return recent({ ...q, symbol: symbol.toUpperCase() }); // normalize BTC/USD back to BTC-USD
       }
+    });
+  }
+  if (hasFinnhub()) {
+    try {
+      return await cached(`quote:${symbol}`, 60_000, async () => recent(await getFinnhubQuote(symbol)));
+    } catch (e) {
+      if (!hasTwelveData()) throw e;
     }
-    if (hasTwelveData()) return getTdQuote(symbol);
-    return yahooQuote(symbol);
-  });
+  }
+  // kept for 10 minutes: Twelve Data's 8 calls a minute also have to feed the charts
+  if (hasTwelveData()) return cached(`quote:td:${symbol}`, 10 * 60_000, async () => recent(await getTdQuote(symbol)));
+  return cached(`quote:yahoo:${symbol}`, 10 * 60_000, () => yahooQuote(symbol));
 }
 
 export async function getHistory(symbol: string, range: Range): Promise<Candle[]> {
@@ -53,7 +67,6 @@ export async function getHistory(symbol: string, range: Range): Promise<Candle[]
       try {
         return await getBinanceHistory(symbol, range);
       } catch (e) {
-        // Binance is blocked from some hosts (e.g. Vercel) — fall back to Twelve Data
         if (hasTwelveData()) return await getTdHistory(toTdCrypto(symbol), range);
         throw e;
       }
@@ -63,18 +76,14 @@ export async function getHistory(symbol: string, range: Range): Promise<Candle[]
   });
 }
 
-// Sequential — a parallel burst is what trips upstream rate limiters.
 export async function getQuotes(symbols: string[]): Promise<{ quotes: Quote[]; failed: string[] }> {
-  const quotes: Quote[] = [];
-  const failed: string[] = [];
-  for (const symbol of symbols) {
-    try {
-      quotes.push(await getQuote(symbol));
-    } catch {
-      failed.push(symbol);
-    }
-  }
-  return { quotes, failed };
+  // Yahoo blocks a burst of calls, so without any key it is one at a time
+  const width = hasFinnhub() || hasTwelveData() ? 5 : 1;
+  const results = await mapPool(symbols, width, (symbol) => getQuote(symbol).catch(() => null));
+  return {
+    quotes: results.filter((q): q is Quote => q != null),
+    failed: symbols.filter((_, i) => results[i] == null),
+  };
 }
 
 // Run an async fn over items with bounded concurrency (fast, but not an unbounded burst).
@@ -97,7 +106,7 @@ async function mapPool<T, R>(items: T[], limit: number, fn: (item: T) => Promise
 export async function getBulkPrices(symbols: string[]): Promise<{ quotes: Quote[]; failed: string[] }> {
   if (!hasFinnhub()) return getQuotes(symbols);
   const fetchOne = (symbol: string) =>
-    cached(`finnhub:${symbol}`, 10 * 60_000, () => getFinnhubQuote(symbol)).catch(() => null);
+    cached(`finnhub:${symbol}`, 10 * 60_000, async () => recent(await getFinnhubQuote(symbol))).catch(() => null);
 
   // First pass (modest concurrency to avoid bursting past Finnhub's rate limit)…
   const bySymbol = new Map<string, Quote>();
@@ -117,13 +126,17 @@ export async function getBulkPrices(symbols: string[]): Promise<{ quotes: Quote[
   return { quotes, failed };
 }
 
-// Next earnings date + recent surprises for a set of symbols (Finnhub only).
-// Non-equities (crypto, ETFs) resolve to null and are dropped. Each cached 6h —
-// earnings dates barely change intraday.
-export async function getBulkEarnings(symbols: string[]): Promise<EarningsInfo[]> {
-  if (!hasFinnhub()) return [];
-  const fetchOne = (symbol: string) =>
-    cached(`earnings:${symbol}`, 6 * 60 * 60_000, () => getEarnings(symbol)).catch(() => null);
-  const results = await mapPool(symbols, 6, fetchOne);
-  return results.filter((e): e is EarningsInfo => e != null);
+// Next earnings date + recent surprises for a set of symbols (Finnhub only). What has no
+// earnings (crypto, funds) is left out. `failed` names the symbols without an answer, so
+// the page doesn't have to call them "no earnings". Each cached 6h: the dates barely move.
+export async function getBulkEarnings(symbols: string[]): Promise<{ earnings: EarningsInfo[]; failed: string[] }> {
+  const companies = symbols.filter((s) => !toBinancePair(s)); // crypto: nothing to ask
+  // null = has no earnings, undefined = no answer
+  const results = await mapPool(companies, 6, (symbol) =>
+    cached(`earnings:${symbol}`, 6 * 60 * 60_000, () => getEarnings(symbol)).catch(() => undefined)
+  );
+  return {
+    earnings: results.filter((e): e is EarningsInfo => e != null),
+    failed: companies.filter((_, i) => results[i] === undefined),
+  };
 }

@@ -20,7 +20,7 @@ export default function QuoteCard({ quote, label, selected, onSelect, onRemove }
     <div className="group relative">
       <button
         onClick={onSelect}
-        className={`block w-full rounded-lg border p-4 text-left transition-colors ${
+        className={`flex h-full w-full flex-col rounded-lg border p-4 text-left transition-colors ${
           selected ? "border-emerald-500/60 bg-emerald-500/5" : "border-[#30363d] bg-[#0d1117] hover:border-[#8b949e]"
         }`}
       >

@@ -71,7 +71,7 @@ async function fetchChart(symbol: string, range: Range): Promise<YahooChartRespo
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, {
       headers: { "User-Agent": UA },
-      next: { revalidate: 60 },
+      cache: "no-store",
     });
     if (res.ok) return res.json();
     if (res.status === 429 && attempt < 2) {

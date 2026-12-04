@@ -15,7 +15,7 @@ export default function BriefNote({ brief }: { brief: Brief | null }) {
 
   return (
     <aside className="mb-6 rounded border border-[#21262d] bg-[#0d1117] p-4">
-      <div className="mb-2 flex items-baseline gap-2 font-mono text-[11px] text-[#7d8590]">
+      <div className="mb-2 flex flex-wrap items-baseline gap-x-2 font-mono text-[11px] text-[#7d8590]">
         <span className="text-[#8b949e]">what stands out</span>
         <span aria-hidden>·</span>
         {/* Labelled as machine-written on purpose: the reader should weigh it

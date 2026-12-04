@@ -32,7 +32,9 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#010409] text-[#e6edf3]">
+      {/* Not a flex column: there, a page with auto margins takes the width of its widest
+          table, and on a phone the whole page is cut off. */}
+      <body className="min-h-full bg-[#010409] text-[#e6edf3]">
         {children}
         <Analytics />
       </body>

@@ -4,6 +4,7 @@
 // insiders SELL for a hundred reasons, but BUY for only one.
 
 import { cached } from "./cache";
+import { retry } from "./retry";
 
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36";
 
@@ -53,6 +54,7 @@ async function fetchRows(path: string): Promise<string[][]> {
   const res = await fetch(`http://openinsider.com/${path}`, {
     headers: { "User-Agent": UA },
     cache: "no-store",
+    signal: AbortSignal.timeout(10_000), // on a bad day it can take 40 seconds to say nothing
   });
   if (!res.ok) throw new Error(`openinsider ${res.status}`);
   const html = await res.text();
@@ -113,5 +115,6 @@ async function buildReport(): Promise<InsiderReport> {
 }
 
 export async function getInsiderReport(): Promise<InsiderReport> {
-  return cached("openinsider:report", 30 * 60_000, buildReport);
+  // now and then the site answers without its table, and a moment later it is there again
+  return cached("openinsider:report", 30 * 60_000, () => retry(buildReport, [1000, 3000]));
 }

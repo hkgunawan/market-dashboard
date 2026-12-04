@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
+/* The site is dark for everyone. With a light version of these two colours, a visitor
+   whose system is in light mode got near-white text on a white page. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --background: #010409;
+  --foreground: #e6edf3;
 }
 
 @theme inline {
@@ -10,13 +13,6 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {

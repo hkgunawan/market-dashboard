@@ -8,6 +8,8 @@ export async function GET(req: NextRequest) {
   if (symbols.length === 0) {
     return NextResponse.json({ error: "symbols query param required" }, { status: 400 });
   }
-  // upstream values are cached 6h; an hour at the CDN keeps repeat views free
-  return NextResponse.json({ earnings: await getBulkEarnings(symbols) }, { headers: cdnCache(3600) });
+  const data = await getBulkEarnings(symbols);
+  // upstream values are cached 6h; an hour at the CDN keeps repeat views free. An answer
+  // with gaps is kept only briefly.
+  return NextResponse.json(data, { headers: cdnCache(data.failed.length ? 15 : 3600) });
 }

@@ -14,7 +14,7 @@ export default function Flips() {
     <main className="mx-auto max-w-6xl px-4 py-8">
       <header className="mb-4 flex flex-wrap items-baseline justify-between gap-3">
         <h1 className="font-mono text-lg text-[#e6edf3]">flips</h1>
-        <nav className="flex gap-4 font-mono text-xs text-[#8b949e]">
+        <nav className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-[#8b949e]">
           <Link href="/" className="hover:text-[#e6edf3]">← markets</Link>
           <Link href="/signals" className="text-[#3fb950] hover:text-[#e6edf3]">signals →</Link>
           <Link href="/insiders" className="text-[#58a6ff] hover:text-[#e6edf3]">insider-buys →</Link>

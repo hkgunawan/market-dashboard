@@ -10,24 +10,14 @@ import QuoteCard from "@/components/quote-card";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
 import { isValidSymbol } from "@/lib/symbols";
+import { DEFAULT_WATCHLIST, STORAGE_KEY, canRemove, loadWatchlist, type WatchItem } from "@/lib/watchlist";
 
 // lightweight-charts is the heaviest dependency and only renders client-side —
 // defer it out of the initial bundle so first paint (watchlist) is fast.
 const PriceChart = dynamic(() => import("@/components/price-chart"), {
   ssr: false,
-  loading: () => <div className="h-[420px] animate-pulse rounded bg-[#161b22]" />,
+  loading: () => <div className="h-[500px] animate-pulse rounded bg-[#161b22]" />,
 });
-
-interface WatchItem {
-  symbol: string;
-  label?: string;
-}
-
-const DEFAULT_WATCHLIST: WatchItem[] = [
-  { symbol: "PAXG-USD", label: "Gold (PAXG)" },
-  { symbol: "QQQ", label: "Nasdaq 100 (QQQ)" },
-  { symbol: "BTC-USD", label: "Bitcoin" },
-];
 
 const RANGES: { value: Range; label: string }[] = [
   { value: "1d", label: "1D" },
@@ -37,8 +27,6 @@ const RANGES: { value: Range; label: string }[] = [
   { value: "1y", label: "1Y" },
   { value: "5y", label: "5Y" },
 ];
-
-const STORAGE_KEY = "md.watchlist.v2";
 
 interface HistoryPayload {
   candles: Candle[];
@@ -63,22 +51,7 @@ export default function Dashboard() {
   // localStorage and the URL are client-only, so hydrate after mount (SSR renders the defaults first).
   // Honors a ?symbol= deep-link, e.g. a ticker clicked on the insider-buys page.
   useEffect(() => {
-    let items: WatchItem[] = DEFAULT_WATCHLIST;
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        // stored data is untrusted: an old or hand-edited value must not crash the page
-        const parsed: unknown = JSON.parse(raw);
-        if (Array.isArray(parsed)) {
-          const clean = parsed.filter(
-            (w): w is WatchItem => typeof w?.symbol === "string" && isValidSymbol(w.symbol)
-          );
-          if (clean.length) items = clean;
-        }
-      }
-    } catch {
-      /* keep defaults */
-    }
+    let items = loadWatchlist();
     const rawParam = new URLSearchParams(window.location.search).get("symbol")?.trim().toUpperCase();
     const param = rawParam && isValidSymbol(rawParam) ? rawParam : undefined;
     if (param && !items.some((w) => w.symbol === param)) items = [...items, { symbol: param }];
@@ -193,7 +166,7 @@ export default function Dashboard() {
     const res = await fetch(`/api/quotes?symbols=${encodeURIComponent(symbol)}`);
     const data: { quotes: Quote[] } = await res.json();
     if (!res.ok || data.quotes.length === 0) {
-      setAddError(`couldn't load "${symbol}" — US stocks/ETFs need a free Twelve Data key; crypto like ETH-USD works without one`);
+      setAddError(`no current price found for "${symbol}" — try a US ticker like AAPL, or crypto like ETH-USD`);
       return;
     }
     persist([...watchlist, { symbol }]);
@@ -212,11 +185,11 @@ export default function Dashboard() {
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
-      <header className="mb-6 flex items-baseline justify-between">
+      <header className="mb-6 flex flex-wrap items-baseline justify-between gap-2">
         <h1 className="font-mono text-lg text-[#e6edf3]">
           <span className="text-[#3fb950]">$</span> market-dashboard
         </h1>
-        <nav className="flex items-center gap-4 font-mono text-xs text-[#8b949e]">
+        <nav className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-xs text-[#8b949e]">
           <Link href="/signals" className="text-[#3fb950] hover:text-[#e6edf3]">
             signals →
           </Link>
@@ -260,10 +233,10 @@ export default function Dashboard() {
                 evals are in the repo.
               </li>
               <li>
-                <span className="text-[#3fb950]">Live data, resilient by design.</span> The watchlist and charts use
-                Twelve&nbsp;Data, the tables use Finnhub, and crypto falls back from Binance to Twelve&nbsp;Data (Binance
-                blocks datacenter IPs). A small in-memory TTL cache is rate-limit-aware and serves stale data on upstream
-                errors, and bulk price fetches use bounded concurrency with a retry so a dropped call rarely leaves a gap.
+                <span className="text-[#3fb950]">Live data, resilient by design.</span> The watchlist takes stock prices
+                from Finnhub and crypto from Binance. Twelve&nbsp;Data is the second source and draws the stock charts. Saved
+                prices and charts have a hard limit on age, and a price older than a week counts as missing. Table prices are
+                fetched a few at a time, and gaps are asked for again when the free limit resets.
               </li>
               <li>
                 <span className="text-[#58a6ff]">Indicators are faithful community ports.</span> Supertrend
@@ -298,7 +271,7 @@ export default function Dashboard() {
         )}
       </div>
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {watchlist.map((item) => {
           const q = quotes[item.symbol];
           return q ? (
@@ -308,25 +281,24 @@ export default function Dashboard() {
               label={item.label ?? item.symbol}
               selected={selected === item.symbol}
               onSelect={() => setSelected(item.symbol)}
-              onRemove={
-                DEFAULT_WATCHLIST.some((d) => d.symbol === item.symbol) ? undefined : () => removeTicker(item.symbol)
-              }
+              onRemove={canRemove(item.symbol) ? () => removeTicker(item.symbol) : undefined}
             />
           ) : unavailable.includes(item.symbol) ? (
             <div key={item.symbol} className="rounded-lg border border-[#30363d] bg-[#0d1117] p-4">
               <div className="flex items-baseline justify-between gap-2">
                 <span className="font-mono text-xs text-[#8b949e]">{item.label ?? item.symbol}</span>
-                <button
-                  onClick={() => removeTicker(item.symbol)}
-                  className="text-xs text-[#8b949e] hover:text-[#f85149]"
-                  aria-label={`Remove ${item.symbol}`}
-                >
-                  ✕
-                </button>
+                {canRemove(item.symbol) && (
+                  <button
+                    onClick={() => removeTicker(item.symbol)}
+                    className="text-xs text-[#8b949e] hover:text-[#f85149]"
+                    aria-label={`Remove ${item.symbol}`}
+                  >
+                    ✕
+                  </button>
+                )}
               </div>
-              <p className="mt-2 font-mono text-xs text-[#d29922]">
-                source unavailable — needs TWELVEDATA_API_KEY (free) for stocks/ETFs
-              </p>
+              <p className="mt-2 font-mono text-xs text-[#d29922]">no current price from the free sources</p>
+              <TvLink symbol={item.symbol} label="TradingView ↗" />
             </div>
           ) : (
             <div key={item.symbol} className="animate-pulse rounded-lg border border-[#30363d] bg-[#0d1117] p-4">
@@ -388,7 +360,7 @@ export default function Dashboard() {
               </span>
             )}
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             <div className="flex gap-1 rounded border border-[#30363d] p-0.5">
               {([
                 ["ha", "Heikin Ashi"],
@@ -433,11 +405,11 @@ export default function Dashboard() {
         ) : history ? (
           <PriceChart candles={history.candles} supertrend={history.supertrend} macd={history.macd} />
         ) : (
-          <div className="h-[420px] animate-pulse rounded bg-[#161b22]" />
+          <div className="h-[500px] animate-pulse rounded bg-[#161b22]" />
         )}
       </section>
 
-      <SiteFooter>unofficial market data (Binance · Twelve Data) · for personal use · not financial advice</SiteFooter>
+      <SiteFooter>unofficial market data (Binance · Finnhub · Twelve Data) · for personal use · not financial advice</SiteFooter>
     </main>
   );
 }
