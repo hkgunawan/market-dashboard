@@ -11,12 +11,11 @@ import {
   LineStyle,
   type IChartApi,
   type UTCTimestamp,
-  type LineData,
-  type WhitespaceData,
   type SeriesMarker,
 } from "lightweight-charts";
 import type { Candle } from "@/lib/yahoo";
 import type { Supertrend, MacdResult } from "@/lib/indicators";
+import { slopeLine, supertrendLine, type LinePoint } from "@/lib/chart-lines";
 
 interface Props {
   candles: Candle[];
@@ -27,6 +26,7 @@ interface Props {
 const GREEN = "#3fb950";
 const RED = "#f85149";
 const YELLOW = "#d29922";
+const TREND = { up: GREEN, down: RED };
 // 4-colour MACD histogram (Chris Moody scheme)
 const HIST_UP_RISING = "#29b6f6"; // positive & rising — bright blue
 const HIST_UP_FALLING = "#1565c0"; // positive & falling — dark blue
@@ -60,7 +60,8 @@ export default function PriceChart({ candles, supertrend, macd }: Props) {
     chartRef.current = chart;
 
     const t = (i: number) => candles[i].time as UTCTimestamp;
-    type Pt = LineData<UTCTimestamp> | WhitespaceData<UTCTimestamp>;
+    const times = candles.map((c) => c.time);
+    const onChart = (points: LinePoint[]) => points.map((p) => ({ ...p, time: p.time as UTCTimestamp }));
 
     // --- price pane (0): candles + supertrend + buy/sell markers --------------
     const candleSeries = chart.addSeries(CandlestickSeries, {
@@ -75,40 +76,23 @@ export default function PriceChart({ candles, supertrend, macd }: Props) {
       candles.map((c) => ({ time: c.time as UTCTimestamp, open: c.open, high: c.high, low: c.low, close: c.close }))
     );
 
-    // Supertrend line flips colour with the trend — drawn as two series with a
-    // one-bar overlap at flips so the segments stay visually joined.
-    const up: Pt[] = [];
-    const down: Pt[] = [];
-    const markers: SeriesMarker<UTCTimestamp>[] = [];
-    supertrend.value.forEach((v, i) => {
-      const time = t(i);
-      const dir = supertrend.direction[i];
-      if (v == null || dir == null) {
-        up.push({ time });
-        down.push({ time });
-        return;
-      }
-      const prevDir = i > 0 ? supertrend.direction[i - 1] : null;
-      const flipped = prevDir != null && prevDir !== dir;
-      up.push(dir === 1 || flipped ? { time, value: v } : { time });
-      down.push(dir === -1 || flipped ? { time, value: v } : { time });
-      // Kıvanç's buy/sell signals fire on each trend flip
-      if (flipped) {
-        markers.push(
-          dir === 1
-            ? { time, position: "belowBar", color: GREEN, shape: "arrowUp", text: "Buy" }
-            : { time, position: "aboveBar", color: RED, shape: "arrowDown", text: "Sell" }
-        );
-      }
-    });
-    if (up.some((p) => "value" in p))
+    const trendLine = supertrendLine(times, supertrend, TREND);
+    if (trendLine.length)
       chart
         .addSeries(LineSeries, { color: GREEN, lineWidth: 2, priceLineVisible: false, lastValueVisible: false })
-        .setData(up);
-    if (down.some((p) => "value" in p))
-      chart
-        .addSeries(LineSeries, { color: RED, lineWidth: 2, priceLineVisible: false, lastValueVisible: false })
-        .setData(down);
+        .setData(onChart(trendLine));
+
+    // Kıvanç's buy/sell signals fire on each trend flip
+    const markers: SeriesMarker<UTCTimestamp>[] = [];
+    supertrend.direction.forEach((dir, i) => {
+      const prevDir = i > 0 ? supertrend.direction[i - 1] : null;
+      if (dir == null || prevDir == null || prevDir === dir) return;
+      markers.push(
+        dir === 1
+          ? { time: t(i), position: "belowBar", color: GREEN, shape: "arrowUp", text: "Buy" }
+          : { time: t(i), position: "aboveBar", color: RED, shape: "arrowDown", text: "Sell" }
+      );
+    });
     if (markers.length) createSeriesMarkers(candleSeries, markers);
 
     // --- MACD pane (1): histogram + macd line (slope-coloured) + signal -------
@@ -127,33 +111,12 @@ export default function PriceChart({ candles, supertrend, macd }: Props) {
       const histSeries = chart.addSeries(HistogramSeries, { priceLineVisible: false, lastValueVisible: false }, 1);
       histSeries.setData(hist);
 
-      // MACD line — Chris Moody colours it by SLOPE: green while rising, red
-      // while falling. Two series with a one-bar overlap at each slope change
-      // keep the line joined.
-      const mUp: Pt[] = [];
-      const mDn: Pt[] = [];
-      let prevDir: 1 | -1 | null = null;
-      macd.macd.forEach((m, i) => {
-        const time = t(i);
-        const prevM = i > 0 ? macd.macd[i - 1] : null;
-        if (m == null || macd.signal[i] == null || prevM == null) {
-          mUp.push({ time });
-          mDn.push({ time });
-          prevDir = null;
-          return;
-        }
-        const dir: 1 | -1 = m >= prevM ? 1 : -1;
-        const flipped = prevDir != null && prevDir !== dir;
-        mUp.push(dir === 1 || flipped ? { time, value: m } : { time });
-        mDn.push(dir === -1 || flipped ? { time, value: m } : { time });
-        prevDir = dir;
-      });
+      // MACD line, coloured by slope: green while rising, red while falling. It starts
+      // together with the signal line.
+      const macdValues = macd.macd.map((m, i) => (macd.signal[i] == null ? null : m));
       chart
         .addSeries(LineSeries, { color: GREEN, lineWidth: 2, priceLineVisible: false, lastValueVisible: false }, 1)
-        .setData(mUp);
-      chart
-        .addSeries(LineSeries, { color: RED, lineWidth: 2, priceLineVisible: false, lastValueVisible: false }, 1)
-        .setData(mDn);
+        .setData(onChart(slopeLine(times, macdValues, TREND)));
 
       const signal = macd.signal
         .map((s, i) => ({ time: t(i), value: s }))
