@@ -30,7 +30,7 @@ Once a day, a job gives the newest insider purchases to Google Gemini and asks f
 - **Rankings:** a sentence with "largest" or "most" must name the ticker that really is first. Code works that out, not the model.
 - **Advice:** no recommendations and no price forecasts.
 
-If something is wrong, the job tries again, up to four times. If nothing passes, the last good brief stays up. The result is saved in the repo, so visitors never cause an LLM call.
+If something is wrong, the job tries again, up to four times. If nothing passes, the last good brief stays up. The result is saved in the repo, so visitors never cause an LLM call. The tables on the page move on during the day, so the brief links to the rows it was written from.
 
 ### Evals
 

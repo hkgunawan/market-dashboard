@@ -7,7 +7,7 @@ The `/insiders` page carries a daily paragraph written by an LLM (Gemini, free t
 | | When | What |
 |---|---|---|
 | **Grounding check** (`src/lib/brief-check.ts`) | every daily run, before publishing | Every ticker-like token must come from the rows the model was shown. Every dollar figure must match a row value within the precision the sentence uses ("$40.39 million" → ±$10k). A sentence that says "largest" or "most" must name the ticker that really is first, worked out in code (`src/lib/insider-ranking.ts`). No buy/sell or forecast language. **If any check fails, the job tries again, up to four times. If nothing passes, the last good brief stays up.** |
-| **Fixtures** (`fixtures/YYYY-MM-DD.json`) | saved by every daily run | The exact feed each brief was written from. The eval set grows by one real day at a time, with no hand-made examples. |
+| **Fixtures** (`fixtures/YYYY-MM-DD.json`) | saved by every daily run | The exact feed each brief was written from. The page links to the one of its brief. The eval set grows by one real day at a time, with no hand-made examples. |
 | **Real briefs** (`real-briefs.json`) | every test run | A test set for the checker itself: ten real briefs of November 2026, replayed against the real tables of their day (`src/lib/brief-replay.test.ts`). What the check must find in each one was first worked out by hand. |
 | **Eval** (`npm run eval`, or the *Evaluate insider brief* workflow) | on demand | Generates the brief several times per saved feed (temperature 0.3, so one sample proves little) and scores each output: complete · length · grounded (tickers, figures, advice) · ranked ("largest", "most") · mentions the largest purchase. Results go to `results/`. |
 

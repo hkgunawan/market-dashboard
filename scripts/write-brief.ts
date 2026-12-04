@@ -68,6 +68,7 @@ async function attempt(): Promise<Brief> {
   const check = checkBrief(brief.text, report);
   if (!check.ok) throw new Error(`grounding check\n  - ${check.problems.join("\n  - ")}`);
 
+  saveSnapshot(report, { brief });
   return brief;
 }
 

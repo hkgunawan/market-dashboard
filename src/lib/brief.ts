@@ -25,6 +25,10 @@ export interface BriefFile {
   brief: Brief;
 }
 
+/** The filings that a brief was written from. scripts/lib/snapshot.ts saves them, one file per day. */
+export const briefDataPath = (brief: Pick<Brief, "generatedAt">): string =>
+  `evals/fixtures/${brief.generatedAt.slice(0, 10)}.json`;
+
 /** Days since the brief was written. Infinity when there is no brief. */
 export function briefAgeDays(brief: Brief | null, now: Date): number {
   const written = Date.parse(brief?.generatedAt ?? "");

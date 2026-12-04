@@ -1,4 +1,6 @@
-import type { Brief } from "@/lib/brief";
+import { briefDataPath, type Brief } from "@/lib/brief";
+
+const REPO = "https://github.com/hkgunawan/market-dashboard";
 
 // The written brief above the tables. Rendered from src/data/brief.json, which
 // the daily job commits — no LLM call happens on a page view.
@@ -11,7 +13,12 @@ export default function BriefNote({ brief }: { brief: Brief | null }) {
   const written = new Date(brief.generatedAt);
   const stamp = Number.isNaN(written.getTime())
     ? null
-    : written.toISOString().slice(0, 10);
+    : `${written.toISOString().slice(0, 16).replace("T", " ")} UTC`;
+  const link = (path: string, label: string) => (
+    <a href={`${REPO}/${path}`} target="_blank" rel="noopener noreferrer" className="text-[#58a6ff] hover:underline">
+      {label}
+    </a>
+  );
 
   return (
     <aside className="mb-6 rounded border border-[#21262d] bg-[#0d1117] p-4">
@@ -30,18 +37,12 @@ export default function BriefNote({ brief }: { brief: Brief | null }) {
       </div>
       <p className="font-mono text-xs leading-relaxed text-[#8b949e]">{brief.text}</p>
       {/* Says what the automated check guarantees, and no more: it verifies
-          facts against the rows, not whether the observation is insightful. */}
-      <p className="mt-2 font-mono text-[11px] text-[#7d8590]">
-        checked by code before publishing: every ticker and dollar figure must match the filings it was written from,
-        &ldquo;the largest&rdquo; must really be the largest, and no buy/sell language ·{" "}
-        <a
-          href="https://github.com/hkgunawan/market-dashboard/tree/main/evals"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#58a6ff] hover:underline"
-        >
-          how it is tested ↗
-        </a>
+          facts against the rows, not whether the observation is insightful. The tables
+          move on during the day, so it also links to the rows of that moment. */}
+      <p className="mt-2 font-mono text-[11px] leading-relaxed text-[#7d8590]">
+        Written once a day from {link(`blob/main/${briefDataPath(brief)}`, "these filings ↗")}, and the tables below are
+        newer. Code checked it before publishing: every ticker and dollar figure must match the filings, &ldquo;the
+        largest&rdquo; must really be the largest, and no buy/sell language. {link("tree/main/evals", "How it is tested ↗")}
       </p>
     </aside>
   );
