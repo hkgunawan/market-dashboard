@@ -32,8 +32,16 @@ export default function BriefNote({ brief }: { brief: Brief | null }) {
       {/* Says what the automated check guarantees, and no more: it verifies
           facts against the rows, not whether the observation is insightful. */}
       <p className="mt-2 font-mono text-[11px] text-[#7d8590]">
-        checked before publishing: every ticker and dollar figure must match the filings it was written from, and no
-        buy/sell language
+        checked by code before publishing: every ticker and dollar figure must match the filings it was written from,
+        &ldquo;the largest&rdquo; must really be the largest, and no buy/sell language ·{" "}
+        <a
+          href="https://github.com/hkgunawan/market-dashboard/tree/main/evals"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#58a6ff] hover:underline"
+        >
+          how it is tested ↗
+        </a>
       </p>
     </aside>
   );
