@@ -16,7 +16,7 @@ I designed it and built it with Claude Code. Written specs, tests, CI and evals 
 | [Signals](https://markets.hendragunawan.com/signals) | The same watchlist in one table: trend, momentum, and whether insiders or big funds are buying |
 | [Flips](https://markets.hendragunawan.com/flips) | 105 symbols (the S&P 100, gold, silver, Bitcoin, Ethereum): which ones just changed trend, and does the weekly trend agree? |
 | [Insider buys](https://markets.hendragunawan.com/insiders) | Company insiders who bought their own stock (SEC Form 4), with the daily brief on top |
-| [Smart money](https://markets.hendragunawan.com/smart-money) | What 10 well-known funds bought last quarter (SEC 13F) |
+| [Smart money](https://markets.hendragunawan.com/smart-money) | What well-known funds bought last quarter (SEC 13F) |
 | [Earnings](https://markets.hendragunawan.com/earnings) | The next earnings dates for your watchlist, and who beat the estimates before |
 
 ## The daily brief: an LLM that has to prove its numbers

@@ -1,22 +1,24 @@
 // SEC EDGAR 13F accumulation tracker.
-// Diffs the two most recent 13F-HR filings per fund to find what each fund
-// accumulated last quarter, then aggregates across funds.
-// EDGAR asks for a descriptive User-Agent and ≤10 req/s; we fetch sequentially
-// and cache for 12h (13F data only changes quarterly).
+// Compares the holdings of each fund at the end of two quarters, the same two for every
+// fund, to find what it accumulated, then aggregates across funds.
+// EDGAR asks for a descriptive User-Agent and ≤10 req/s; we fetch sequentially. That takes
+// about 10 seconds, so the route keeps the finished report for a day.
 
-import { cached } from "./cache";
 import { searchSymbol } from "./finnhub";
+import { retry } from "./retry";
 
 const UA = "market-dashboard personal project hendrakg94@gmail.com";
 
 // Concentrated, conviction-driven managers — deliberately excludes quant giants
 // (Renaissance, Bridgewater, Citadel) whose thousands of positions carry no
-// per-stock conviction signal and would dwarf the aggregate.
+// per-stock conviction signal and would dwarf the aggregate. Scion (Michael Burry) is not
+// in the list any more: its last report was for September 2025.
 export const FUNDS = [
-  { cik: 1067983, name: "Berkshire Hathaway", manager: "Warren Buffett" },
-  { cik: 1336528, name: "Pershing Square", manager: "Bill Ackman" },
+  { cik: 1067983, name: "Berkshire Hathaway", manager: "Greg Abel" },
+  // Pershing Square Inc. reports for the group since June 2026. The fund company (1336528)
+  // only files a notice that says so.
+  { cik: 2026053, name: "Pershing Square", manager: "Bill Ackman" },
   { cik: 1536411, name: "Duquesne Family Office", manager: "Stanley Druckenmiller" },
-  { cik: 1649339, name: "Scion Asset Management", manager: "Michael Burry" },
   { cik: 1656456, name: "Appaloosa", manager: "David Tepper" },
   { cik: 1040273, name: "Third Point", manager: "Dan Loeb" },
   { cik: 1061768, name: "Baupost Group", manager: "Seth Klarman" },
@@ -52,50 +54,100 @@ export interface IssuerSignal {
   sellers: FundMove[];
   score: number;
   estDollarsAdded: number;
+  /** Only what funds bought that didn't own the stock a quarter ago. */
+  estDollarsNew: number;
 }
+
+/**
+ * Finished reports are kept for a day, also over a deployment. Raise this when the report or the
+ * way it is made changes, or visitors still get the old one.
+ */
+export const REPORT_VERSION = 1;
 
 export interface SmartMoneyReport {
   asOfPeriod: string; // e.g. "2026-03-31"
   comparedTo: string;
   generatedAt: string;
-  funds: { name: string; manager: string; period: string; ok: boolean }[];
+  // "not filed": no report for one of the two quarters. "no answer": the SEC didn't send it.
+  funds: { name: string; manager: string; missing: "not filed" | "no answer" | null }[];
   topAccumulated: IssuerSignal[];
   topNewPositions: IssuerSignal[];
 }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function edgarFetch(url: string): Promise<Response> {
-  await sleep(120); // stay politely under EDGAR's rate limit
-  return fetch(url, { headers: { "User-Agent": UA }, cache: "no-store" });
+const edgarFetch = (url: string): Promise<Response> =>
+  retry(async () => {
+    await sleep(120); // stay politely under EDGAR's rate limit
+    const res = await fetch(url, { headers: { "User-Agent": UA }, cache: "no-store" });
+    if (!res.ok) throw new Error(`EDGAR responded ${res.status} for ${url}`);
+    return res;
+  }, [1000, 3000]);
+
+interface Filing {
+  form: "13F-HR" | "13F-HR/A"; // a report, or a correction of one
+  acc: string;
+  period: string; // the last day of the quarter
+  filed: string;
 }
 
-async function latestTwo13F(cik: number): Promise<{ acc: string; period: string }[]> {
-  const padded = String(cik).padStart(10, "0");
-  const res = await edgarFetch(`https://data.sec.gov/submissions/CIK${padded}.json`);
-  if (!res.ok) throw new Error(`EDGAR submissions ${res.status} for CIK ${cik}`);
-  const data = await res.json();
-  const r = data.filings.recent;
-  const out: { acc: string; period: string }[] = [];
-  for (let i = 0; i < r.form.length && out.length < 2; i++) {
-    if (r.form[i] === "13F-HR") out.push({ acc: r.accessionNumber[i], period: r.reportDate[i] });
+async function listFilings(cik: number): Promise<Filing[]> {
+  const res = await edgarFetch(`https://data.sec.gov/submissions/CIK${String(cik).padStart(10, "0")}.json`);
+  const r = (await res.json()).filings.recent;
+  return (r.form as string[])
+    .map((form, i) => ({ form, acc: r.accessionNumber[i], period: r.reportDate[i], filed: r.filingDate[i] }))
+    .filter((f): f is Filing => f.form === "13F-HR" || f.form === "13F-HR/A");
+}
+
+export function quarterBefore(period: string): string {
+  const [year, month] = period.split("-").map(Number);
+  return new Date(Date.UTC(year, month - 3, 0)).toISOString().slice(0, 10); // day 0 = the last day of the month before
+}
+
+// A fund has 45 days to report a quarter. Until at least half of them have done it, the
+// quarter before is the newest one that says something.
+function newestQuarter(lists: Filing[][]): string {
+  const quarters = [...new Set(lists.flat().map((f) => f.period))].sort().reverse();
+  const newest = quarters.find((q) => lists.filter((l) => l.some((f) => f.period === q)).length * 2 >= lists.length);
+  if (!newest) throw new Error("no fund with a report");
+  return newest;
+}
+
+// What a fund held at the end of a quarter. A report can be corrected later, and the
+// amendment says whether it replaces the report or only adds what was missing.
+async function holdingsAt(cik: number, filings: Filing[], period: string): Promise<Map<string, Holding>> {
+  const reports = filings
+    .filter((f) => f.period === period)
+    .sort((a, b) => a.filed.localeCompare(b.filed) || a.acc.localeCompare(b.acc));
+  let held = new Map<string, Holding>();
+  for (const { form, acc } of reports) {
+    const rows = await getHoldings(cik, acc);
+    if (form === "13F-HR/A" && (await onlyAdds(cik, acc))) rows.forEach((h) => addHolding(held, h));
+    else held = rows;
   }
-  return out;
+  return held;
+}
+
+const folder = (cik: number, acc: string) =>
+  `https://www.sec.gov/Archives/edgar/data/${cik}/${acc.replace(/-/g, "")}`;
+
+async function onlyAdds(cik: number, acc: string): Promise<boolean> {
+  const cover = await (await edgarFetch(`${folder(cik, acc)}/primary_doc.xml`)).text();
+  return /<(?:\w+:)?amendmentType>\s*NEW HOLDINGS/i.test(cover);
+}
+
+function addHolding(to: Map<string, Holding>, h: Holding): void {
+  const there = to.get(h.cusip);
+  to.set(h.cusip, there ? { ...there, shares: there.shares + h.shares, value: there.value + h.value } : h);
 }
 
 async function getHoldings(cik: number, acc: string): Promise<Map<string, Holding>> {
-  const accNoDash = acc.replace(/-/g, "");
-  const base = `https://www.sec.gov/Archives/edgar/data/${cik}/${accNoDash}`;
-  const idxRes = await edgarFetch(`${base}/index.json`);
-  if (!idxRes.ok) throw new Error(`EDGAR index ${idxRes.status} for ${acc}`);
-  const idx = await idxRes.json();
+  const idx = await (await edgarFetch(`${folder(cik, acc)}/index.json`)).json();
   const xmlFile = (idx.directory.item as { name: string }[])
     .map((i) => i.name)
     .find((n) => n.endsWith(".xml") && !/primary_doc/i.test(n));
   if (!xmlFile) throw new Error(`no infotable xml in ${acc}`);
-  const xmlRes = await edgarFetch(`${base}/${xmlFile}`);
-  if (!xmlRes.ok) throw new Error(`EDGAR xml ${xmlRes.status} for ${acc}`);
-  const xml = await xmlRes.text();
+  const xml = await (await edgarFetch(`${folder(cik, acc)}/${xmlFile}`)).text();
 
   // Funds may repeat an issuer across rows (managers, share classes) — aggregate by CUSIP.
   // Skip puts/calls: those are bets, not share accumulation.
@@ -112,13 +164,7 @@ async function getHoldings(cik: number, acc: string): Promise<Map<string, Holdin
     if (!cusip) continue;
     const shares = parseInt(field(block, "sshPrnamt"), 10) || 0;
     const value = parseInt(field(block, "value"), 10) || 0;
-    const prev = holdings.get(cusip);
-    if (prev) {
-      prev.shares += shares;
-      prev.value += value;
-    } else {
-      holdings.set(cusip, { name: field(block, "nameOfIssuer"), cusip, shares, value });
-    }
+    addHolding(holdings, { name: field(block, "nameOfIssuer"), cusip, shares, value });
   }
   return holdings;
 }
@@ -180,9 +226,9 @@ export function scoreMove(m: FundMove): number {
 }
 
 // Resolve CUSIP → ticker via OpenFIGI (keyless: <=10 jobs/request, <=25 requests/min),
-// then fall back to a Finnhub name search for any CUSIPs OpenFIGI can't map (it
-// misses some US issuers and most foreign ADRs, e.g. ASML, LINDE, NextEra).
-// Runs inside the 12h-cached report, so it's hit at most twice a day.
+// then fall back to a Finnhub name search for the few CUSIPs OpenFIGI can't map.
+// The CUSIP of a foreign company starts with a letter. It is called CINS then, and
+// OpenFIGI finds nothing when it is asked for it as a CUSIP (Ferrari, Alcon, ASML).
 async function resolveTickers(issuers: { cusip: string; name: string }[]): Promise<Map<string, string>> {
   const out = new Map<string, string>();
   const byCusip = new Map(issuers.map((s) => [s.cusip, s.name]));
@@ -193,7 +239,7 @@ async function resolveTickers(issuers: { cusip: string; name: string }[]): Promi
       const res = await fetch("https://api.openfigi.com/v3/mapping", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(batch.map((c) => ({ idType: "ID_CUSIP", idValue: c, exchCode: "US" }))),
+        body: JSON.stringify(batch.map((id) => ({ idType: /^[A-Z]/.test(id) ? "ID_CINS" : "ID_CUSIP", idValue: id, exchCode: "US" }))),
         cache: "no-store",
       });
       if (!res.ok) {
@@ -221,20 +267,33 @@ async function resolveTickers(issuers: { cusip: string; name: string }[]): Promi
   return out;
 }
 
-async function buildReport(): Promise<SmartMoneyReport> {
+export async function buildSmartMoneyReport(): Promise<SmartMoneyReport> {
+  const lists = new Map<number, Filing[]>();
+  for (const { cik } of FUNDS) {
+    const list = await listFilings(cik).catch(() => null);
+    if (list) lists.set(cik, list);
+  }
+  if (lists.size === 0) throw new Error("no fund: the SEC doesn't answer");
+  const asOfPeriod = newestQuarter([...lists.values()]);
+  const comparedTo = quarterBefore(asOfPeriod);
+
   const issuers = new Map<string, IssuerSignal>();
   const qEnd = new Map<string, { value: number; shares: number }>(); // value-weighted quarter-end price per CUSIP
   const qPrev = new Map<string, { value: number; shares: number }>(); // same, for the prior quarter — used to estimate where they accumulated
   const fundMeta: SmartMoneyReport["funds"] = [];
-  let asOfPeriod = "";
-  let comparedTo = "";
 
   for (const fund of FUNDS) {
+    const filings = lists.get(fund.cik);
+    const note = (missing: SmartMoneyReport["funds"][number]["missing"]) =>
+      fundMeta.push({ name: fund.name, manager: fund.manager, missing });
+    if (filings && ![asOfPeriod, comparedTo].every((q) => filings.some((f) => f.period === q))) {
+      note("not filed");
+      continue;
+    }
     try {
-      const filings = await latestTwo13F(fund.cik);
-      if (filings.length < 2) throw new Error("fewer than two 13F filings");
-      const [latest, previous] = filings;
-      const [now, prev] = [await getHoldings(fund.cik, latest.acc), await getHoldings(fund.cik, previous.acc)];
+      if (!filings) throw new Error("no list of filings");
+      const now = await holdingsAt(fund.cik, filings, asOfPeriod);
+      const prev = await holdingsAt(fund.cik, filings, comparedTo);
       for (const h of now.values()) {
         const e = qEnd.get(h.cusip);
         if (e) {
@@ -253,25 +312,22 @@ async function buildReport(): Promise<SmartMoneyReport> {
           qPrev.set(h.cusip, { value: h.value, shares: h.shares });
         }
       }
-      if (latest.period > asOfPeriod) {
-        asOfPeriod = latest.period;
-        comparedTo = previous.period;
-      }
-      fundMeta.push({ name: fund.name, manager: fund.manager, period: latest.period, ok: true });
+      note(null);
 
       for (const { cusip, name, move } of diffFund(fund, now, prev)) {
         if (move.estDollarsMoved < MIN_DOLLARS) continue;
         let sig = issuers.get(cusip);
         if (!sig) {
-          sig = { name, cusip, ticker: null, priceAtPeriod: null, estBuyPrice: null, buyers: [], sellers: [], score: 0, estDollarsAdded: 0 };
+          sig = { name, cusip, ticker: null, priceAtPeriod: null, estBuyPrice: null, buyers: [], sellers: [], score: 0, estDollarsAdded: 0, estDollarsNew: 0 };
           issuers.set(cusip, sig);
         }
         (move.type === "NEW" || move.type === "ADD" ? sig.buyers : sig.sellers).push(move);
         sig.score += scoreMove(move);
         sig.estDollarsAdded += (move.type === "NEW" || move.type === "ADD" ? 1 : -1) * move.estDollarsMoved;
+        if (move.type === "NEW") sig.estDollarsNew += move.estDollarsMoved;
       }
     } catch {
-      fundMeta.push({ name: fund.name, manager: fund.manager, period: "", ok: false });
+      note("no answer");
     }
   }
 
@@ -282,7 +338,7 @@ async function buildReport(): Promise<SmartMoneyReport> {
     .slice(0, 25);
   const topNewPositions = all
     .filter((s) => s.buyers.some((b) => b.type === "NEW"))
-    .sort((a, b) => b.estDollarsAdded - a.estDollarsAdded)
+    .sort((a, b) => b.estDollarsNew - a.estDollarsNew)
     .slice(0, 15);
 
   // attach the quarter-end price level + resolve tickers, only for the issuers we actually show
@@ -309,8 +365,4 @@ async function buildReport(): Promise<SmartMoneyReport> {
     topAccumulated,
     topNewPositions,
   };
-}
-
-export async function getSmartMoneyReport(): Promise<SmartMoneyReport> {
-  return cached("edgar:smart-money", 12 * 60 * 60_000, buildReport);
 }

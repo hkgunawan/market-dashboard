@@ -7,9 +7,7 @@ import { useTableSort, SortTh } from "@/components/sortable";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
 import { usePrices } from "@/components/use-prices";
-
-const fmtM = (n: number) =>
-  Math.abs(n) >= 1_000_000_000 ? `$${(n / 1_000_000_000).toFixed(1)}B` : `$${Math.round(n / 1_000_000)}M`;
+import { shortDollars } from "@/lib/format";
 
 function MoveChip({ m }: { m: FundMove }) {
   const label =
@@ -27,7 +25,7 @@ function MoveChip({ m }: { m: FundMove }) {
   return (
     <span
       className={`inline-flex items-center gap-1 rounded border px-1.5 py-0.5 font-mono text-[11px] ${color}`}
-      title={`${m.manager} — ${fmtM(m.estDollarsMoved)} moved`}
+      title={`${m.manager} — ${shortDollars(m.estDollarsMoved)} moved`}
     >
       {m.fund} {label}
     </span>
@@ -49,16 +47,13 @@ function VsLevel({ held, now }: { held: number | null; now: number | undefined }
 
 export default function SmartMoney() {
   const [report, setReport] = useState<SmartMoneyReport | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     fetch("/api/smart-money")
-      .then(async (res) => {
-        const data = await res.json();
-        if (!res.ok) setError(data.error ?? "failed to load");
-        else setReport(data);
-      })
-      .catch(() => setError("failed to load"));
+      .then((res) => (res.ok ? res.json() : Promise.reject()))
+      .then(setReport)
+      .catch(() => setFailed(true));
   }, []);
 
   // current prices for the resolved tickers → "Now" / "vs" columns
@@ -108,7 +103,7 @@ export default function SmartMoney() {
 
       {report && (
         <p className="mb-6 font-mono text-xs leading-relaxed text-[#8b949e]">
-          What {report.funds.filter((f) => f.ok).length} famous funds accumulated in the quarter ending{" "}
+          What {report.funds.filter((f) => !f.missing).length} famous funds accumulated in the quarter ending{" "}
           <span className="text-[#e6edf3]">{report.asOfPeriod}</span> (vs {report.comparedTo}), from their SEC 13F
           filings. <span className="text-[#d29922]">This data is lagged by law (filed up to 45 days after
           quarter-end) — it shows conviction, not a buy signal. Not financial advice.</span>
@@ -125,12 +120,15 @@ export default function SmartMoney() {
         </p>
       )}
 
-      {error && <p className="py-12 text-center font-mono text-sm text-[#f85149]">{error}</p>}
+      {failed && (
+        <p className="py-12 text-center font-mono text-sm text-[#d29922]">
+          The SEC, the source of these filings, doesn&apos;t answer at the moment. Please try again in a few minutes.
+        </p>
+      )}
 
-      {!report && !error && (
+      {!report && !failed && (
         <div className="py-16 text-center font-mono text-sm text-[#8b949e]">
           <p>reading 13F filings from SEC EDGAR…</p>
-          <p className="mt-2 text-xs">first load walks ~40 filings, takes up to a minute — cached for 12h after</p>
           <div className="mx-auto mt-6 h-1 w-48 animate-pulse rounded bg-[#21262d]" />
         </div>
       )}
@@ -208,7 +206,7 @@ export default function SmartMoney() {
                           s.estDollarsAdded >= 0 ? "text-[#3fb950]" : "text-[#f85149]"
                         }`}
                       >
-                        {fmtM(s.estDollarsAdded)}
+                        {shortDollars(s.estDollarsAdded)}
                       </td>
                       <td className="py-2.5 pr-4 text-right font-mono text-xs text-[#8b949e]">
                         {s.estBuyPrice != null ? `$${s.estBuyPrice.toFixed(2)}` : "—"}
@@ -220,7 +218,8 @@ export default function SmartMoney() {
                         <VsLevel held={s.estBuyPrice} now={priceNow(s)} />
                       </td>
                       <td className="py-2.5">
-                        <div className="flex flex-wrap gap-1">
+                        {/* a minimum width: on a phone the other columns left 80 px, one word per line */}
+                        <div className="flex min-w-64 flex-wrap gap-1">
                           {[...s.buyers, ...s.sellers].map((m, j) => (
                             <MoveChip key={j} m={m} />
                           ))}
@@ -245,7 +244,7 @@ export default function SmartMoney() {
                     <div className="flex items-baseline justify-between gap-2">
                       <span className="text-sm text-[#e6edf3]">{s.name}</span>
                       <span className="font-mono text-sm text-[#3fb950]">
-                        {fmtM(newBuys.reduce((a, b) => a + b.estDollarsMoved, 0))}
+                        {shortDollars(s.estDollarsNew)}
                       </span>
                     </div>
                     <div className="mt-1.5 flex flex-wrap gap-1">
@@ -265,12 +264,14 @@ export default function SmartMoney() {
               {report.funds.map((f) => (
                 <span
                   key={f.name}
-                  className={`rounded border px-2 py-1 font-mono text-[11px] ${
-                    f.ok ? "border-[#30363d] text-[#8b949e]" : "border-red-500/30 text-[#f85149] line-through"
+                  className={`rounded border border-[#30363d] px-2 py-1 font-mono text-[11px] ${
+                    f.missing ? "text-[#d29922]" : "text-[#8b949e]"
                   }`}
                   title={f.manager}
                 >
                   {f.name}
+                  {f.missing === "not filed" && " · no report for this quarter"}
+                  {f.missing === "no answer" && " · the SEC didn't send its report, please try again later"}
                 </span>
               ))}
             </div>

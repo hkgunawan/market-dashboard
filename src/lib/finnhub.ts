@@ -186,8 +186,9 @@ async function searchCandidates(q: string): Promise<SearchHit[]> {
 // Resolve a company name → US ticker via Finnhub symbol search (free tier).
 // Fallback for CUSIPs that OpenFIGI can't map. Tries the cleaned name, then
 // progressively shorter forms, since 13F names carry abbreviations. Accepts a
-// hit only if its description shares a word with the company name — guards
-// against a shortened query grabbing an unrelated ticker.
+// hit only if its description shares a whole word with the company name — guards
+// against a shortened query grabbing an unrelated ticker. (Whole, because "alcon" is
+// also a part of "Falcon's Beyond Global".)
 export async function searchSymbol(name: string): Promise<string | null> {
   if (!process.env.FINNHUB_API_KEY) return null;
   const cleaned = cleanCompanyName(name);
@@ -195,8 +196,8 @@ export async function searchSymbol(name: string): Promise<string | null> {
   const wantTokens = words.filter((w) => w.length >= 3).map((w) => w.toLowerCase());
   const matches = (hit: SearchHit) => {
     if (!wantTokens.length) return true; // nothing meaningful to check against
-    const desc = (hit.description ?? "").toLowerCase();
-    return wantTokens.some((t) => desc.includes(t));
+    const words = (hit.description ?? "").toLowerCase().split(/[^a-z0-9]+/);
+    return wantTokens.some((t) => words.includes(t));
   };
 
   const queries = [...new Set([cleaned, words.slice(0, 2).join(" "), words[0]])].filter(Boolean);

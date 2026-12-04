@@ -40,6 +40,7 @@ The model only writes. Code does the ranking and the checks.
 
 - Pages and API routes get them through `src/lib/market.ts`, never from a provider directly. It picks the source and treats a price older than a week as missing.
 - Never use `next: { revalidate }` for something that moves. Next hands out its last saved answer first, however old it is. After a quiet time, the first visitor got a two-week-old Tesla price as "now". Use `cached()` and `cdnCache()`, which have an age limit.
+- Numbers of different dates never stand in one table as if they were from the same day. Smart money compared the two newest reports of each fund, so a purchase from March was in the table for September.
 - "No answer" is not "nothing there". If a source fails, the page says so, and a half answer is never saved.
 - A ticker from the browser goes through `parseSymbols()` or `isValidSymbol()` before it reaches a provider. Twelve Data bills "A,B,C" as three calls.
 - Everything runs on free plans: Finnhub for stock prices (60 calls a minute), Twelve Data for stock charts (8 a minute, 800 a day), Binance for crypto. Yahoo is only there for running the app locally without keys.

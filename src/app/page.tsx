@@ -226,9 +226,9 @@ export default function Dashboard() {
               </li>
               <li>
                 <span className="text-[#d29922]">Real regulatory data.</span> Insider buys are parsed from SEC Form 4
-                (via openinsider), and &ldquo;smart money&rdquo; from SEC&nbsp;EDGAR 13F filings — diffing consecutive
-                quarters per fund. Company CUSIPs resolve to tickers via OpenFIGI, with a Finnhub name-search fallback
-                for the ones it misses.
+                (via openinsider), and &ldquo;smart money&rdquo; from SEC&nbsp;EDGAR 13F filings, always with the same two
+                quarters for every fund. Company CUSIPs resolve to tickers via OpenFIGI, with a Finnhub name-search
+                fallback for the ones it misses.
               </li>
               <li>
                 <span className="text-[#a371f7]">Stack.</span> Next.js&nbsp;16 (App Router) · React&nbsp;19 ·
