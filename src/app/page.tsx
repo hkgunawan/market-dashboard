@@ -189,9 +189,11 @@ export default function Dashboard() {
         </nav>
       </header>
 
-      <p className="-mt-4 mb-5 font-mono text-xs text-[#8b949e]">
-        watchlist + charts with real Supertrend/MACD indicators, SEC insider buys, and 13F smart-money tracking —
-        free, personal-use market dashboard.
+      <p className="-mt-4 mb-5 font-mono text-xs leading-relaxed text-[#8b949e]">
+        Watchlist and charts with Supertrend and MACD, SEC insider buys and fund filings, and{" "}
+        <Link href="/insiders" className="text-[#58a6ff] hover:underline">
+          a daily AI brief that code has to approve&nbsp;→
+        </Link>
       </p>
 
       <div className="-mt-3 mb-5">

@@ -16,10 +16,15 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://markets.hendragunawan.com"),
   title: {
-    default: "Market Dashboard",
-    template: "%s · Market Dashboard",
+    default: "Markets · gold, crypto and stocks, with an AI brief that code has to approve",
+    template: "%s · Markets",
   },
-  description: "Personal watchlist dashboard — gold, crypto, indices and stocks with charts and indicators.",
+  description:
+    "Charts and trend signals for gold, crypto and stocks, insider buys and fund filings from the SEC, and a daily AI-written brief that plain code checks before it goes live.",
+  // Shared links: each page has its own title and text in it, and all have the same picture
+  // (opengraph-image.tsx).
+  openGraph: { type: "website", siteName: "Markets" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
