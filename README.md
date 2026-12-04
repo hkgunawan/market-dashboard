@@ -77,9 +77,9 @@ flowchart LR
   browser(["Browser"]) --> api["API routes<br/>check tickers,<br/>set the CDN cache"]
   api --> market["market.ts<br/>picks the provider,<br/>caches the answer"]
   api --> sec["SEC filings<br/>Form 4 and 13F"]
-  market --> td["Twelve Data<br/>quotes and charts"]
-  market --> fh["Finnhub<br/>table prices, earnings"]
-  market --> bn["Binance<br/>crypto, when not blocked"]
+  market --> td["Twelve Data<br/>stock charts"]
+  market --> fh["Finnhub<br/>stock prices, earnings"]
+  market --> bn["Binance<br/>crypto"]
   sec ~~~ corner[" "]
   %% the empty corner keeps GitHub's zoom buttons off the boxes
   style corner fill:none,stroke:none
@@ -96,8 +96,8 @@ flowchart LR
   json --> pages(["/flips, and the brief<br/>on /insiders"])
 ```
 
-- **Free plans set the limits.** Every ticker is checked before it goes to a provider, because a list with commas would be billed as many calls. The CDN and a small cache answer repeated requests, and slightly old data is better than an error.
-- **Binance blocks cloud servers,** so the live site gets crypto prices from Twelve Data instead.
+- **Free plans set the limits.** Every ticker is checked before it goes to a provider, because a list with commas would be billed as many calls. The CDN and a small cache answer repeated requests. Slightly old data is better than an error, but there is a limit: a price older than a week counts as missing.
+- **The watchlist has a second source.** If Finnhub or Binance doesn't answer, the app asks Twelve Data. Binance blocks cloud servers at its normal address, so the app uses its public address for market data.
 - **Indicators run on the server** as pure functions ([`indicators.ts`](src/lib/indicators.ts)). Supertrend and the Ultimate MACD are ported from their TradingView scripts and have unit tests.
 
 ## How it was built
@@ -108,7 +108,7 @@ The Flips page is a good example, because its documents are in the repo:
 2. **[The plan](docs/superpowers/plans/2026-08-15-signal-flips.md)** split the work into small tasks, each with its own tests.
 3. **Claude Code** worked through the tasks. The tests and CI decided when a task was done.
 
-More than 150 unit tests and the linter run on every push.
+More than 200 unit tests and the linter run on every push.
 
 **Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · lightweight-charts · Google Gemini · Vitest · GitHub Actions · Vercel
 
@@ -123,8 +123,8 @@ npm test
 Crypto, gold and the SEC pages work without any key. Free keys in `.env.local` add the rest:
 
 ```
-TWELVEDATA_API_KEY=...   # stocks and ETFs (twelvedata.com)
-FINNHUB_API_KEY=...      # current prices in the tables, earnings (finnhub.io)
+TWELVEDATA_API_KEY=...   # stock charts (twelvedata.com)
+FINNHUB_API_KEY=...      # stock prices and earnings (finnhub.io)
 ```
 
 With a free Gemini key (aistudio.google.com), `GEMINI_API_KEY=... npm run brief` writes a brief and `GEMINI_API_KEY=... npm run eval` runs the evals.
