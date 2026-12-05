@@ -101,7 +101,7 @@ function BuyTable({
       <tbody>
         {sorted.map((r, i) => (
           <tr key={i} className="border-b border-[#161b22]">
-            <td className="py-2 pr-3 font-mono text-xs text-[#8b949e]">{r.filingDate}</td>
+            <td className="whitespace-nowrap py-2 pr-3 font-mono text-xs text-[#8b949e]">{r.filingDate}</td>
             <td className="py-2 pr-3 font-mono text-sm">
               {r.ticker ? (
                 <span className="inline-flex items-center gap-1">
@@ -130,13 +130,15 @@ function BuyTable({
             <td className="max-w-[14rem] truncate py-2 pr-3 text-sm text-[#e6edf3]" title={r.company}>
               {r.company}
             </td>
+            {/* A minimum width, because the company name next to it never wraps: on a phone this column
+                got 96 px, the sector wrapped over five lines, and every row was more than 100 px high. */}
             <td
-              className="max-w-[11rem] py-2 pr-3 text-xs text-[#8b949e]"
+              className="min-w-[10rem] max-w-[11rem] py-2 pr-3 text-xs text-[#8b949e]"
               title={isCluster ? `${r.insiders} bought — open ↗ for their names · sector: ${r.title}` : `${r.insiders} ${r.title}`}
             >
               {isCluster ? (
                 <div className="flex flex-col items-start gap-0.5">
-                  <span>
+                  <span className="whitespace-nowrap">
                     {r.insiders}
                     {r.ticker && (
                       <a
