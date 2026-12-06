@@ -33,6 +33,34 @@ describe("signals.json", () => {
     expect(new Set(data.symbols.map((s) => s.symbol)).size).toBe(data.symbols.length);
   });
 
+  // Files from before 6 Dec 2026 have no backtest, so these checks start with the first scan
+  // that writes one.
+  const tested = data.symbols.filter((s) => s.backtest);
+
+  it("has sane backtest numbers where there are any", () => {
+    for (const s of tested) {
+      for (const [rule, r] of Object.entries(s.backtest!)) {
+        const at = `${s.symbol} ${rule}`;
+        expect(r.from < r.to, at).toBe(true);
+        expect(r.to, at).toBe(s.asOf); // tested to the same day as the signal
+        expect(r.winRate, at).toBeGreaterThanOrEqual(0);
+        expect(r.winRate, at).toBeLessThanOrEqual(1);
+        expect(r.inMarket, at).toBeGreaterThanOrEqual(0);
+        expect(r.inMarket, at).toBeLessThanOrEqual(1);
+        expect(r.worstDrop, at).toBeGreaterThanOrEqual(-1);
+        expect(r.worstDrop, at).toBeLessThanOrEqual(0);
+        expect(Number.isFinite(r.perYear), at).toBe(true);
+        expect(r.perYear, at).toBeGreaterThan(-1);
+      }
+      expect(s.backtest!.hold.trades, s.symbol).toBe(1);
+    }
+  });
+
+  it.skipIf(tested.length === 0)("has a backtest for nearly every symbol once the scan writes them", () => {
+    // only a symbol with less than about two years of history may miss it
+    expect(tested.length / data.symbols.length).toBeGreaterThanOrEqual(0.9);
+  });
+
   // Crypto and the US listings keep different calendars, so they must be
   // checked apart. On a Sunday the newest complete crypto bar is Saturday's
   // while the listed market's is still Friday's; pooled together, a perfectly
@@ -40,7 +68,7 @@ describe("signals.json", () => {
   // frozen equity feed, which is the failure these checks exist to catch.
   const calendars = {
     crypto: data.symbols.filter((s) => s.class === "crypto"),
-    listed: data.symbols.filter((s) => s.class !== "crypto"), // equities + the metal ETFs
+    listed: data.symbols.filter((s) => s.class !== "crypto"), // equities, index funds, the metal ETFs
   };
   const newestIn = (rows: typeof data.symbols) => rows.map((s) => s.asOf).sort().at(-1)!;
 

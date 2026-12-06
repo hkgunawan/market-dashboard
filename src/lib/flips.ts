@@ -1,6 +1,7 @@
 import { supertrend, macdCM, type Trend, type OHLC } from "./indicators";
 import type { Candle } from "./yahoo";
 import type { AssetClass } from "./universe";
+import type { Backtest } from "./backtest";
 import { utcDate } from "./bars";
 
 /** supertrend() seeds trend = 1 before it has seen any data, so an early
@@ -30,11 +31,41 @@ export interface SymbolSignal {
   daily: TimeframeSignal;
   weekly: TimeframeSignal;
   alignment: Alignment;
+  /** What trading the daily flips did since the start of the history. Missing in files from
+   *  before 6 Dec 2026 and for symbols with less than about two years of history. */
+  backtest?: Backtest;
 }
 
 export interface SignalsFile {
   generatedAt: string;
   symbols: SymbolSignal[];
+}
+
+// The site writes crypto as BTC-USD, the scan as BTC/USD (Twelve Data's notation).
+export function findSignal(symbol: string, data: SignalsFile): SymbolSignal | null {
+  const wanted = symbol.toUpperCase().replace(/-USD$/, "/USD");
+  return data.symbols.find((s) => s.symbol === wanted) ?? null;
+}
+
+export interface BacktestSummary {
+  tested: number;
+  /** Trading the daily flips (normal candles) made more per year than holding. */
+  flipsBetter: number;
+  /** ...or at least had a smaller worst drop. */
+  smallerDrop: number;
+  /** The earliest start of a test, YYYY-MM-DD. */
+  since: string | null;
+}
+
+// One line on the Flips page, counted from the data of the day, never written by hand.
+export function summarizeBacktests(symbols: SymbolSignal[]): BacktestSummary {
+  const tests = symbols.flatMap((s) => (s.backtest ? [s.backtest] : []));
+  return {
+    tested: tests.length,
+    flipsBetter: tests.filter((b) => b.candles.perYear > b.hold.perYear).length,
+    smallerDrop: tests.filter((b) => b.candles.worstDrop > b.hold.worstDrop).length,
+    since: tests.map((b) => b.hold.from).sort()[0] ?? null,
+  };
 }
 
 // The most recent genuine direction change, or null.

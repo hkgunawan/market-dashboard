@@ -5,6 +5,8 @@ import {
   alignmentOf,
   freshFlips,
   linkSymbol,
+  findSignal,
+  summarizeBacktests,
   SEED_ZONE_BARS,
   type SymbolSignal,
   type TimeframeSignal,
@@ -166,5 +168,52 @@ describe("linkSymbol", () => {
     expect(linkSymbol("AAPL")).toBe("AAPL");
     expect(linkSymbol("GLD")).toBe("GLD");
     expect(linkSymbol("BRK.B")).toBe("BRK.B");
+  });
+});
+
+describe("findSignal", () => {
+  const row = (symbol: string) => ({ symbol }) as SymbolSignal;
+  const data = { generatedAt: "2026-12-06T00:00:00Z", symbols: [row("AAPL"), row("BTC/USD"), row("PAXG/USD")] };
+
+  it("finds a symbol in the site's notation", () => {
+    expect(findSignal("BTC-USD", data)?.symbol).toBe("BTC/USD");
+    expect(findSignal("paxg-usd", data)?.symbol).toBe("PAXG/USD");
+    expect(findSignal("AAPL", data)?.symbol).toBe("AAPL");
+  });
+
+  it("answers null for a symbol the scan doesn't cover", () => {
+    expect(findSignal("PLTR", data)).toBeNull();
+  });
+});
+
+describe("summarizeBacktests", () => {
+  const result = (from: string, perYear: number, worstDrop: number) => ({
+    from,
+    to: "2026-12-04",
+    trades: 10,
+    winRate: 0.5,
+    perYear,
+    worstDrop,
+    longestLosingStreak: 3,
+    inMarket: 0.5,
+  });
+  const tested = (symbol: string, from: string, flips: [number, number], hold: [number, number]) =>
+    ({
+      symbol,
+      backtest: { candles: result(from, ...flips), ha: result(from, ...flips), hold: result(from, ...hold) },
+    }) as SymbolSignal;
+
+  it("counts how often the flips beat holding, and how often they fell less", () => {
+    const rows = [
+      tested("A", "2007-11-06", [0.03, -0.4], [0.08, -0.6]), // less a year, but a smaller drop
+      tested("B", "2010-01-05", [0.2, -0.5], [0.1, -0.7]), // better on both
+      tested("C", "2015-07-06", [0.01, -0.8], [0.09, -0.5]), // worse on both
+      { symbol: "D" } as SymbolSignal, // no backtest
+    ];
+    expect(summarizeBacktests(rows)).toEqual({ tested: 3, flipsBetter: 1, smallerDrop: 2, since: "2007-11-06" });
+  });
+
+  it("handles a file without backtests", () => {
+    expect(summarizeBacktests([{ symbol: "A" } as SymbolSignal])).toEqual({ tested: 0, flipsBetter: 0, smallerDrop: 0, since: null });
   });
 });

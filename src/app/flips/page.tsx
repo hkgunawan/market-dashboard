@@ -1,6 +1,7 @@
 import Link from "next/link";
 import signalsJson from "@/data/signals.json";
-import { freshFlips, linkSymbol, tradingViewUrl, type SignalsFile } from "@/lib/flips";
+import { freshFlips, linkSymbol, summarizeBacktests, tradingViewUrl, type SignalsFile } from "@/lib/flips";
+import { monthYear } from "@/lib/format";
 import SiteFooter from "@/components/site-footer";
 import FlipsTable from "./flips-table";
 
@@ -9,6 +10,7 @@ const data = signalsJson as SignalsFile;
 export default function Flips() {
   const now = new Date(data.generatedAt);
   const { rows: fresh, total } = freshFlips(data.symbols, now);
+  const summary = summarizeBacktests(data.symbols);
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-8">
@@ -23,12 +25,29 @@ export default function Flips() {
         </nav>
       </header>
 
-      <p className="mb-6 max-w-3xl font-mono text-xs leading-relaxed text-[#8b949e]">
-        Which large caps, gold (GLD), silver (SLV) and crypto recently changed{" "}
-        <span className="text-[#3fb950]">Supertrend</span> direction, and whether the weekly
-        timeframe agrees. Scanned once a day, using finished trading days only.{" "}
-        <span className="text-[#d29922]">Indicator output, not financial advice.</span>
+      <p className="mb-4 max-w-3xl font-mono text-xs leading-relaxed text-[#8b949e]">
+        Which large caps, the S&amp;P&nbsp;500 and Nasdaq&nbsp;100 funds (SPY, QQQ), gold (GLD, PAXG),
+        silver (SLV) and crypto recently changed <span className="text-[#3fb950]">Supertrend</span>{" "}
+        direction, and whether the weekly timeframe agrees. Scanned once a day, using finished
+        trading days only. <span className="text-[#d29922]">Indicator output, not financial advice.</span>
       </p>
+
+      {summary.tested > 0 && (
+        <section className="mb-6 max-w-3xl rounded-lg border border-[#30363d] bg-[#0d1117] p-3 font-mono text-xs leading-relaxed text-[#8b949e]">
+          <p>
+            <span className="text-[#e6edf3]">Did the flips work?</span> Trading the daily flips since{" "}
+            {monthYear(summary.since!)} (or a symbol&apos;s first trading day) made more than buying
+            and holding on <span className="text-[#e6edf3]">{summary.flipsBetter} of {summary.tested}</span>{" "}
+            symbols, and had a smaller worst drop on{" "}
+            <span className="text-[#e6edf3]">{summary.smallerDrop}</span>.
+          </p>
+          <p className="mt-1 text-[#7d8590]">
+            Bought at the next open after the trend turned up, sold at the next open after it turned
+            down, 0.1% cost each way. Today&apos;s list only has the companies that survived, which
+            flatters holding. Past data, not a forecast.
+          </p>
+        </section>
+      )}
 
       <h2 className="mb-2 font-mono text-sm text-[#e6edf3]">
         changed direction in the last 7 days
@@ -72,9 +91,9 @@ export default function Flips() {
       <FlipsTable rows={data.symbols} now={now.getTime()} />
 
       <SiteFooter>
-        Supertrend(10, 3) and MACD(12, 26, 9) on daily and weekly bars · gold and silver are the
-        GLD and SLV ETFs, not spot · dates in UTC · generated {data.generatedAt.slice(0, 16)}Z ·
-        indicator output, not investment advice
+        Supertrend(10, 3) and MACD(12, 26, 9) on daily and weekly bars · gold is the GLD ETF and
+        the PAXG token, silver the SLV ETF, not spot · dates in UTC · generated{" "}
+        {data.generatedAt.slice(0, 16)}Z · indicator output, not investment advice
       </SiteFooter>
     </main>
   );
