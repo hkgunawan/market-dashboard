@@ -6,10 +6,13 @@ import Link from "next/link";
 import type { Quote, Range } from "@/lib/yahoo";
 import type { CompanyProfile } from "@/lib/finnhub";
 import type { TdReason } from "@/lib/twelvedata";
+import BacktestNote from "@/components/backtest-note";
+import PositionSizeBox from "@/components/position-size-box";
 import QuoteCard from "@/components/quote-card";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
 import { useChart } from "@/components/use-chart";
+import { barSizeLabel } from "@/lib/position-size";
 import { isValidSymbol } from "@/lib/symbols";
 import { DEFAULT_WATCHLIST, STORAGE_KEY, canRemove, loadWatchlist, type WatchItem } from "@/lib/watchlist";
 
@@ -162,6 +165,9 @@ export default function Dashboard() {
   const selectedLabel = watchlist.find((w) => w.symbol === selected)?.label ?? selected;
   const lastTrend = chart?.supertrend.direction.filter((v): v is 1 | -1 => v != null).at(-1);
   const lastHist = chart?.macd.hist.filter((v): v is number => v != null).at(-1);
+  // the Supertrend line where the chart ends: the stop of the "how many?" box
+  const lastLine = chart?.supertrend.value.filter((v): v is number => v != null).at(-1) ?? null;
+  const barSize = chart ? barSizeLabel(chart.candles.map((c) => c.time)) : null;
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
@@ -388,6 +394,16 @@ export default function Dashboard() {
           <PriceChart candles={chart.candles} supertrend={chart.supertrend} macd={chart.macd} />
         ) : (
           <div className="h-[500px] animate-pulse rounded bg-[#161b22]" />
+        )}
+        <BacktestNote symbol={selected} type={candleType} />
+        {chart && !problem && (
+          <PositionSizeBox
+            symbol={selected}
+            price={quotes[selected]?.price ?? null}
+            stop={lastLine}
+            bars={barSize}
+            heikinAshi={candleType === "ha"}
+          />
         )}
       </section>
 
