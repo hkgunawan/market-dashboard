@@ -12,7 +12,9 @@
     "scan": "tsx scripts/scan-signals.ts",
     "brief": "tsx scripts/write-brief.ts",
     "brief:age": "tsx scripts/check-brief-age.ts",
-    "eval": "tsx scripts/eval-brief.ts"
+    "eval": "tsx scripts/eval-brief.ts",
+    "digest": "tsx scripts/send-digest.ts",
+    "telegram:setup": "tsx --env-file=.env.local scripts/telegram-setup.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",
