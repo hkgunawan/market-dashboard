@@ -1,10 +1,10 @@
 import { describe, it, expect } from "vitest";
 import { UNIVERSE, liveUniverse, type AssetClass } from "./universe";
 
-const CLASSES: AssetClass[] = ["equity", "metal", "crypto"];
+const CLASSES: AssetClass[] = ["equity", "metal", "crypto", "index"];
 
 describe("universe", () => {
-  it("has roughly the S&P 100 plus metals and crypto", () => {
+  it("has roughly the S&P 100 plus two index funds, metals and crypto", () => {
     expect(UNIVERSE.length).toBeGreaterThanOrEqual(100);
     expect(UNIVERSE.length).toBeLessThanOrEqual(110);
   });
@@ -22,11 +22,12 @@ describe("universe", () => {
     expect(seen.size).toBe(UNIVERSE.length);
   });
 
-  it("includes both metals as ETF proxies and both crypto pairs", () => {
-    const metals = UNIVERSE.filter((e) => e.class === "metal").map((e) => e.symbol);
-    const crypto = UNIVERSE.filter((e) => e.class === "crypto").map((e) => e.symbol);
-    expect(metals.sort()).toEqual(["GLD", "SLV"]);
-    expect(crypto.sort()).toEqual(["BTC/USD", "ETH/USD"]);
+  it("includes both metals as ETF proxies, the index funds and the crypto pairs", () => {
+    const of = (cls: AssetClass) => UNIVERSE.filter((e) => e.class === cls).map((e) => e.symbol).sort();
+    expect(of("metal")).toEqual(["GLD", "SLV"]);
+    // QQQ and PAXG are on the default watchlist, so their backtest shows under its charts
+    expect(of("index")).toEqual(["QQQ", "SPY"]);
+    expect(of("crypto")).toEqual(["BTC/USD", "ETH/USD", "PAXG/USD"]);
   });
 
   it("uses Twelve Data crypto notation, not the site's dash form", () => {
