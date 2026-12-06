@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:06:38.245Z",
+  "generatedAt": "2026-12-06T08:43:17.241Z",
   "symbols": [
     {
       "symbol": "AAPL",
@@ -17,7 +17,39 @@
         "macdHist": 0.17814253353228438,
         "flippedAt": "2026-05-04"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.5,
+          "perYear": 0.15515,
+          "worstDrop": -0.25103,
+          "longestLosingStreak": 3,
+          "inMarket": 0.58333
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 59,
+          "winRate": 0.49153,
+          "perYear": 0.1063,
+          "worstDrop": -0.36241,
+          "longestLosingStreak": 4,
+          "inMarket": 0.59125
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.22978,
+          "worstDrop": -0.60867,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "ABBV",
@@ -35,7 +67,39 @@
         "macdHist": 1.4037099778832474,
         "flippedAt": "2026-06-22"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2013-10-17",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.53191,
+          "perYear": 0.06093,
+          "worstDrop": -0.36718,
+          "longestLosingStreak": 4,
+          "inMarket": 0.5822
+        },
+        "ha": {
+          "from": "2013-10-17",
+          "to": "2026-12-04",
+          "trades": 33,
+          "winRate": 0.42424,
+          "perYear": 0.05242,
+          "worstDrop": -0.3669,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57463
+        },
+        "hold": {
+          "from": "2013-10-17",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.14852,
+          "worstDrop": -0.48884,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "ABT",
@@ -53,7 +117,39 @@
         "macdHist": 0.6351112101257617,
         "flippedAt": "2026-07-20"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.45946,
+          "perYear": 0.00082,
+          "worstDrop": -0.41726,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58625
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 43,
+          "winRate": 0.51163,
+          "perYear": 0.03442,
+          "worstDrop": -0.37225,
+          "longestLosingStreak": 3,
+          "inMarket": 0.57146
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07535,
+          "worstDrop": -0.41637,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "ACN",
@@ -71,7 +167,39 @@
         "macdHist": 6.686061885780738,
         "flippedAt": "2026-08-24"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 75,
+          "winRate": 0.45333,
+          "perYear": 0.02684,
+          "worstDrop": -0.50705,
+          "longestLosingStreak": 8,
+          "inMarket": 0.59271
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 57,
+          "winRate": 0.45614,
+          "perYear": -0.01543,
+          "worstDrop": -0.57868,
+          "longestLosingStreak": 4,
+          "inMarket": 0.57542
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.10589,
+          "worstDrop": -0.70045,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "ADBE",
@@ -89,7 +217,39 @@
         "macdHist": -1.798995694789438,
         "flippedAt": "2026-08-17"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.44595,
+          "perYear": 0.04143,
+          "worstDrop": -0.63436,
+          "longestLosingStreak": 5,
+          "inMarket": 0.56875
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 58,
+          "winRate": 0.41379,
+          "perYear": -0.01259,
+          "worstDrop": -0.72773,
+          "longestLosingStreak": 9,
+          "inMarket": 0.53
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.08283,
+          "worstDrop": -0.71903,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AIG",
@@ -99,7 +259,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": -0.2342588781289423,
+        "macdHist": -0.23425887812895574,
         "flippedAt": "2026-11-06"
       },
       "weekly": {
@@ -107,7 +267,39 @@
         "macdHist": 0.7333315507379502,
         "flippedAt": "2026-01-05"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.36765,
+          "perYear": 0.01211,
+          "worstDrop": -0.56213,
+          "longestLosingStreak": 8,
+          "inMarket": 0.50646
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.40816,
+          "perYear": -0.00838,
+          "worstDrop": -0.59112,
+          "longestLosingStreak": 7,
+          "inMarket": 0.49813
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 0,
+          "perYear": -0.13192,
+          "worstDrop": -0.99436,
+          "longestLosingStreak": 1,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AMD",
@@ -125,7 +317,39 @@
         "macdHist": -28.692548640885214,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 71,
+          "winRate": 0.49296,
+          "perYear": 0.18356,
+          "worstDrop": -0.61101,
+          "longestLosingStreak": 5,
+          "inMarket": 0.51146
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.42857,
+          "perYear": 0.14665,
+          "worstDrop": -0.64396,
+          "longestLosingStreak": 3,
+          "inMarket": 0.52625
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.20211,
+          "worstDrop": -0.87967,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AMGN",
@@ -143,7 +367,39 @@
         "macdHist": 3.961804764177298,
         "flippedAt": "2025-11-03"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 75,
+          "winRate": 0.45333,
+          "perYear": 0.0059,
+          "worstDrop": -0.51404,
+          "longestLosingStreak": 4,
+          "inMarket": 0.55417
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.5102,
+          "perYear": 0.03724,
+          "worstDrop": -0.34513,
+          "longestLosingStreak": 5,
+          "inMarket": 0.5625
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11878,
+          "worstDrop": -0.31537,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AMT",
@@ -161,7 +417,39 @@
         "macdHist": 1.9142491212400583,
         "flippedAt": "2025-09-01"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 61,
+          "winRate": 0.40984,
+          "perYear": 0.02271,
+          "worstDrop": -0.37696,
+          "longestLosingStreak": 8,
+          "inMarket": 0.56625
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 44,
+          "winRate": 0.43182,
+          "perYear": 0.00703,
+          "worstDrop": -0.43548,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53042
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07739,
+          "worstDrop": -0.56093,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AMZN",
@@ -179,7 +467,39 @@
         "macdHist": -0.9659697012322255,
         "flippedAt": "2026-04-13"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.5,
+          "perYear": 0.09232,
+          "worstDrop": -0.53909,
+          "longestLosingStreak": 4,
+          "inMarket": 0.58417
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.44898,
+          "perYear": 0.13146,
+          "worstDrop": -0.56466,
+          "longestLosingStreak": 9,
+          "inMarket": 0.63083
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.2395,
+          "worstDrop": -0.63605,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AVGO",
@@ -197,7 +517,39 @@
         "macdHist": -5.973370138332919,
         "flippedAt": "2026-10-12"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2010-05-24",
+          "to": "2026-12-04",
+          "trades": 63,
+          "winRate": 0.52381,
+          "perYear": 0.16363,
+          "worstDrop": -0.43568,
+          "longestLosingStreak": 4,
+          "inMarket": 0.62091
+        },
+        "ha": {
+          "from": "2010-05-24",
+          "to": "2026-12-04",
+          "trades": 43,
+          "winRate": 0.46512,
+          "perYear": 0.161,
+          "worstDrop": -0.40944,
+          "longestLosingStreak": 5,
+          "inMarket": 0.62572
+        },
+        "hold": {
+          "from": "2010-05-24",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.35957,
+          "worstDrop": -0.48789,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "AXP",
@@ -215,7 +567,39 @@
         "macdHist": 0.08577665097359599,
         "flippedAt": "2026-09-28"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.40789,
+          "perYear": 0.03936,
+          "worstDrop": -0.44904,
+          "longestLosingStreak": 4,
+          "inMarket": 0.55292
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.39216,
+          "perYear": 0.03173,
+          "worstDrop": -0.54997,
+          "longestLosingStreak": 6,
+          "inMarket": 0.56479
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.09138,
+          "worstDrop": -0.82765,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BA",
@@ -225,7 +609,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 2.314879929127522,
+        "macdHist": 2.314879929127553,
         "flippedAt": "2026-08-21"
       },
       "weekly": {
@@ -233,7 +617,39 @@
         "macdHist": -4.366958058090107,
         "flippedAt": "2026-03-09"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 72,
+          "winRate": 0.38889,
+          "perYear": 0.01523,
+          "worstDrop": -0.58274,
+          "longestLosingStreak": 6,
+          "inMarket": 0.50979
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.33333,
+          "perYear": 0.01691,
+          "worstDrop": -0.6284,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53188
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.02908,
+          "worstDrop": -0.78437,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BAC",
@@ -251,7 +667,39 @@
         "macdHist": -1.4076134234010722,
         "flippedAt": "2026-09-28"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 79,
+          "winRate": 0.37975,
+          "perYear": -0.02607,
+          "worstDrop": -0.78524,
+          "longestLosingStreak": 5,
+          "inMarket": 0.54521
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.36364,
+          "perYear": 0.00993,
+          "worstDrop": -0.63319,
+          "longestLosingStreak": 6,
+          "inMarket": 0.52854
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.0026,
+          "worstDrop": -0.93268,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BK",
@@ -261,7 +709,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.14298710304373685,
+        "macdHist": 0.14298710304373527,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -269,7 +717,39 @@
         "macdHist": -1.7179099155893058,
         "flippedAt": "2026-10-05"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 72,
+          "winRate": 0.40278,
+          "perYear": -0.02007,
+          "worstDrop": -0.72976,
+          "longestLosingStreak": 8,
+          "inMarket": 0.54354
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 50,
+          "winRate": 0.4,
+          "perYear": -0.01189,
+          "worstDrop": -0.6999,
+          "longestLosingStreak": 5,
+          "inMarket": 0.55458
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.06027,
+          "worstDrop": -0.64472,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BKNG",
@@ -287,7 +767,39 @@
         "macdHist": -2.634043647828289,
         "flippedAt": "2026-09-21"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 77,
+          "winRate": 0.41558,
+          "perYear": 0.08836,
+          "worstDrop": -0.68682,
+          "longestLosingStreak": 5,
+          "inMarket": 0.58583
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.40385,
+          "perYear": 0.08902,
+          "worstDrop": -0.63765,
+          "longestLosingStreak": 7,
+          "inMarket": 0.59604
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.21643,
+          "worstDrop": -0.66297,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BLK",
@@ -297,7 +809,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": -1.9893870786116472,
+        "macdHist": -1.9893870786116534,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -305,7 +817,39 @@
         "macdHist": 6.566469184168582,
         "flippedAt": "2026-08-10"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.47143,
+          "perYear": 0.06895,
+          "worstDrop": -0.42239,
+          "longestLosingStreak": 5,
+          "inMarket": 0.575
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.4902,
+          "perYear": 0.0534,
+          "worstDrop": -0.35405,
+          "longestLosingStreak": 3,
+          "inMarket": 0.57188
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.09672,
+          "worstDrop": -0.6075,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BMY",
@@ -323,7 +867,39 @@
         "macdHist": -0.5028781790543018,
         "flippedAt": "2025-12-01"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 72,
+          "winRate": 0.34722,
+          "perYear": -0.00466,
+          "worstDrop": -0.4463,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58354
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.35417,
+          "perYear": -0.00256,
+          "worstDrop": -0.44316,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53979
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04285,
+          "worstDrop": -0.51115,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BRK.B",
@@ -341,7 +917,39 @@
         "macdHist": 8.96333209930026,
         "flippedAt": "2026-08-03"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.43836,
+          "perYear": 0.02492,
+          "worstDrop": -0.34811,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58792
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 54,
+          "winRate": 0.51852,
+          "perYear": 0.02534,
+          "worstDrop": -0.39192,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57958
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.10352,
+          "worstDrop": -0.53862,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "C",
@@ -351,7 +959,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.7234531112808877,
+        "macdHist": 0.7234531112808824,
         "flippedAt": "2026-07-14"
       },
       "weekly": {
@@ -359,7 +967,39 @@
         "macdHist": -2.8902328487195916,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 72,
+          "winRate": 0.41667,
+          "perYear": 0.01602,
+          "worstDrop": -0.62306,
+          "longestLosingStreak": 6,
+          "inMarket": 0.49542
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 54,
+          "winRate": 0.33333,
+          "perYear": -0.0402,
+          "worstDrop": -0.77351,
+          "longestLosingStreak": 8,
+          "inMarket": 0.52833
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 0,
+          "perYear": -0.05749,
+          "worstDrop": -0.97173,
+          "longestLosingStreak": 1,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CAT",
@@ -377,7 +1017,39 @@
         "macdHist": -40.55759960547779,
         "flippedAt": "2026-08-24"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.43243,
+          "perYear": 0.11386,
+          "worstDrop": -0.49205,
+          "longestLosingStreak": 12,
+          "inMarket": 0.57708
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.40816,
+          "perYear": 0.10136,
+          "worstDrop": -0.44504,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58313
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.1149,
+          "worstDrop": -0.74003,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CHTR",
@@ -395,7 +1067,39 @@
         "macdHist": 6.273484376070769,
         "flippedAt": "2026-11-23"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2010-10-20",
+          "to": "2026-12-04",
+          "trades": 54,
+          "winRate": 0.46296,
+          "perYear": 0.07021,
+          "worstDrop": -0.65792,
+          "longestLosingStreak": 8,
+          "inMarket": 0.57347
+        },
+        "ha": {
+          "from": "2010-10-20",
+          "to": "2026-12-04",
+          "trades": 34,
+          "winRate": 0.5,
+          "perYear": 0.10547,
+          "worstDrop": -0.67381,
+          "longestLosingStreak": 7,
+          "inMarket": 0.56903
+        },
+        "hold": {
+          "from": "2010-10-20",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.09815,
+          "worstDrop": -0.87554,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CL",
@@ -413,7 +1117,39 @@
         "macdHist": 1.5165943546760254,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.41429,
+          "perYear": -0.00628,
+          "worstDrop": -0.40784,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53333
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 53,
+          "winRate": 0.39623,
+          "perYear": -0.00542,
+          "worstDrop": -0.40035,
+          "longestLosingStreak": 5,
+          "inMarket": 0.50396
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05187,
+          "worstDrop": -0.32366,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CMCSA",
@@ -431,7 +1167,39 @@
         "macdHist": 0.5721465005054855,
         "flippedAt": "2026-05-04"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 62,
+          "winRate": 0.48387,
+          "perYear": 0.01205,
+          "worstDrop": -0.49182,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53979
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 45,
+          "winRate": 0.37778,
+          "perYear": 0.01439,
+          "worstDrop": -0.43075,
+          "longestLosingStreak": 5,
+          "inMarket": 0.53563
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05019,
+          "worstDrop": -0.64301,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "COF",
@@ -441,7 +1209,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.06884520030110153,
+        "macdHist": 0.06884520030109975,
         "flippedAt": "2026-11-12"
       },
       "weekly": {
@@ -449,7 +1217,39 @@
         "macdHist": -2.917188831988426,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.3913,
+          "perYear": 0.05189,
+          "worstDrop": -0.44616,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58521
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.46809,
+          "perYear": 0.0317,
+          "worstDrop": -0.50121,
+          "longestLosingStreak": 4,
+          "inMarket": 0.56437
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05761,
+          "worstDrop": -0.86339,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "COP",
@@ -459,7 +1259,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.5179022860867235,
+        "macdHist": 0.5179022860867211,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -467,7 +1267,39 @@
         "macdHist": -0.4282552187133781,
         "flippedAt": "2026-08-17"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.43243,
+          "perYear": 0.0364,
+          "worstDrop": -0.59453,
+          "longestLosingStreak": 9,
+          "inMarket": 0.51354
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 54,
+          "winRate": 0.44444,
+          "perYear": -0.0044,
+          "worstDrop": -0.57089,
+          "longestLosingStreak": 4,
+          "inMarket": 0.49167
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04076,
+          "worstDrop": -0.7387,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "COST",
@@ -485,7 +1317,39 @@
         "macdHist": 25.78527459842337,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.51471,
+          "perYear": 0.0848,
+          "worstDrop": -0.37429,
+          "longestLosingStreak": 3,
+          "inMarket": 0.61417
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.53191,
+          "perYear": 0.08765,
+          "worstDrop": -0.21506,
+          "longestLosingStreak": 4,
+          "inMarket": 0.62354
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.1593,
+          "worstDrop": -0.48513,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CRM",
@@ -503,7 +1367,39 @@
         "macdHist": -7.1728410584584275,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.40541,
+          "perYear": 0.03259,
+          "worstDrop": -0.64137,
+          "longestLosingStreak": 7,
+          "inMarket": 0.56917
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 53,
+          "winRate": 0.49057,
+          "perYear": 0.04072,
+          "worstDrop": -0.54286,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57458
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.14701,
+          "worstDrop": -0.70496,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CSCO",
@@ -521,7 +1417,39 @@
         "macdHist": -3.4307182488230534,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.41096,
+          "perYear": 0.00266,
+          "worstDrop": -0.49514,
+          "longestLosingStreak": 7,
+          "inMarket": 0.53646
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 53,
+          "winRate": 0.4717,
+          "perYear": 0.0169,
+          "worstDrop": -0.4267,
+          "longestLosingStreak": 4,
+          "inMarket": 0.5275
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.06406,
+          "worstDrop": -0.60035,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CVS",
@@ -539,7 +1467,39 @@
         "macdHist": -1.545499313349091,
         "flippedAt": "2026-09-14"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-07",
+          "to": "2026-12-04",
+          "trades": 79,
+          "winRate": 0.31646,
+          "perYear": -0.0415,
+          "worstDrop": -0.85179,
+          "longestLosingStreak": 10,
+          "inMarket": 0.50271
+        },
+        "ha": {
+          "from": "2007-11-07",
+          "to": "2026-12-04",
+          "trades": 54,
+          "winRate": 0.38889,
+          "perYear": -0.00456,
+          "worstDrop": -0.74968,
+          "longestLosingStreak": 10,
+          "inMarket": 0.50479
+        },
+        "hold": {
+          "from": "2007-11-07",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.03911,
+          "worstDrop": -0.67915,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "CVX",
@@ -557,7 +1517,39 @@
         "macdHist": -1.19248190782708,
         "flippedAt": "2026-08-10"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.51429,
+          "perYear": 0.0283,
+          "worstDrop": -0.31968,
+          "longestLosingStreak": 5,
+          "inMarket": 0.53896
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.45833,
+          "perYear": 0.02726,
+          "worstDrop": -0.45864,
+          "longestLosingStreak": 4,
+          "inMarket": 0.52563
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04676,
+          "worstDrop": -0.59792,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "DE",
@@ -575,7 +1567,39 @@
         "macdHist": -7.075445058945192,
         "flippedAt": "2024-09-16"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-07",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.44737,
+          "perYear": -0.01935,
+          "worstDrop": -0.61355,
+          "longestLosingStreak": 7,
+          "inMarket": 0.59625
+        },
+        "ha": {
+          "from": "2007-11-07",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.375,
+          "perYear": 0.02159,
+          "worstDrop": -0.50561,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57521
+        },
+        "hold": {
+          "from": "2007-11-07",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.1181,
+          "worstDrop": -0.73778,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "DHR",
@@ -593,7 +1617,39 @@
         "macdHist": 0.7275941023504862,
         "flippedAt": "2026-07-13"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.43478,
+          "perYear": 0.02474,
+          "worstDrop": -0.41972,
+          "longestLosingStreak": 6,
+          "inMarket": 0.61833
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.46154,
+          "perYear": 0.02902,
+          "worstDrop": -0.45079,
+          "longestLosingStreak": 6,
+          "inMarket": 0.59229
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11762,
+          "worstDrop": -0.45802,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "DIS",
@@ -611,7 +1667,39 @@
         "macdHist": 2.3906849890906,
         "flippedAt": "2026-10-19"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 64,
+          "winRate": 0.51563,
+          "perYear": 0.06997,
+          "worstDrop": -0.52599,
+          "longestLosingStreak": 5,
+          "inMarket": 0.55125
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 43,
+          "winRate": 0.55814,
+          "perYear": 0.08632,
+          "worstDrop": -0.43493,
+          "longestLosingStreak": 4,
+          "inMarket": 0.54604
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07302,
+          "worstDrop": -0.60715,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "DUK",
@@ -629,7 +1717,39 @@
         "macdHist": 2.1146128677269616,
         "flippedAt": "2026-10-26"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 66,
+          "winRate": 0.43939,
+          "perYear": -0.00385,
+          "worstDrop": -0.4233,
+          "longestLosingStreak": 4,
+          "inMarket": 0.57146
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 50,
+          "winRate": 0.42,
+          "perYear": -0.02296,
+          "worstDrop": -0.47213,
+          "longestLosingStreak": 3,
+          "inMarket": 0.55708
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04393,
+          "worstDrop": -0.42836,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "EMR",
@@ -647,7 +1767,39 @@
         "macdHist": -0.5781140980296584,
         "flippedAt": "2026-08-03"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.43478,
+          "perYear": 0.04401,
+          "worstDrop": -0.29648,
+          "longestLosingStreak": 6,
+          "inMarket": 0.51729
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.40385,
+          "perYear": 0.01172,
+          "worstDrop": -0.36928,
+          "longestLosingStreak": 5,
+          "inMarket": 0.55792
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.06299,
+          "worstDrop": -0.57356,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "F",
@@ -657,7 +1809,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": 0.034196926278314554,
+        "macdHist": 0.03419692627831494,
         "flippedAt": "2026-11-27"
       },
       "weekly": {
@@ -665,7 +1817,39 @@
         "macdHist": -0.1465246474576991,
         "flippedAt": "2026-10-19"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 80,
+          "winRate": 0.35,
+          "perYear": -0.00434,
+          "worstDrop": -0.72295,
+          "longestLosingStreak": 6,
+          "inMarket": 0.48938
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.33333,
+          "perYear": 0.01763,
+          "worstDrop": -0.71534,
+          "longestLosingStreak": 4,
+          "inMarket": 0.52312
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.01655,
+          "worstDrop": -0.85614,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "FDX",
@@ -683,7 +1867,39 @@
         "macdHist": 0.5485753353207263,
         "flippedAt": "2025-11-10"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 79,
+          "winRate": 0.37975,
+          "perYear": 0.00999,
+          "worstDrop": -0.5944,
+          "longestLosingStreak": 5,
+          "inMarket": 0.53292
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 58,
+          "winRate": 0.36207,
+          "perYear": 0.01844,
+          "worstDrop": -0.59397,
+          "longestLosingStreak": 9,
+          "inMarket": 0.5225
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07418,
+          "worstDrop": -0.67013,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GD",
@@ -693,7 +1909,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": 3.120898396490045,
+        "macdHist": 3.1208983964900465,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -701,7 +1917,39 @@
         "macdHist": 0.7787684318458838,
         "flippedAt": "2026-10-26"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.45946,
+          "perYear": 0.03346,
+          "worstDrop": -0.41925,
+          "longestLosingStreak": 5,
+          "inMarket": 0.59375
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.39583,
+          "perYear": 0.035,
+          "worstDrop": -0.44961,
+          "longestLosingStreak": 5,
+          "inMarket": 0.63292
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07674,
+          "worstDrop": -0.61617,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GE",
@@ -719,7 +1967,39 @@
         "macdHist": -0.6040554854377103,
         "flippedAt": "2026-10-19"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 71,
+          "winRate": 0.42254,
+          "perYear": 0.0578,
+          "worstDrop": -0.46811,
+          "longestLosingStreak": 8,
+          "inMarket": 0.51708
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.41667,
+          "perYear": 0.07093,
+          "worstDrop": -0.60272,
+          "longestLosingStreak": 9,
+          "inMarket": 0.54417
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.02966,
+          "worstDrop": -0.85811,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GILD",
@@ -737,7 +2017,39 @@
         "macdHist": 2.719341634803552,
         "flippedAt": "2026-08-31"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.31884,
+          "perYear": -0.00516,
+          "worstDrop": -0.74673,
+          "longestLosingStreak": 9,
+          "inMarket": 0.55688
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 44,
+          "winRate": 0.43182,
+          "perYear": 0.04279,
+          "worstDrop": -0.58116,
+          "longestLosingStreak": 5,
+          "inMarket": 0.54583
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11071,
+          "worstDrop": -0.53645,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GM",
@@ -755,7 +2067,39 @@
         "macdHist": -0.2253963811299211,
         "flippedAt": "2025-08-18"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2009-11-17",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.36232,
+          "perYear": -0.02184,
+          "worstDrop": -0.66054,
+          "longestLosingStreak": 6,
+          "inMarket": 0.47421
+        },
+        "ha": {
+          "from": "2009-11-17",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.31915,
+          "perYear": 0.23957,
+          "worstDrop": -0.60146,
+          "longestLosingStreak": 11,
+          "inMarket": 0.53573
+        },
+        "hold": {
+          "from": "2009-11-17",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.33153,
+          "worstDrop": -0.63855,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GOOG",
@@ -773,7 +2117,39 @@
         "macdHist": -10.620972538183095,
         "flippedAt": "2026-07-20"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 77,
+          "winRate": 0.49351,
+          "perYear": 0.09215,
+          "worstDrop": -0.35783,
+          "longestLosingStreak": 6,
+          "inMarket": 0.55646
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.47059,
+          "perYear": 0.11051,
+          "worstDrop": -0.35409,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57292
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.1538,
+          "worstDrop": -0.65295,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GOOGL",
@@ -791,7 +2167,39 @@
         "macdHist": -10.88727025478682,
         "flippedAt": "2026-07-20"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 72,
+          "winRate": 0.52778,
+          "perYear": 0.10066,
+          "worstDrop": -0.37124,
+          "longestLosingStreak": 6,
+          "inMarket": 0.55396
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 50,
+          "winRate": 0.48,
+          "perYear": 0.11312,
+          "worstDrop": -0.38379,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57292
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.15429,
+          "worstDrop": -0.65295,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GS",
@@ -809,7 +2217,39 @@
         "macdHist": -19.97865504592576,
         "flippedAt": "2026-09-28"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.40789,
+          "perYear": 0.03399,
+          "worstDrop": -0.50589,
+          "longestLosingStreak": 6,
+          "inMarket": 0.51938
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.38182,
+          "perYear": -0.00272,
+          "worstDrop": -0.66102,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53125
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07087,
+          "worstDrop": -0.77712,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "HD",
@@ -827,7 +2267,39 @@
         "macdHist": 8.791512298656716,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.50685,
+          "perYear": 0.05194,
+          "worstDrop": -0.38163,
+          "longestLosingStreak": 3,
+          "inMarket": 0.62396
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.59574,
+          "perYear": 0.08873,
+          "worstDrop": -0.3114,
+          "longestLosingStreak": 3,
+          "inMarket": 0.62146
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.13953,
+          "worstDrop": -0.41253,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "HON",
@@ -845,7 +2317,39 @@
         "macdHist": 1.6438211510541816,
         "flippedAt": "2026-08-03"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.39726,
+          "perYear": 0.01834,
+          "worstDrop": -0.42437,
+          "longestLosingStreak": 6,
+          "inMarket": 0.59292
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.45455,
+          "perYear": 0.00329,
+          "worstDrop": -0.48861,
+          "longestLosingStreak": 5,
+          "inMarket": 0.58042
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07966,
+          "worstDrop": -0.6279,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "IBM",
@@ -863,7 +2367,39 @@
         "macdHist": 2.6832319458607587,
         "flippedAt": "2026-07-13"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.46053,
+          "perYear": -0.00222,
+          "worstDrop": -0.44798,
+          "longestLosingStreak": 9,
+          "inMarket": 0.53813
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.41818,
+          "perYear": -0.02845,
+          "worstDrop": -0.49346,
+          "longestLosingStreak": 4,
+          "inMarket": 0.50958
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04902,
+          "worstDrop": -0.56084,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "INTC",
@@ -873,7 +2409,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 2.449173831721871,
+        "macdHist": 2.4491738317218807,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -881,7 +2417,39 @@
         "macdHist": -8.861581684012029,
         "flippedAt": "2026-10-26"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 78,
+          "winRate": 0.37179,
+          "perYear": -0.02719,
+          "worstDrop": -0.80424,
+          "longestLosingStreak": 8,
+          "inMarket": 0.53438
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 56,
+          "winRate": 0.35714,
+          "perYear": -0.01785,
+          "worstDrop": -0.75693,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53333
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.0414,
+          "worstDrop": -0.73521,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "INTU",
@@ -891,7 +2459,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": -1.8232972696019,
+        "macdHist": -1.823297269601893,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -899,7 +2467,39 @@
         "macdHist": 2.7090268331841862,
         "flippedAt": "2025-08-18"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.5,
+          "perYear": -0.00205,
+          "worstDrop": -0.58614,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58917
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.55102,
+          "perYear": 0.01849,
+          "worstDrop": -0.54433,
+          "longestLosingStreak": 5,
+          "inMarket": 0.58833
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11896,
+          "worstDrop": -0.68408,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "JNJ",
@@ -917,7 +2517,39 @@
         "macdHist": 0.03796536266920292,
         "flippedAt": "2025-02-17"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 67,
+          "winRate": 0.49254,
+          "perYear": 0.01948,
+          "worstDrop": -0.33084,
+          "longestLosingStreak": 6,
+          "inMarket": 0.5875
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.45833,
+          "perYear": 0.01803,
+          "worstDrop": -0.46195,
+          "longestLosingStreak": 6,
+          "inMarket": 0.57125
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07753,
+          "worstDrop": -0.35475,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "JPM",
@@ -935,7 +2567,39 @@
         "macdHist": -4.653933077499421,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 77,
+          "winRate": 0.37662,
+          "perYear": -0.01449,
+          "worstDrop": -0.63622,
+          "longestLosingStreak": 7,
+          "inMarket": 0.61021
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.4,
+          "perYear": 0.01322,
+          "worstDrop": -0.46344,
+          "longestLosingStreak": 7,
+          "inMarket": 0.57938
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11091,
+          "worstDrop": -0.68104,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "KHC",
@@ -953,7 +2617,39 @@
         "macdHist": 0.29861475153737516,
         "flippedAt": "2026-07-13"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2016-04-20",
+          "to": "2026-12-04",
+          "trades": 38,
+          "winRate": 0.31579,
+          "perYear": -0.04793,
+          "worstDrop": -0.57163,
+          "longestLosingStreak": 7,
+          "inMarket": 0.47624
+        },
+        "ha": {
+          "from": "2016-04-20",
+          "to": "2026-12-04",
+          "trades": 25,
+          "winRate": 0.36,
+          "perYear": -0.03156,
+          "worstDrop": -0.50924,
+          "longestLosingStreak": 6,
+          "inMarket": 0.4538
+        },
+        "hold": {
+          "from": "2016-04-20",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 0,
+          "perYear": -0.10022,
+          "worstDrop": -0.79245,
+          "longestLosingStreak": 1,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "KO",
@@ -971,7 +2667,39 @@
         "macdHist": 0.7774879911772672,
         "flippedAt": "2025-02-10"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 67,
+          "winRate": 0.38806,
+          "perYear": 0.00484,
+          "worstDrop": -0.39943,
+          "longestLosingStreak": 5,
+          "inMarket": 0.56083
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.38462,
+          "perYear": -0.01678,
+          "worstDrop": -0.57995,
+          "longestLosingStreak": 5,
+          "inMarket": 0.53354
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.06228,
+          "worstDrop": -0.42251,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "LIN",
@@ -989,7 +2717,39 @@
         "macdHist": 6.098668571282726,
         "flippedAt": "2026-11-09"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 74,
+          "winRate": 0.43243,
+          "perYear": 0.00484,
+          "worstDrop": -0.44765,
+          "longestLosingStreak": 7,
+          "inMarket": 0.58979
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.5102,
+          "perYear": 0.02457,
+          "worstDrop": -0.36614,
+          "longestLosingStreak": 5,
+          "inMarket": 0.58562
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.10053,
+          "worstDrop": -0.5196,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "LLY",
@@ -1007,7 +2767,39 @@
         "macdHist": 21.99875939670543,
         "flippedAt": "2026-06-01"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 71,
+          "winRate": 0.47887,
+          "perYear": 0.06568,
+          "worstDrop": -0.34942,
+          "longestLosingStreak": 4,
+          "inMarket": 0.57854
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.4,
+          "perYear": 0.0702,
+          "worstDrop": -0.50958,
+          "longestLosingStreak": 5,
+          "inMarket": 0.60438
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.18917,
+          "worstDrop": -0.51959,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "LMT",
@@ -1025,7 +2817,39 @@
         "macdHist": 8.533311301362106,
         "flippedAt": "2026-08-10"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 66,
+          "winRate": 0.4697,
+          "perYear": 0.04349,
+          "worstDrop": -0.34962,
+          "longestLosingStreak": 5,
+          "inMarket": 0.60438
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 46,
+          "winRate": 0.56522,
+          "perYear": 0.05448,
+          "worstDrop": -0.34795,
+          "longestLosingStreak": 3,
+          "inMarket": 0.58479
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.09578,
+          "worstDrop": -0.5135,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "LOW",
@@ -1043,7 +2867,39 @@
         "macdHist": 7.2271942831646925,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 67,
+          "winRate": 0.46269,
+          "perYear": 0.10655,
+          "worstDrop": -0.30487,
+          "longestLosingStreak": 3,
+          "inMarket": 0.56958
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 45,
+          "winRate": 0.55556,
+          "perYear": 0.10448,
+          "worstDrop": -0.38777,
+          "longestLosingStreak": 2,
+          "inMarket": 0.55333
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.12483,
+          "worstDrop": -0.5106,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MA",
@@ -1061,7 +2917,39 @@
         "macdHist": 8.4109567813802,
         "flippedAt": "2026-07-27"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 66,
+          "winRate": 0.5303,
+          "perYear": 0.06809,
+          "worstDrop": -0.50644,
+          "longestLosingStreak": 8,
+          "inMarket": 0.59938
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.45833,
+          "perYear": 0.06849,
+          "worstDrop": -0.56156,
+          "longestLosingStreak": 9,
+          "inMarket": 0.61021
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.20428,
+          "worstDrop": -0.62756,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MCD",
@@ -1079,7 +2967,39 @@
         "macdHist": 7.185374997985495,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.42647,
+          "perYear": 0.02896,
+          "worstDrop": -0.30822,
+          "longestLosingStreak": 4,
+          "inMarket": 0.55208
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.42553,
+          "perYear": 0.02655,
+          "worstDrop": -0.28985,
+          "longestLosingStreak": 5,
+          "inMarket": 0.55458
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.08525,
+          "worstDrop": -0.38006,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MDLZ",
@@ -1089,7 +3009,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": -0.22274889813569132,
+        "macdHist": -0.22274889813569176,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -1097,7 +3017,39 @@
         "macdHist": 0.8047872233829223,
         "flippedAt": "2026-02-09"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 62,
+          "winRate": 0.48387,
+          "perYear": -0.01254,
+          "worstDrop": -0.43977,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57125
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 50,
+          "winRate": 0.42,
+          "perYear": -0.00754,
+          "worstDrop": -0.36075,
+          "longestLosingStreak": 7,
+          "inMarket": 0.5475
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.03737,
+          "worstDrop": -0.40945,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MDT",
@@ -1115,7 +3067,39 @@
         "macdHist": 1.0932277494750782,
         "flippedAt": "2026-08-10"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.42029,
+          "perYear": -0.00524,
+          "worstDrop": -0.48607,
+          "longestLosingStreak": 9,
+          "inMarket": 0.57708
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.47917,
+          "perYear": 0.01412,
+          "worstDrop": -0.47677,
+          "longestLosingStreak": 6,
+          "inMarket": 0.55292
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.03747,
+          "worstDrop": -0.56888,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MET",
@@ -1125,7 +3109,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.05342884053689229,
+        "macdHist": 0.053428840536888345,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -1133,7 +3117,39 @@
         "macdHist": -0.49238292911158155,
         "flippedAt": "2026-05-18"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.38235,
+          "perYear": 0.00387,
+          "worstDrop": -0.45541,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53854
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.34615,
+          "perYear": -0.04954,
+          "worstDrop": -0.76427,
+          "longestLosingStreak": 5,
+          "inMarket": 0.52833
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.02801,
+          "worstDrop": -0.81714,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "META",
@@ -1151,7 +3167,39 @@
         "macdHist": -12.27633390425239,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2013-03-08",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.44231,
+          "perYear": 0.15764,
+          "worstDrop": -0.45555,
+          "longestLosingStreak": 5,
+          "inMarket": 0.60816
+        },
+        "ha": {
+          "from": "2013-03-08",
+          "to": "2026-12-04",
+          "trades": 35,
+          "winRate": 0.48571,
+          "perYear": 0.12841,
+          "worstDrop": -0.41743,
+          "longestLosingStreak": 5,
+          "inMarket": 0.61914
+        },
+        "hold": {
+          "from": "2013-03-08",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.2522,
+          "worstDrop": -0.76736,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MMM",
@@ -1169,7 +3217,39 @@
         "macdHist": 2.2422096449782285,
         "flippedAt": "2026-07-20"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 72,
+          "winRate": 0.38889,
+          "perYear": 0.00071,
+          "worstDrop": -0.60165,
+          "longestLosingStreak": 9,
+          "inMarket": 0.56521
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 46,
+          "winRate": 0.3913,
+          "perYear": 0.02422,
+          "worstDrop": -0.58075,
+          "longestLosingStreak": 6,
+          "inMarket": 0.54688
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05335,
+          "worstDrop": -0.66903,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MO",
@@ -1179,7 +3259,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": 0.20384368493515126,
+        "macdHist": 0.20384368493515326,
         "flippedAt": "2026-12-04"
       },
       "weekly": {
@@ -1187,7 +3267,39 @@
         "macdHist": 0.820484489768535,
         "flippedAt": "2026-02-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.52174,
+          "perYear": 0.02146,
+          "worstDrop": -0.55647,
+          "longestLosingStreak": 9,
+          "inMarket": 0.56083
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.54902,
+          "perYear": 0.03031,
+          "worstDrop": -0.4094,
+          "longestLosingStreak": 8,
+          "inMarket": 0.53729
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.00501,
+          "worstDrop": -0.81757,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MRK",
@@ -1205,7 +3317,39 @@
         "macdHist": -2.2455597174239488,
         "flippedAt": "2025-11-10"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.36986,
+          "perYear": -0.02687,
+          "worstDrop": -0.5522,
+          "longestLosingStreak": 8,
+          "inMarket": 0.56583
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 53,
+          "winRate": 0.30189,
+          "perYear": -0.0336,
+          "worstDrop": -0.68825,
+          "longestLosingStreak": 10,
+          "inMarket": 0.57042
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05352,
+          "worstDrop": -0.6546,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MS",
@@ -1215,7 +3359,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.3150704904193731,
+        "macdHist": 0.3150704904193695,
         "flippedAt": "2026-07-29"
       },
       "weekly": {
@@ -1223,7 +3367,39 @@
         "macdHist": -4.501934545823098,
         "flippedAt": "2026-10-12"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 80,
+          "winRate": 0.375,
+          "perYear": -0.01302,
+          "worstDrop": -0.66387,
+          "longestLosingStreak": 10,
+          "inMarket": 0.55771
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 54,
+          "winRate": 0.40741,
+          "perYear": -0.01797,
+          "worstDrop": -0.74014,
+          "longestLosingStreak": 5,
+          "inMarket": 0.55229
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.06021,
+          "worstDrop": -0.8353,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "MSFT",
@@ -1241,7 +3417,39 @@
         "macdHist": -5.7375458116134475,
         "flippedAt": "2026-05-25"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.47143,
+          "perYear": 0.0489,
+          "worstDrop": -0.40235,
+          "longestLosingStreak": 4,
+          "inMarket": 0.56042
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.48936,
+          "perYear": 0.07003,
+          "worstDrop": -0.34523,
+          "longestLosingStreak": 3,
+          "inMarket": 0.58042
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.14053,
+          "worstDrop": -0.58637,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "NEE",
@@ -1259,7 +3467,39 @@
         "macdHist": 1.0559020907047136,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 67,
+          "winRate": 0.44776,
+          "perYear": 0.01598,
+          "worstDrop": -0.41604,
+          "longestLosingStreak": 7,
+          "inMarket": 0.64021
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 48,
+          "winRate": 0.4375,
+          "perYear": 0.0035,
+          "worstDrop": -0.47211,
+          "longestLosingStreak": 6,
+          "inMarket": 0.60375
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.09015,
+          "worstDrop": -0.48897,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "NFLX",
@@ -1269,7 +3509,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.37376459600412515,
+        "macdHist": 0.37376459600412826,
         "flippedAt": "2026-10-21"
       },
       "weekly": {
@@ -1277,7 +3517,39 @@
         "macdHist": -0.8878091844636344,
         "flippedAt": "2026-06-15"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.54286,
+          "perYear": 0.19138,
+          "worstDrop": -0.54563,
+          "longestLosingStreak": 5,
+          "inMarket": 0.56813
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.55319,
+          "perYear": 0.24486,
+          "worstDrop": -0.60031,
+          "longestLosingStreak": 4,
+          "inMarket": 0.60458
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.30188,
+          "worstDrop": -0.8199,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "NKE",
@@ -1295,7 +3567,39 @@
         "macdHist": 0.6867974001757955,
         "flippedAt": "2025-11-03"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 75,
+          "winRate": 0.36,
+          "perYear": -0.04291,
+          "worstDrop": -0.77695,
+          "longestLosingStreak": 7,
+          "inMarket": 0.56229
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.45098,
+          "perYear": -0.01411,
+          "worstDrop": -0.73735,
+          "longestLosingStreak": 10,
+          "inMarket": 0.50583
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04191,
+          "worstDrop": -0.81455,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "NVDA",
@@ -1313,7 +3617,39 @@
         "macdHist": -12.87360216969587,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 75,
+          "winRate": 0.37333,
+          "perYear": 0.14943,
+          "worstDrop": -0.76229,
+          "longestLosingStreak": 9,
+          "inMarket": 0.56
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 46,
+          "winRate": 0.3913,
+          "perYear": 0.23295,
+          "worstDrop": -0.56536,
+          "longestLosingStreak": 5,
+          "inMarket": 0.5825
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.30017,
+          "worstDrop": -0.84433,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "ORCL",
@@ -1331,7 +3667,39 @@
         "macdHist": -3.13204610025781,
         "flippedAt": "2026-06-22"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 79,
+          "winRate": 0.40506,
+          "perYear": 0.01079,
+          "worstDrop": -0.46375,
+          "longestLosingStreak": 9,
+          "inMarket": 0.54104
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 61,
+          "winRate": 0.40984,
+          "perYear": -0.01158,
+          "worstDrop": -0.48206,
+          "longestLosingStreak": 7,
+          "inMarket": 0.56437
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07977,
+          "worstDrop": -0.70298,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "PEP",
@@ -1349,7 +3717,39 @@
         "macdHist": 2.5686156505655333,
         "flippedAt": "2026-11-09"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.4058,
+          "perYear": -0.01008,
+          "worstDrop": -0.33483,
+          "longestLosingStreak": 5,
+          "inMarket": 0.5675
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.40816,
+          "perYear": -0.00054,
+          "worstDrop": -0.30542,
+          "longestLosingStreak": 6,
+          "inMarket": 0.51292
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.03409,
+          "worstDrop": -0.42428,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "PFE",
@@ -1367,7 +3767,39 @@
         "macdHist": -0.08778901125073013,
         "flippedAt": "2025-09-29"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 66,
+          "winRate": 0.36364,
+          "perYear": -0.03011,
+          "worstDrop": -0.60705,
+          "longestLosingStreak": 8,
+          "inMarket": 0.55333
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 44,
+          "winRate": 0.36364,
+          "perYear": -0.01396,
+          "worstDrop": -0.62895,
+          "longestLosingStreak": 7,
+          "inMarket": 0.515
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.01314,
+          "worstDrop": -0.64751,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "PG",
@@ -1385,7 +3817,39 @@
         "macdHist": 3.326161955298476,
         "flippedAt": "2026-10-26"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.44118,
+          "perYear": 0.01475,
+          "worstDrop": -0.27454,
+          "longestLosingStreak": 6,
+          "inMarket": 0.57438
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.46154,
+          "perYear": 0.00444,
+          "worstDrop": -0.34344,
+          "longestLosingStreak": 6,
+          "inMarket": 0.55167
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04911,
+          "worstDrop": -0.40833,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "PLTR",
@@ -1395,7 +3859,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": 4.567504427426479,
+        "macdHist": 4.567504427426477,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -1403,7 +3867,39 @@
         "macdHist": -5.154719904690031,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2021-07-19",
+          "to": "2026-12-04",
+          "trades": 20,
+          "winRate": 0.35,
+          "perYear": 0.29089,
+          "worstDrop": -0.47832,
+          "longestLosingStreak": 4,
+          "inMarket": 0.51885
+        },
+        "ha": {
+          "from": "2021-07-19",
+          "to": "2026-12-04",
+          "trades": 16,
+          "winRate": 0.375,
+          "perYear": 0.04755,
+          "worstDrop": -0.55254,
+          "longestLosingStreak": 4,
+          "inMarket": 0.53289
+        },
+        "hold": {
+          "from": "2021-07-19",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.48805,
+          "worstDrop": -0.79145,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "PM",
@@ -1421,7 +3917,39 @@
         "macdHist": -1.5932088482440783,
         "flippedAt": "2026-07-13"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2008-12-30",
+          "to": "2026-12-04",
+          "trades": 64,
+          "winRate": 0.48438,
+          "perYear": 0.05018,
+          "worstDrop": -0.4807,
+          "longestLosingStreak": 5,
+          "inMarket": 0.53137
+        },
+        "ha": {
+          "from": "2008-12-30",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.48936,
+          "perYear": 0.03971,
+          "worstDrop": -0.36887,
+          "longestLosingStreak": 4,
+          "inMarket": 0.54866
+        },
+        "hold": {
+          "from": "2008-12-30",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.086,
+          "worstDrop": -0.51196,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "PYPL",
@@ -1431,7 +3959,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": 0.15123603344472436,
+        "macdHist": 0.15123603344472278,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -1439,7 +3967,39 @@
         "macdHist": 0.1452042815434591,
         "flippedAt": "2026-07-13"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2016-04-20",
+          "to": "2026-12-04",
+          "trades": 40,
+          "winRate": 0.325,
+          "perYear": 0.03058,
+          "worstDrop": -0.61648,
+          "longestLosingStreak": 7,
+          "inMarket": 0.51889
+        },
+        "ha": {
+          "from": "2016-04-20",
+          "to": "2026-12-04",
+          "trades": 28,
+          "winRate": 0.42857,
+          "perYear": 0.05848,
+          "worstDrop": -0.58741,
+          "longestLosingStreak": 4,
+          "inMarket": 0.51478
+        },
+        "hold": {
+          "from": "2016-04-20",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.03654,
+          "worstDrop": -0.87333,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "QCOM",
@@ -1457,7 +4017,39 @@
         "macdHist": -1.8637920705323425,
         "flippedAt": "2026-07-27"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.38235,
+          "perYear": 0.03541,
+          "worstDrop": -0.4907,
+          "longestLosingStreak": 7,
+          "inMarket": 0.52688
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.38298,
+          "perYear": 0.03253,
+          "worstDrop": -0.41684,
+          "longestLosingStreak": 4,
+          "inMarket": 0.515
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07477,
+          "worstDrop": -0.48182,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "RTX",
@@ -1475,7 +4067,39 @@
         "macdHist": -0.32857174577989035,
         "flippedAt": "2026-09-21"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.38356,
+          "perYear": 0.03652,
+          "worstDrop": -0.3099,
+          "longestLosingStreak": 7,
+          "inMarket": 0.58438
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.5102,
+          "perYear": 0.03108,
+          "worstDrop": -0.39884,
+          "longestLosingStreak": 5,
+          "inMarket": 0.58438
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07944,
+          "worstDrop": -0.52353,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "SBUX",
@@ -1493,7 +4117,39 @@
         "macdHist": 1.2012798905724162,
         "flippedAt": "2026-02-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 63,
+          "winRate": 0.50794,
+          "perYear": 0.05782,
+          "worstDrop": -0.54432,
+          "longestLosingStreak": 6,
+          "inMarket": 0.59792
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 41,
+          "winRate": 0.56098,
+          "perYear": 0.08075,
+          "worstDrop": -0.53101,
+          "longestLosingStreak": 4,
+          "inMarket": 0.55563
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.12035,
+          "worstDrop": -0.71349,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "SCHW",
@@ -1511,7 +4167,39 @@
         "macdHist": -1.4979939830054443,
         "flippedAt": "2026-10-12"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 66,
+          "winRate": 0.42424,
+          "perYear": 0.05531,
+          "worstDrop": -0.44568,
+          "longestLosingStreak": 9,
+          "inMarket": 0.56104
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 46,
+          "winRate": 0.45652,
+          "perYear": 0.05743,
+          "worstDrop": -0.42109,
+          "longestLosingStreak": 5,
+          "inMarket": 0.52646
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07545,
+          "worstDrop": -0.58654,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "SO",
@@ -1529,7 +4217,39 @@
         "macdHist": 1.2759882482006395,
         "flippedAt": "2026-10-26"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 63,
+          "winRate": 0.47619,
+          "perYear": 0.01122,
+          "worstDrop": -0.32552,
+          "longestLosingStreak": 6,
+          "inMarket": 0.57729
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 45,
+          "winRate": 0.48889,
+          "perYear": 0.01375,
+          "worstDrop": -0.288,
+          "longestLosingStreak": 5,
+          "inMarket": 0.55229
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05274,
+          "worstDrop": -0.38984,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "SPG",
@@ -1539,7 +4259,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": -0.6621498415140241,
+        "macdHist": -0.6621498415140286,
         "flippedAt": "2026-10-22"
       },
       "weekly": {
@@ -1547,7 +4267,39 @@
         "macdHist": 3.1891586255228126,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 60,
+          "winRate": 0.5,
+          "perYear": 0.0945,
+          "worstDrop": -0.53551,
+          "longestLosingStreak": 6,
+          "inMarket": 0.54063
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 41,
+          "winRate": 0.4878,
+          "perYear": 0.08037,
+          "worstDrop": -0.57071,
+          "longestLosingStreak": 6,
+          "inMarket": 0.56854
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.05039,
+          "worstDrop": -0.80663,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "T",
@@ -1565,7 +4317,39 @@
         "macdHist": -0.1657896305694584,
         "flippedAt": "2026-10-19"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 71,
+          "winRate": 0.3662,
+          "perYear": -0.04734,
+          "worstDrop": -0.69763,
+          "longestLosingStreak": 7,
+          "inMarket": 0.47542
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.31373,
+          "perYear": -0.04546,
+          "worstDrop": -0.71004,
+          "longestLosingStreak": 7,
+          "inMarket": 0.46688
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 0,
+          "perYear": -0.01448,
+          "worstDrop": -0.59034,
+          "longestLosingStreak": 1,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "TGT",
@@ -1583,7 +4367,39 @@
         "macdHist": -0.03786753902245543,
         "flippedAt": "2026-01-05"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 64,
+          "winRate": 0.5,
+          "perYear": 0.071,
+          "worstDrop": -0.41248,
+          "longestLosingStreak": 6,
+          "inMarket": 0.52833
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 45,
+          "winRate": 0.46667,
+          "perYear": 0.05536,
+          "worstDrop": -0.47584,
+          "longestLosingStreak": 4,
+          "inMarket": 0.53688
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.06016,
+          "worstDrop": -0.68587,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "TMO",
@@ -1601,7 +4417,39 @@
         "macdHist": -1.1030689117662718,
         "flippedAt": "2026-07-20"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.47143,
+          "perYear": 0.0661,
+          "worstDrop": -0.32663,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58979
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 50,
+          "winRate": 0.46,
+          "perYear": 0.05156,
+          "worstDrop": -0.4236,
+          "longestLosingStreak": 6,
+          "inMarket": 0.58917
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.14051,
+          "worstDrop": -0.53907,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "TMUS",
@@ -1619,7 +4467,39 @@
         "macdHist": 1.9427063405351461,
         "flippedAt": "2026-06-01"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2008-02-04",
+          "to": "2026-12-04",
+          "trades": 68,
+          "winRate": 0.48529,
+          "perYear": 0.02906,
+          "worstDrop": -0.52967,
+          "longestLosingStreak": 6,
+          "inMarket": 0.57405
+        },
+        "ha": {
+          "from": "2008-02-04",
+          "to": "2026-12-04",
+          "trades": 44,
+          "winRate": 0.40909,
+          "perYear": 0.06862,
+          "worstDrop": -0.4913,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57384
+        },
+        "hold": {
+          "from": "2008-02-04",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.08308,
+          "worstDrop": -0.74668,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "TSLA",
@@ -1629,7 +4509,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": 1,
-        "macdHist": 5.712024810866183,
+        "macdHist": 5.712024810866176,
         "flippedAt": "2026-11-30"
       },
       "weekly": {
@@ -1637,7 +4517,39 @@
         "macdHist": 3.7470230608563178,
         "flippedAt": "2026-03-16"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2011-04-13",
+          "to": "2026-12-04",
+          "trades": 62,
+          "winRate": 0.40323,
+          "perYear": 0.23269,
+          "worstDrop": -0.58724,
+          "longestLosingStreak": 5,
+          "inMarket": 0.51309
+        },
+        "ha": {
+          "from": "2011-04-13",
+          "to": "2026-12-04",
+          "trades": 40,
+          "winRate": 0.525,
+          "perYear": 0.27504,
+          "worstDrop": -0.48079,
+          "longestLosingStreak": 4,
+          "inMarket": 0.51817
+        },
+        "hold": {
+          "from": "2011-04-13",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.42136,
+          "worstDrop": -0.73632,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "TXN",
@@ -1655,7 +4567,39 @@
         "macdHist": -1.6544234720701354,
         "flippedAt": "2026-01-05"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 75,
+          "winRate": 0.38667,
+          "perYear": 0.01279,
+          "worstDrop": -0.52191,
+          "longestLosingStreak": 6,
+          "inMarket": 0.545
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.44681,
+          "perYear": 0.03053,
+          "worstDrop": -0.5889,
+          "longestLosingStreak": 5,
+          "inMarket": 0.54063
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.12045,
+          "worstDrop": -0.59642,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "UNH",
@@ -1673,7 +4617,39 @@
         "macdHist": -6.152228917488022,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 73,
+          "winRate": 0.43836,
+          "perYear": 0.00031,
+          "worstDrop": -0.45898,
+          "longestLosingStreak": 4,
+          "inMarket": 0.5975
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.45098,
+          "perYear": 0.01375,
+          "worstDrop": -0.62991,
+          "longestLosingStreak": 5,
+          "inMarket": 0.59
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11031,
+          "worstDrop": -0.72368,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "UNP",
@@ -1691,7 +4667,39 @@
         "macdHist": -0.027042914699576315,
         "flippedAt": "2026-06-01"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.52174,
+          "perYear": 0.03987,
+          "worstDrop": -0.45567,
+          "longestLosingStreak": 3,
+          "inMarket": 0.60875
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.42857,
+          "perYear": 0.0478,
+          "worstDrop": -0.48992,
+          "longestLosingStreak": 8,
+          "inMarket": 0.62958
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.12569,
+          "worstDrop": -0.59928,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "UPS",
@@ -1709,7 +4717,39 @@
         "macdHist": 2.06639219424984,
         "flippedAt": "2026-11-09"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.38571,
+          "perYear": -0.01187,
+          "worstDrop": -0.63557,
+          "longestLosingStreak": 9,
+          "inMarket": 0.51188
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 51,
+          "winRate": 0.33333,
+          "perYear": -0.01211,
+          "worstDrop": -0.67068,
+          "longestLosingStreak": 11,
+          "inMarket": 0.50375
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.0249,
+          "worstDrop": -0.64422,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "USB",
@@ -1719,7 +4759,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": -0.12701600282108433,
+        "macdHist": -0.12701600282108516,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -1727,7 +4767,39 @@
         "macdHist": -0.45360875848006466,
         "flippedAt": "2026-11-16"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 63,
+          "winRate": 0.4127,
+          "perYear": 0.01036,
+          "worstDrop": -0.66834,
+          "longestLosingStreak": 5,
+          "inMarket": 0.57896
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 50,
+          "winRate": 0.36,
+          "perYear": 0.01888,
+          "worstDrop": -0.46559,
+          "longestLosingStreak": 6,
+          "inMarket": 0.5675
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.03174,
+          "worstDrop": -0.76783,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "V",
@@ -1745,7 +4817,39 @@
         "macdHist": 4.288561259742469,
         "flippedAt": "2026-06-29"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2009-01-02",
+          "to": "2026-12-04",
+          "trades": 60,
+          "winRate": 0.5,
+          "perYear": 0.07526,
+          "worstDrop": -0.40358,
+          "longestLosingStreak": 5,
+          "inMarket": 0.62031
+        },
+        "ha": {
+          "from": "2009-01-02",
+          "to": "2026-12-04",
+          "trades": 44,
+          "winRate": 0.45455,
+          "perYear": 0.07022,
+          "worstDrop": -0.45777,
+          "longestLosingStreak": 6,
+          "inMarket": 0.61743
+        },
+        "hold": {
+          "from": "2009-01-02",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.21452,
+          "worstDrop": -0.36365,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "VZ",
@@ -1763,7 +4867,39 @@
         "macdHist": 0.02550794020002832,
         "flippedAt": "2026-10-05"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 76,
+          "winRate": 0.31579,
+          "perYear": -0.04518,
+          "worstDrop": -0.68151,
+          "longestLosingStreak": 14,
+          "inMarket": 0.49833
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 55,
+          "winRate": 0.29091,
+          "perYear": -0.03795,
+          "worstDrop": -0.62991,
+          "longestLosingStreak": 7,
+          "inMarket": 0.45667
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.00886,
+          "worstDrop": -0.50588,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "WFC",
@@ -1773,7 +4909,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.01987096469988281,
+        "macdHist": 0.019870964699882032,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -1781,7 +4917,39 @@
         "macdHist": -0.5030656992541525,
         "flippedAt": "2026-08-31"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 70,
+          "winRate": 0.4,
+          "perYear": 0.017,
+          "worstDrop": -0.58053,
+          "longestLosingStreak": 9,
+          "inMarket": 0.57042
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 52,
+          "winRate": 0.44231,
+          "perYear": 0.00675,
+          "worstDrop": -0.50812,
+          "longestLosingStreak": 5,
+          "inMarket": 0.56521
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.04955,
+          "worstDrop": -0.79598,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "WMT",
@@ -1799,7 +4967,39 @@
         "macdHist": 3.546713453601937,
         "flippedAt": "2026-11-02"
       },
-      "alignment": "up"
+      "alignment": "up",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 69,
+          "winRate": 0.42029,
+          "perYear": 0.03227,
+          "worstDrop": -0.3303,
+          "longestLosingStreak": 5,
+          "inMarket": 0.59
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 41,
+          "winRate": 0.56098,
+          "perYear": 0.08058,
+          "worstDrop": -0.23737,
+          "longestLosingStreak": 3,
+          "inMarket": 0.61333
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.11962,
+          "worstDrop": -0.37637,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "XOM",
@@ -1809,7 +5009,7 @@
       "asOf": "2026-12-04",
       "daily": {
         "trend": -1,
-        "macdHist": 0.7274824583553507,
+        "macdHist": 0.727482458355349,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -1817,7 +5017,139 @@
         "macdHist": -1.7113620948070816,
         "flippedAt": "2026-08-17"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 66,
+          "winRate": 0.36364,
+          "perYear": 0.02408,
+          "worstDrop": -0.41149,
+          "longestLosingStreak": 8,
+          "inMarket": 0.50542
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 47,
+          "winRate": 0.3617,
+          "perYear": 0.0043,
+          "worstDrop": -0.46114,
+          "longestLosingStreak": 6,
+          "inMarket": 0.51542
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.0327,
+          "worstDrop": -0.6987,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Nasdaq 100 (QQQ)",
+      "class": "index",
+      "close": 654.40997,
+      "asOf": "2026-12-04",
+      "daily": {
+        "trend": -1,
+        "macdHist": 5.791618934793304,
+        "flippedAt": "2026-10-14"
+      },
+      "weekly": {
+        "trend": -1,
+        "macdHist": -16.767096478824136,
+        "flippedAt": "2026-11-02"
+      },
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 77,
+          "winRate": 0.49351,
+          "perYear": 0.07521,
+          "worstDrop": -0.21961,
+          "longestLosingStreak": 4,
+          "inMarket": 0.60479
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 49,
+          "winRate": 0.59184,
+          "perYear": 0.08549,
+          "worstDrop": -0.31847,
+          "longestLosingStreak": 4,
+          "inMarket": 0.61563
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.13928,
+          "worstDrop": -0.53255,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
+    },
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 (SPY)",
+      "class": "index",
+      "close": 728.080017,
+      "asOf": "2026-12-04",
+      "daily": {
+        "trend": -1,
+        "macdHist": 3.65787894206969,
+        "flippedAt": "2026-10-30"
+      },
+      "weekly": {
+        "trend": -1,
+        "macdHist": -10.225376792577814,
+        "flippedAt": "2026-11-16"
+      },
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 81,
+          "winRate": 0.45679,
+          "perYear": 0.04971,
+          "worstDrop": -0.18713,
+          "longestLosingStreak": 4,
+          "inMarket": 0.615
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 53,
+          "winRate": 0.45283,
+          "perYear": 0.04636,
+          "worstDrop": -0.26101,
+          "longestLosingStreak": 6,
+          "inMarket": 0.61042
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.08595,
+          "worstDrop": -0.55214,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "GLD",
@@ -1835,7 +5167,39 @@
         "macdHist": -7.14942184450449,
         "flippedAt": "2026-06-01"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 89,
+          "winRate": 0.39326,
+          "perYear": 0.02349,
+          "worstDrop": -0.27618,
+          "longestLosingStreak": 7,
+          "inMarket": 0.51167
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 57,
+          "winRate": 0.49123,
+          "perYear": 0.05327,
+          "worstDrop": -0.34423,
+          "longestLosingStreak": 6,
+          "inMarket": 0.53688
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.07915,
+          "worstDrop": -0.45555,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "SLV",
@@ -1853,7 +5217,39 @@
         "macdHist": -2.0965190529253928,
         "flippedAt": "2026-03-16"
       },
-      "alignment": "mixed"
+      "alignment": "mixed",
+      "backtest": {
+        "candles": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 83,
+          "winRate": 0.42169,
+          "perYear": 0.0502,
+          "worstDrop": -0.58895,
+          "longestLosingStreak": 7,
+          "inMarket": 0.4575
+        },
+        "ha": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 62,
+          "winRate": 0.3871,
+          "perYear": 0.00997,
+          "worstDrop": -0.71894,
+          "longestLosingStreak": 7,
+          "inMarket": 0.46833
+        },
+        "hold": {
+          "from": "2007-11-06",
+          "to": "2026-12-04",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.0543,
+          "worstDrop": -0.7628,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "BTC/USD",
@@ -1863,7 +5259,7 @@
       "asOf": "2026-12-05",
       "daily": {
         "trend": -1,
-        "macdHist": -1312.145356322896,
+        "macdHist": -1312.1453563228943,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
@@ -1871,7 +5267,39 @@
         "macdHist": -2912.4591347423443,
         "flippedAt": "2026-11-09"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2018-03-16",
+          "to": "2026-12-05",
+          "trades": 43,
+          "winRate": 0.4186,
+          "perYear": 0.24627,
+          "worstDrop": -0.58279,
+          "longestLosingStreak": 5,
+          "inMarket": 0.50769
+        },
+        "ha": {
+          "from": "2018-03-16",
+          "to": "2026-12-05",
+          "trades": 27,
+          "winRate": 0.48148,
+          "perYear": 0.27229,
+          "worstDrop": -0.55042,
+          "longestLosingStreak": 3,
+          "inMarket": 0.52934
+        },
+        "hold": {
+          "from": "2018-03-16",
+          "to": "2026-12-05",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.20849,
+          "worstDrop": -0.76631,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     },
     {
       "symbol": "ETH/USD",
@@ -1881,7 +5309,7 @@
       "asOf": "2026-12-05",
       "daily": {
         "trend": -1,
-        "macdHist": -11.912724025723776,
+        "macdHist": -11.912724025723975,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
@@ -1889,7 +5317,89 @@
         "macdHist": -120.58254573550926,
         "flippedAt": "2026-11-09"
       },
-      "alignment": "down"
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2018-08-05",
+          "to": "2026-12-05",
+          "trades": 42,
+          "winRate": 0.5,
+          "perYear": 0.35691,
+          "worstDrop": -0.52437,
+          "longestLosingStreak": 4,
+          "inMarket": 0.46875
+        },
+        "ha": {
+          "from": "2018-08-05",
+          "to": "2026-12-05",
+          "trades": 24,
+          "winRate": 0.58333,
+          "perYear": 0.51973,
+          "worstDrop": -0.55616,
+          "longestLosingStreak": 3,
+          "inMarket": 0.4977
+        },
+        "hold": {
+          "from": "2018-08-05",
+          "to": "2026-12-05",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.15241,
+          "worstDrop": -0.79544,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
+    },
+    {
+      "symbol": "PAXG/USD",
+      "name": "Gold (PAXG)",
+      "class": "crypto",
+      "close": 3753.93994,
+      "asOf": "2026-12-05",
+      "daily": {
+        "trend": -1,
+        "macdHist": 37.63438564845734,
+        "flippedAt": "2026-11-12"
+      },
+      "weekly": {
+        "trend": -1,
+        "macdHist": -71.82636416873255,
+        "flippedAt": "2026-06-01"
+      },
+      "alignment": "down",
+      "backtest": {
+        "candles": {
+          "from": "2022-11-24",
+          "to": "2026-12-05",
+          "trades": 23,
+          "winRate": 0.47826,
+          "perYear": 0.07564,
+          "worstDrop": -0.25362,
+          "longestLosingStreak": 4,
+          "inMarket": 0.56008
+        },
+        "ha": {
+          "from": "2022-11-24",
+          "to": "2026-12-05",
+          "trades": 11,
+          "winRate": 0.90909,
+          "perYear": 0.19209,
+          "worstDrop": -0.1432,
+          "longestLosingStreak": 1,
+          "inMarket": 0.52749
+        },
+        "hold": {
+          "from": "2022-11-24",
+          "to": "2026-12-05",
+          "trades": 1,
+          "winRate": 1,
+          "perYear": 0.20922,
+          "worstDrop": -0.3615,
+          "longestLosingStreak": 0,
+          "inMarket": 1
+        }
+      }
     }
   ]
 }
