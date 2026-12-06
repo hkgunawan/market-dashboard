@@ -44,7 +44,23 @@ The model only writes. Code does the ranking and the checks.
 - "No answer" is not "nothing there". If a source fails, the page says so, and a half answer is never saved.
 - A ticker from the browser goes through `parseSymbols()` or `isValidSymbol()` before it reaches a provider. Twelve Data bills "A,B,C" as three calls.
 - Everything runs on free plans: Finnhub for stock prices (60 calls a minute), Twelve Data for stock charts (8 a minute, 800 a day), Binance for crypto. Yahoo is only there for running the app locally without keys.
-- Don't run `npm run scan` to try something. It takes 35 minutes and 210 calls, and it overwrites the data behind the Flips page.
+- Don't run `npm run scan` to try something. It takes 35 minutes and two calls for each symbol, and it overwrites the data behind the Flips page.
+
+## The backtest
+
+It tests the rule I trade by, so it must not flatter it.
+
+- **No look-ahead.** A turn is decided at a day's close and traded at the next day's real open. A Heikin Ashi trend is traded at real prices: an HA open is an average, and nobody can buy at it. Two tests in `src/lib/backtest.test.ts` guard this. Keep them.
+- **One setting, the one I use**, Supertrend(10, 3). Don't search for better settings: they only fit the past.
+- Holding stands next to every result, on the same days and with the same costs. The page says what the test leaves out (dropped companies, dividends, interest).
+- A change to the rules starts with a case worked out by hand in that test file.
+
+## The daily message
+
+- **Never print the message, the watchlist or the bot token.** The repo is public, and so is the log of every job. Log counts only. The watchlist is the ALERT_WATCHLIST secret.
+- `npm run digest -- --dry-run` prints the message on your computer. It refuses to run in GitHub Actions.
+- "What changed" compares with the previous version of `src/data/signals.json` in git, so the job needs a checkout with history.
+- One message a day, after the scan. At night in Jakarta it arrives without a sound.
 
 ## Jobs and data
 
