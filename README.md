@@ -12,9 +12,9 @@ I designed it and built it with Claude Code. Written specs, tests, CI and evals 
 
 | Page | What it shows |
 |---|---|
-| [Markets](https://markets.hendragunawan.com) | Your watchlist with charts: candles or Heikin Ashi, Supertrend and MACD, from 1 day to 5 years |
+| [Markets](https://markets.hendragunawan.com) | Your watchlist with charts: candles or Heikin Ashi, Supertrend and MACD, from 1 day to 5 years. Under the chart: what trading the trend turns did on that symbol, and how many shares keep a loss at the stop small |
 | [Signals](https://markets.hendragunawan.com/signals) | The same watchlist in one table: trend, momentum, and whether insiders or big funds are buying |
-| [Flips](https://markets.hendragunawan.com/flips) | 105 symbols (the S&P 100, gold, silver, Bitcoin, Ethereum): which ones just changed trend, and does the weekly trend agree? |
+| [Flips](https://markets.hendragunawan.com/flips) | 108 symbols (the S&P 100, the S&P 500 and Nasdaq 100 funds, gold, silver, Bitcoin, Ethereum): which ones just changed trend, does the weekly trend agree, and did trading the turns work there before? |
 | [Insider buys](https://markets.hendragunawan.com/insiders) | Company insiders who bought their own stock (SEC Form 4), with the daily brief on top |
 | [Smart money](https://markets.hendragunawan.com/smart-money) | What well-known funds bought last quarter (SEC 13F) |
 | [Earnings](https://markets.hendragunawan.com/earnings) | The next earnings dates for your watchlist, and who beat the estimates before |
@@ -58,13 +58,27 @@ All 16 texts that could be compared with the full table of their day had at leas
 
 Now the model gets every row, and code works out who is first. A brief is held back when a sentence says "largest" or "most" without naming that ticker. Ten real briefs, read by hand first, are the [test set](src/lib/brief-replay.test.ts) of the check itself.
 
+## Did the signal work? A backtest of my own rule
+
+I trade by the Supertrend turns that the site draws, so the site should say whether they worked. Every night the scan replays them on up to 20 years of daily prices for each symbol ([`backtest.ts`](src/lib/backtest.ts)):
+
+- **No look-ahead.** A turn is decided at a day's close and traded at the next day's real open. A Heikin Ashi trend is traded at real prices too: a Heikin Ashi "open" is an average, and nobody can buy at it.
+- 0.1% cost for each buy and each sell. Long only: in the market while the trend is up, in cash while it is down.
+- **One setting, the one I use** (10, 3). No search for the best one: a setting picked to fit the past only describes the past.
+- Holding is always shown next to it, on the same days and with the same costs.
+
+The first run, on 6 December 2026, was not kind to my rule. On 103 US stocks, trading the turns made more than holding on only 7. It did have a smaller worst drop on 89 of them (median −49% against −64%), but a typical stock lost 57% of its trades. On Bitcoin since 2018 the turns did better: 22.8% a year against 16.4%. The Flips page counts this again every night, from the data of that day.
+
+The test flatters holding in one way: today's list only has the companies that survived. It also leaves out dividends and interest on cash. It is past data, not a forecast.
+
 ## Jobs that say when they are broken
 
-Two GitHub Actions jobs update the data once a day and commit it. Each commit starts a new deployment.
+Two GitHub Actions jobs update the data once a day and commit it. Each commit starts a new deployment. A third sends one message.
 
-- **Signal scan** ([`scan.yml`](.github/workflows/scan.yml)): two calls for each of the 105 symbols. The free plan allows 8 calls a minute, so the job waits 9.5 seconds between calls and needs about 35 minutes. If fewer than 90% of the symbols work, it writes nothing, and the site keeps the last good data.
+- **Signal scan** ([`scan.yml`](.github/workflows/scan.yml)): two calls for each of the 108 symbols, and the backtests. The free plan allows 8 calls a minute, so the job waits 9.5 seconds between calls and needs about 35 minutes. If fewer than 90% of the symbols work, it writes nothing, and the site keeps the last good data.
 - **Daily brief** ([`brief.yml`](.github/workflows/brief.yml)): see above.
-- Both run all tests before they commit.
+- **Daily message** ([`digest.yml`](.github/workflows/digest.yml)): after each scan, one Telegram message about my watchlist: what turned since the last scan, new insider buys and earnings in the next 3 days. It compares with the previous version of the data in git, so a weekend doesn't repeat Friday. The repo is public, and so are its logs, so the job logs counts only, never the message or the watchlist.
+- The scan and the brief run all tests before they commit.
 - When a job fails or runs out of time, it opens one GitHub issue. When it works again, it closes the issue.
 - GitHub sometimes starts a job hours late, once 19 hours. So the scan checks the clock in New York and leaves out a trading day that is not finished.
 
@@ -85,15 +99,16 @@ flowchart LR
   style corner fill:none,stroke:none
 ```
 
-**Once a day** GitHub Actions prepares what would be too slow or too costly on a visit: the Flips board and the brief.
+**Once a day** GitHub Actions prepares what would be too slow or too costly on a visit: the Flips board with its backtests, and the brief.
 
 ```mermaid
 flowchart LR
-  scan["Signal scan"] --> tests{"Tests"}
+  scan["Signal scan<br/>and backtests"] --> tests{"Tests"}
   brief["Gemini brief"] --> check{"Check against<br/>the filings"}
   check --> tests
   tests --> json[("JSON files<br/>in the repo")]
-  json --> pages(["/flips, and the brief<br/>on /insiders"])
+  json --> pages(["/flips, the brief<br/>on /insiders"])
+  json --> message(["One Telegram<br/>message"])
 ```
 
 - **Free plans set the limits.** Every ticker is checked before it goes to a provider, because a list with commas would be billed as many calls. The CDN and a small cache answer repeated requests. Slightly old data is better than an error, but there is a limit: a price older than a week counts as missing. When the free minute for charts is used up, the page says so and loads the chart by itself in the next one.
@@ -108,9 +123,11 @@ The Flips page is a good example, because its documents are in the repo:
 2. **[The plan](docs/superpowers/plans/2026-08-15-signal-flips.md)** split the work into small tasks, each with its own tests.
 3. **Claude Code** worked through the tasks. The tests and CI decided when a task was done.
 
+The backtest, the shares box and the daily message went the same way: [spec](docs/superpowers/specs/2026-12-06-backtest-size-telegram-design.md), [plan](docs/superpowers/plans/2026-12-06-backtest-size-telegram.md).
+
 Its working rules are in [`CLAUDE.md`](CLAUDE.md). Many of them come from a mistake that happened here.
 
-More than 200 unit tests and the linter run on every push.
+More than 300 unit tests and the linter run on every push.
 
 **Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · lightweight-charts · Google Gemini · Vitest · GitHub Actions · Vercel
 
@@ -130,6 +147,8 @@ FINNHUB_API_KEY=...      # stock prices and earnings (finnhub.io)
 ```
 
 With a free Gemini key (aistudio.google.com), `GEMINI_API_KEY=... npm run brief` writes a brief and `GEMINI_API_KEY=... npm run eval` runs the evals.
+
+For the daily message, make a bot with @BotFather in Telegram, put `TELEGRAM_BOT_TOKEN=...` in `.env.local`, send the bot one message, and run `npm run telegram:setup`. It finds your chat, sends a test message and saves both as GitHub secrets. `npm run digest -- --dry-run` prints the message without sending it.
 
 ## Good to know
 
