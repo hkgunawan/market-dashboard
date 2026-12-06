@@ -1,0 +1,82 @@
+name: Daily message
+
+# One Telegram message a day, when the scan has finished: what changed on the watchlist, insider
+# buys, earnings soon, and each symbol's trend. It goes out after a failed scan too, and then says
+# that the data is old.
+#
+# The repo and its logs are public. scripts/send-digest.ts never prints the message, the
+# watchlist or the token, and all three are secrets.
+
+on:
+  workflow_run:
+    workflows: ["Scan signals"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write # so a failed run can raise (and later close) an alert issue
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: daily-message
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 30 # the previous signals.json, to tell what changed since the last message
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Send the message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERT_WATCHLIST: ${{ secrets.ALERT_WATCHLIST }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          # empty when started by hand
+          SCAN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+        run: npm run digest
+
+      - name: Raise an alert issue on failure
+        # `failure()` alone does not fire for a CANCELLED job, and a timeout cancels
+        if: failure() || cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "🔴 Daily Telegram message is failing"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --state open --limit 100 --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
+          body="The daily message was not sent.
+
+          Failed run: $RUN_URL
+
+          The log of *Send the message* says why, for example what Telegram answered. A wrong or revoked bot token, or a chat that blocked the bot, needs \`npm run telegram:setup\` again.
+
+          This issue closes itself once a message goes out."
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "Still failing — $RUN_URL"
+          else
+            gh issue create --title "$TITLE" --body "$body"
+          fi
+
+      - name: Close the alert issue once healthy again
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "🔴 Daily Telegram message is failing"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --state open --limit 100 --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
+          if [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "Recovered — the message went out in $RUN_URL"
+          fi
