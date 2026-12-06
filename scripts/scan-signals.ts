@@ -1,5 +1,6 @@
 // Builds src/data/signals.json: Supertrend + MACD on daily and weekly bars for
-// every symbol in the universe, plus the date each trend last flipped.
+// every symbol in the universe, plus the date each trend last flipped, plus a
+// backtest of trading the daily flips (src/lib/backtest.ts).
 //
 // Twelve Data only. Yahoo is unreachable from both GitHub Actions and Vercel —
 // see docs/superpowers/specs/2026-08-15-signal-flips-design.md.
@@ -12,6 +13,7 @@ import { liveUniverse } from "../src/lib/universe";
 import { getTdSeries, getTdUsage } from "../src/lib/twelvedata";
 import { dropInProgressDaily, dropInProgressWeekly, utcDate } from "../src/lib/bars";
 import { timeframeSignal, alignmentOf, type SymbolSignal, type SignalsFile } from "../src/lib/flips";
+import { backtestFlips } from "../src/lib/backtest";
 
 const KEY = process.env.TWELVEDATA_SCAN_KEY ?? process.env.TWELVEDATA_API_KEY;
 if (!KEY) {
@@ -23,7 +25,9 @@ if (!KEY) {
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "src/data/signals.json");
 
-const DAILY_BARS = 520; // ~2y
+// About 20 years, for the backtest. One call costs one credit whatever its size: on 6 Dec 2026,
+// 107 calls of 5000 daily bars used 107 credits. So this costs nothing over the 520 bars of before.
+const DAILY_BARS = 5000;
 const WEEKLY_BARS = 300; // ~5y
 // Free tier is 8 requests per minute. 7.6s spacing computes to 7.9/min, which
 // looked fine locally only because each response took ~14s on a home connection
@@ -124,6 +128,7 @@ async function main() {
       const d = timeframeSignal(daily);
       const w = timeframeSignal(weekly);
       const lastBar = daily[daily.length - 1];
+      const backtest = backtestFlips(daily); // null with too little history: then left out
 
       out.push({
         symbol: entry.symbol,
@@ -134,8 +139,12 @@ async function main() {
         daily: d,
         weekly: w,
         alignment: alignmentOf(d, w),
+        ...(backtest && { backtest }),
       });
-      console.log(`  ${entry.symbol.padEnd(9)} d:${d.trend ?? "?"} w:${w.trend ?? "?"} flip:${d.flippedAt ?? "-"}`);
+      console.log(
+        `  ${entry.symbol.padEnd(9)} d:${d.trend ?? "?"} w:${w.trend ?? "?"} flip:${d.flippedAt ?? "-"} ` +
+          `bars:${daily.length} backtest:${backtest ? "yes" : "no"}`
+      );
     } catch (err) {
       failed.push(entry.symbol);
       console.warn(`  ${entry.symbol.padEnd(9)} FAILED — ${(err as Error).message}`);
