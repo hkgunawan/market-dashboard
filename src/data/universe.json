@@ -100,8 +100,11 @@
 { "symbol": "WFC", "name": "Wells Fargo", "class": "equity" },
 { "symbol": "WMT", "name": "Walmart", "class": "equity" },
 { "symbol": "XOM", "name": "Exxon Mobil", "class": "equity" },
+{ "symbol": "QQQ", "name": "Nasdaq 100 (QQQ)", "class": "index" },
+{ "symbol": "SPY", "name": "S&P 500 (SPY)", "class": "index" },
 { "symbol": "GLD", "name": "Gold (SPDR Gold Shares)", "class": "metal" },
 { "symbol": "SLV", "name": "Silver (iShares Silver Trust)", "class": "metal" },
 { "symbol": "BTC/USD", "name": "Bitcoin", "class": "crypto" },
-{ "symbol": "ETH/USD", "name": "Ethereum", "class": "crypto" }
+{ "symbol": "ETH/USD", "name": "Ethereum", "class": "crypto" },
+{ "symbol": "PAXG/USD", "name": "Gold (PAXG)", "class": "crypto" }
 ]

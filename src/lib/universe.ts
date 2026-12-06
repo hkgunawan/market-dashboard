@@ -1,6 +1,8 @@
 import raw from "../data/universe.json";
 
-export type AssetClass = "equity" | "metal" | "crypto";
+// index: QQQ and SPY, US-listed funds that follow the Nasdaq 100 and the S&P 500. They keep the
+// US calendar, like the stocks and the metal ETFs.
+export type AssetClass = "equity" | "metal" | "crypto" | "index";
 
 export interface UniverseEntry {
   symbol: string;
