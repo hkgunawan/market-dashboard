@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:22:52.348Z",
+  "generatedAt": "2026-12-10T14:33:19.114Z",
   "symbols": [
     {
       "symbol": "AAPL",
@@ -20,34 +20,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 74,
-          "winRate": 0.5,
-          "perYear": 0.16161,
+          "trades": 73,
+          "winRate": 0.50685,
+          "perYear": 0.16393,
           "worstDrop": -0.25103,
           "longestLosingStreak": 3,
-          "inMarket": 0.58333
+          "inMarket": 0.58325
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 59,
-          "winRate": 0.49153,
-          "perYear": 0.1125,
+          "trades": 58,
+          "winRate": 0.5,
+          "perYear": 0.11471,
           "worstDrop": -0.36241,
           "longestLosingStreak": 4,
-          "inMarket": 0.59125
+          "inMarket": 0.59116
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.23663,
+          "perYear": 0.23901,
           "worstDrop": -0.60867,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 411567.51,
+          "perYear": 0.25667,
+          "worstVsPutIn": -0.46611,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -98,6 +107,15 @@
           "worstDrop": -0.48884,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2013-10-17",
+          "to": "2026-12-09",
+          "putIn": 15900,
+          "worth": 49694.83,
+          "perYear": 0.16044,
+          "worstVsPutIn": -0.15055,
+          "worstOn": "2015-10-22"
         }
       }
     },
@@ -120,34 +138,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 74,
           "winRate": 0.45946,
-          "perYear": 0.00155,
+          "perYear": 0.00077,
           "worstDrop": -0.41726,
           "longestLosingStreak": 6,
-          "inMarket": 0.58562
+          "inMarket": 0.58554
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 43,
           "winRate": 0.51163,
-          "perYear": 0.03507,
+          "perYear": 0.03509,
           "worstDrop": -0.37225,
           "longestLosingStreak": 3,
-          "inMarket": 0.57208
+          "inMarket": 0.5722
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07679,
+          "perYear": 0.07598,
           "worstDrop": -0.41637,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 52469.06,
+          "perYear": 0.07998,
+          "worstVsPutIn": -0.22389,
+          "worstOn": "2009-04-30"
         }
       }
     },
@@ -170,34 +197,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.44737,
-          "perYear": 0.02323,
+          "perYear": 0.02324,
           "worstDrop": -0.50705,
           "longestLosingStreak": 8,
-          "inMarket": 0.59333
+          "inMarket": 0.59346
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 57,
           "winRate": 0.45614,
-          "perYear": -0.01542,
+          "perYear": -0.01543,
           "worstDrop": -0.57868,
           "longestLosingStreak": 4,
-          "inMarket": 0.57542
+          "inMarket": 0.57554
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10769,
+          "perYear": 0.10684,
           "worstDrop": -0.70045,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 62146.5,
+          "perYear": 0.09529,
+          "worstVsPutIn": -0.27738,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -220,34 +256,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 74,
-          "winRate": 0.44595,
-          "perYear": 0.0462,
+          "trades": 73,
+          "winRate": 0.45205,
+          "perYear": 0.04696,
           "worstDrop": -0.63436,
           "longestLosingStreak": 5,
-          "inMarket": 0.56813
+          "inMarket": 0.56804
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 58,
-          "winRate": 0.41379,
-          "perYear": -0.00805,
+          "trades": 57,
+          "winRate": 0.42105,
+          "perYear": -0.00735,
           "worstDrop": -0.72773,
           "longestLosingStreak": 9,
-          "inMarket": 0.52938
+          "inMarket": 0.52928
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08498,
+          "perYear": 0.08567,
           "worstDrop": -0.71903,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 65154.91,
+          "perYear": 0.09952,
+          "worstVsPutIn": -0.49636,
+          "worstOn": "2009-02-26"
         }
       }
     },
@@ -270,34 +315,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 68,
           "winRate": 0.36765,
           "perYear": 0.01211,
           "worstDrop": -0.56213,
           "longestLosingStreak": 8,
-          "inMarket": 0.50646
+          "inMarket": 0.50656
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.38776,
-          "perYear": -0.00933,
+          "perYear": -0.00934,
           "worstDrop": -0.59112,
           "longestLosingStreak": 7,
-          "inMarket": 0.49875
+          "inMarket": 0.49885
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.1293,
+          "perYear": -0.13038,
           "worstDrop": -0.99431,
           "longestLosingStreak": 1,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 38076.81,
+          "perYear": 0.05013,
+          "worstVsPutIn": -0.947,
+          "worstOn": "2008-09-17"
         }
       }
     },
@@ -320,34 +374,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 71,
           "winRate": 0.49296,
-          "perYear": 0.1835,
+          "perYear": 0.18359,
           "worstDrop": -0.61101,
           "longestLosingStreak": 5,
-          "inMarket": 0.51146
+          "inMarket": 0.51156
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.42857,
-          "perYear": 0.1466,
+          "perYear": 0.14667,
           "worstDrop": -0.64396,
           "longestLosingStreak": 3,
-          "inMarket": 0.52625
+          "inMarket": 0.52636
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.20642,
+          "perYear": 0.2058,
           "worstDrop": -0.87244,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 1332849.08,
+          "perYear": 0.3557,
+          "worstVsPutIn": -0.70513,
+          "worstOn": "2008-11-25"
         }
       }
     },
@@ -370,34 +433,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 75,
-          "winRate": 0.45333,
-          "perYear": 0.00653,
+          "trades": 74,
+          "winRate": 0.45946,
+          "perYear": 0.00848,
           "worstDrop": -0.51404,
           "longestLosingStreak": 4,
-          "inMarket": 0.55417
+          "inMarket": 0.55407
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.5102,
-          "perYear": 0.03788,
+          "perYear": 0.0398,
           "worstDrop": -0.34513,
           "longestLosingStreak": 5,
-          "inMarket": 0.5625
+          "inMarket": 0.56241
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11945,
+          "perYear": 0.12155,
           "worstDrop": -0.31537,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 94785.55,
+          "perYear": 0.13248,
+          "worstVsPutIn": -0.18435,
+          "worstOn": "2008-03-19"
         }
       }
     },
@@ -420,34 +492,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 61,
-          "winRate": 0.40984,
-          "perYear": 0.02502,
+          "trades": 60,
+          "winRate": 0.41667,
+          "perYear": 0.02743,
           "worstDrop": -0.37696,
           "longestLosingStreak": 8,
-          "inMarket": 0.56625
+          "inMarket": 0.56616
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 44,
           "winRate": 0.43182,
-          "perYear": 0.00931,
+          "perYear": 0.01157,
           "worstDrop": -0.43548,
           "longestLosingStreak": 6,
-          "inMarket": 0.53042
+          "inMarket": 0.53032
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07981,
+          "perYear": 0.08225,
           "worstDrop": -0.55949,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 48780.16,
+          "perYear": 0.0733,
+          "worstVsPutIn": -0.5015,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -470,34 +551,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.5,
-          "perYear": 0.09297,
+          "perYear": 0.09301,
           "worstDrop": -0.53909,
           "longestLosingStreak": 4,
-          "inMarket": 0.58479
+          "inMarket": 0.58491
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.44898,
-          "perYear": 0.13212,
+          "perYear": 0.13218,
           "worstDrop": -0.56466,
           "longestLosingStreak": 9,
-          "inMarket": 0.63146
+          "inMarket": 0.63159
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.2419,
+          "perYear": 0.24539,
           "worstDrop": -0.63605,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 377335.81,
+          "perYear": 0.2494,
+          "worstVsPutIn": -0.53652,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -548,6 +638,15 @@
           "worstDrop": -0.48789,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2010-05-24",
+          "to": "2026-12-09",
+          "putIn": 20000,
+          "worth": 635748.66,
+          "perYear": 0.35812,
+          "worstVsPutIn": -0.1031,
+          "worstOn": "2010-09-10"
         }
       }
     },
@@ -570,34 +669,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.40789,
-          "perYear": 0.03935,
+          "perYear": 0.03936,
           "worstDrop": -0.44904,
           "longestLosingStreak": 4,
-          "inMarket": 0.55292
+          "inMarket": 0.55303
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.39216,
-          "perYear": 0.03219,
+          "perYear": 0.03221,
           "worstDrop": -0.54997,
           "longestLosingStreak": 6,
-          "inMarket": 0.56542
+          "inMarket": 0.56553
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09485,
+          "perYear": 0.09383,
           "worstDrop": -0.82765,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 97903.25,
+          "perYear": 0.13528,
+          "worstVsPutIn": -0.6677,
+          "worstOn": "2009-03-06"
         }
       }
     },
@@ -620,34 +728,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 72,
           "winRate": 0.38889,
-          "perYear": 0.01522,
+          "perYear": 0.01523,
           "worstDrop": -0.58274,
           "longestLosingStreak": 6,
-          "inMarket": 0.50979
+          "inMarket": 0.5099
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.33333,
-          "perYear": 0.0169,
+          "perYear": 0.01691,
           "worstDrop": -0.6284,
           "longestLosingStreak": 6,
-          "inMarket": 0.53188
+          "inMarket": 0.53199
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0284,
+          "perYear": 0.02888,
           "worstDrop": -0.78437,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 31828.99,
+          "perYear": 0.03284,
+          "worstVsPutIn": -0.5138,
+          "worstOn": "2009-03-03"
         }
       }
     },
@@ -670,34 +787,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 79,
           "winRate": 0.37975,
-          "perYear": -0.02606,
+          "perYear": -0.02607,
           "worstDrop": -0.78524,
           "longestLosingStreak": 5,
-          "inMarket": 0.54521
+          "inMarket": 0.54532
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 55,
           "winRate": 0.36364,
           "perYear": 0.00993,
           "worstDrop": -0.63319,
           "longestLosingStreak": 6,
-          "inMarket": 0.52854
+          "inMarket": 0.52865
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.00356,
+          "perYear": 0.00332,
           "worstDrop": -0.93268,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 56144.45,
+          "perYear": 0.08613,
+          "worstVsPutIn": -0.84156,
+          "worstOn": "2009-02-20"
         }
       }
     },
@@ -748,6 +874,15 @@
           "worstDrop": -0.64472,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-08",
+          "to": "2026-12-08",
+          "putIn": 23000,
+          "worth": 85516.4,
+          "perYear": 0.12354,
+          "worstVsPutIn": -0.50524,
+          "worstOn": "2009-01-20"
         }
       }
     },
@@ -770,34 +905,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.40789,
-          "perYear": 0.08315,
+          "perYear": 0.08319,
           "worstDrop": -0.68682,
           "longestLosingStreak": 5,
-          "inMarket": 0.58521
+          "inMarket": 0.58533
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
-          "winRate": 0.40385,
-          "perYear": 0.08553,
+          "winRate": 0.38462,
+          "perYear": 0.08225,
           "worstDrop": -0.63765,
           "longestLosingStreak": 7,
-          "inMarket": 0.59604
+          "inMarket": 0.59596
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.21248,
+          "perYear": 0.20888,
           "worstDrop": -0.66297,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 172008.61,
+          "perYear": 0.18343,
+          "worstVsPutIn": -0.54543,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -820,34 +964,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.47143,
-          "perYear": 0.07176,
+          "perYear": 0.0699,
           "worstDrop": -0.42239,
           "longestLosingStreak": 5,
-          "inMarket": 0.57438
+          "inMarket": 0.57429
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.4902,
-          "perYear": 0.05592,
+          "perYear": 0.05408,
           "worstDrop": -0.35405,
           "longestLosingStreak": 3,
-          "inMarket": 0.57188
+          "inMarket": 0.57179
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09934,
+          "perYear": 0.09743,
           "worstDrop": -0.6075,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 78854.32,
+          "perYear": 0.11641,
+          "worstVsPutIn": -0.49405,
+          "worstOn": "2008-11-19"
         }
       }
     },
@@ -870,34 +1023,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 73,
-          "winRate": 0.34247,
-          "perYear": -0.00584,
+          "winRate": 0.35616,
+          "perYear": -0.00536,
           "worstDrop": -0.4463,
           "longestLosingStreak": 6,
-          "inMarket": 0.58354
+          "inMarket": 0.58345
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.35417,
-          "perYear": -0.00463,
+          "perYear": -0.00464,
           "worstDrop": -0.44316,
           "longestLosingStreak": 6,
-          "inMarket": 0.54042
+          "inMarket": 0.54053
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04211,
+          "perYear": 0.04263,
           "worstDrop": -0.51115,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 33751.5,
+          "perYear": 0.03855,
+          "worstVsPutIn": -0.24969,
+          "worstOn": "2008-10-16"
         }
       }
     },
@@ -920,34 +1082,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 73,
           "winRate": 0.43836,
-          "perYear": 0.02339,
+          "perYear": 0.02434,
           "worstDrop": -0.34811,
           "longestLosingStreak": 6,
-          "inMarket": 0.58792
+          "inMarket": 0.58783
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.51852,
-          "perYear": 0.0238,
+          "perYear": 0.02476,
           "worstDrop": -0.39192,
           "longestLosingStreak": 5,
-          "inMarket": 0.57958
+          "inMarket": 0.5795
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10185,
+          "perYear": 0.10291,
           "worstDrop": -0.53862,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 93331.29,
+          "perYear": 0.13113,
+          "worstVsPutIn": -0.41382,
+          "worstOn": "2009-02-23"
         }
       }
     },
@@ -959,7 +1130,7 @@
       "asOf": "2026-12-09",
       "daily": {
         "trend": -1,
-        "macdHist": 0.035653791913258015,
+        "macdHist": 0.03565379191326423,
         "flippedAt": "2026-07-14"
       },
       "weekly": {
@@ -970,34 +1141,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 72,
           "winRate": 0.41667,
           "perYear": 0.01602,
           "worstDrop": -0.62306,
           "longestLosingStreak": 6,
-          "inMarket": 0.49542
+          "inMarket": 0.49552
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.33333,
-          "perYear": -0.04019,
+          "perYear": -0.04021,
           "worstDrop": -0.77351,
           "longestLosingStreak": 8,
-          "inMarket": 0.52833
+          "inMarket": 0.52844
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.05349,
+          "perYear": -0.05576,
           "worstDrop": -0.9717,
           "longestLosingStreak": 1,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 48623.98,
+          "perYear": 0.073,
+          "worstVsPutIn": -0.89198,
+          "worstOn": "2009-02-27"
         }
       }
     },
@@ -1020,34 +1200,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 74,
           "winRate": 0.43243,
-          "perYear": 0.11383,
+          "perYear": 0.11388,
           "worstDrop": -0.49205,
           "longestLosingStreak": 12,
-          "inMarket": 0.57708
+          "inMarket": 0.5772
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.40816,
-          "perYear": 0.10133,
+          "perYear": 0.10138,
           "worstDrop": -0.44504,
           "longestLosingStreak": 6,
-          "inMarket": 0.58313
+          "inMarket": 0.58325
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.115,
+          "perYear": 0.11645,
           "worstDrop": -0.74003,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 124041.57,
+          "perYear": 0.15564,
+          "worstVsPutIn": -0.59024,
+          "worstOn": "2009-03-02"
         }
       }
     },
@@ -1098,6 +1287,15 @@
           "worstDrop": -0.87554,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2010-10-20",
+          "to": "2026-12-09",
+          "putIn": 19500,
+          "worth": 21591.16,
+          "perYear": 0.01244,
+          "worstVsPutIn": -0.38042,
+          "worstOn": "2026-10-26"
         }
       }
     },
@@ -1120,34 +1318,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.41429,
-          "perYear": -0.00607,
+          "perYear": -0.00681,
           "worstDrop": -0.40784,
           "longestLosingStreak": 6,
-          "inMarket": 0.53333
+          "inMarket": 0.53324
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 53,
           "winRate": 0.39623,
-          "perYear": -0.00521,
+          "perYear": -0.00595,
           "worstDrop": -0.40035,
           "longestLosingStreak": 5,
-          "inMarket": 0.50396
+          "inMarket": 0.50385
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05208,
+          "perYear": 0.05132,
           "worstDrop": -0.32366,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 38215.47,
+          "perYear": 0.05048,
+          "worstVsPutIn": -0.27449,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -1170,34 +1377,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 62,
           "winRate": 0.48387,
           "perYear": 0.01766,
           "worstDrop": -0.49182,
           "longestLosingStreak": 6,
-          "inMarket": 0.54042
+          "inMarket": 0.54053
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 45,
           "winRate": 0.37778,
-          "perYear": 0.02,
+          "perYear": 0.02001,
           "worstDrop": -0.43075,
           "longestLosingStreak": 5,
-          "inMarket": 0.53625
+          "inMarket": 0.53636
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05871,
+          "perYear": 0.05911,
           "worstDrop": -0.64301,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 32240.44,
+          "perYear": 0.0341,
+          "worstVsPutIn": -0.38577,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1220,34 +1436,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.3913,
-          "perYear": 0.05188,
+          "perYear": 0.0519,
           "worstDrop": -0.44616,
           "longestLosingStreak": 6,
-          "inMarket": 0.58521
+          "inMarket": 0.58533
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.46809,
-          "perYear": 0.03169,
+          "perYear": 0.03171,
           "worstDrop": -0.50121,
           "longestLosingStreak": 4,
-          "inMarket": 0.56437
+          "inMarket": 0.56449
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.06599,
+          "perYear": 0.06393,
           "worstDrop": -0.85413,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 58738.61,
+          "perYear": 0.09022,
+          "worstVsPutIn": -0.77354,
+          "worstOn": "2009-02-19"
         }
       }
     },
@@ -1270,34 +1495,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 74,
           "winRate": 0.43243,
-          "perYear": 0.03639,
+          "perYear": 0.03641,
           "worstDrop": -0.59453,
           "longestLosingStreak": 9,
-          "inMarket": 0.51354
+          "inMarket": 0.51365
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.44444,
-          "perYear": -0.00356,
+          "perYear": -0.00301,
           "worstDrop": -0.57089,
           "longestLosingStreak": 4,
-          "inMarket": 0.49104
+          "inMarket": 0.49094
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04114,
+          "perYear": 0.04173,
           "worstDrop": -0.7387,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 52703.61,
+          "perYear": 0.08039,
+          "worstVsPutIn": -0.56715,
+          "worstOn": "2020-03-18"
         }
       }
     },
@@ -1320,34 +1554,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 68,
-          "winRate": 0.51471,
-          "perYear": 0.08286,
+          "winRate": 0.52941,
+          "perYear": 0.08412,
           "worstDrop": -0.37429,
           "longestLosingStreak": 3,
-          "inMarket": 0.61417
+          "inMarket": 0.61409
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.53191,
-          "perYear": 0.0857,
+          "perYear": 0.08697,
           "worstDrop": -0.21506,
           "longestLosingStreak": 4,
-          "inMarket": 0.62354
+          "inMarket": 0.62346
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15721,
+          "perYear": 0.15859,
           "worstDrop": -0.48513,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 177326.66,
+          "perYear": 0.18601,
+          "worstVsPutIn": -0.3626,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1370,34 +1613,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 73,
           "winRate": 0.41096,
-          "perYear": 0.03806,
+          "perYear": 0.03807,
           "worstDrop": -0.64137,
           "longestLosingStreak": 7,
-          "inMarket": 0.56854
+          "inMarket": 0.56866
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 53,
           "winRate": 0.49057,
-          "perYear": 0.04612,
+          "perYear": 0.0415,
           "worstDrop": -0.54286,
           "longestLosingStreak": 5,
-          "inMarket": 0.57396
+          "inMarket": 0.57387
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15108,
+          "perYear": 0.14603,
           "worstDrop": -0.70496,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 88640.95,
+          "perYear": 0.12665,
+          "worstVsPutIn": -0.59983,
+          "worstOn": "2008-11-19"
         }
       }
     },
@@ -1420,34 +1672,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 72,
           "winRate": 0.41667,
-          "perYear": 0.01624,
+          "perYear": 0.01625,
           "worstDrop": -0.44666,
           "longestLosingStreak": 7,
-          "inMarket": 0.53667
+          "inMarket": 0.53678
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
           "winRate": 0.48077,
-          "perYear": 0.03067,
+          "perYear": 0.03069,
           "worstDrop": -0.4267,
           "longestLosingStreak": 4,
-          "inMarket": 0.52771
+          "inMarket": 0.52782
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07736,
+          "perYear": 0.07784,
           "worstDrop": -0.54811,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 89408,
+          "perYear": 0.1274,
+          "worstVsPutIn": -0.4025,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -1470,34 +1731,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-12",
+          "from": "2007-11-13",
           "to": "2026-12-09",
           "trades": 79,
           "winRate": 0.31646,
-          "perYear": -0.04156,
+          "perYear": -0.04191,
           "worstDrop": -0.85179,
           "longestLosingStreak": 10,
-          "inMarket": 0.50208
+          "inMarket": 0.50198
         },
         "ha": {
-          "from": "2007-11-12",
+          "from": "2007-11-13",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.38889,
-          "perYear": -0.00462,
+          "perYear": -0.00499,
           "worstDrop": -0.74968,
           "longestLosingStreak": 10,
-          "inMarket": 0.50417
+          "inMarket": 0.50406
         },
         "hold": {
-          "from": "2007-11-12",
+          "from": "2007-11-13",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03758,
+          "perYear": 0.03721,
           "worstDrop": -0.67915,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-13",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 33608.15,
+          "perYear": 0.03814,
+          "worstVsPutIn": -0.37614,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -1520,34 +1790,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.51429,
-          "perYear": 0.02829,
+          "perYear": 0.0283,
           "worstDrop": -0.31968,
           "longestLosingStreak": 5,
-          "inMarket": 0.53896
+          "inMarket": 0.53907
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.45833,
-          "perYear": 0.02713,
+          "perYear": 0.0283,
           "worstDrop": -0.45864,
           "longestLosingStreak": 4,
-          "inMarket": 0.525
+          "inMarket": 0.5249
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04664,
+          "perYear": 0.04784,
           "worstDrop": -0.59792,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 44756.32,
+          "perYear": 0.06534,
+          "worstVsPutIn": -0.45204,
+          "worstOn": "2020-03-23"
         }
       }
     },
@@ -1570,34 +1849,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-12",
+          "from": "2007-11-13",
           "to": "2026-12-09",
-          "trades": 76,
-          "winRate": 0.44737,
-          "perYear": -0.01732,
+          "trades": 75,
+          "winRate": 0.45333,
+          "perYear": -0.01425,
           "worstDrop": -0.61355,
           "longestLosingStreak": 7,
-          "inMarket": 0.59562
+          "inMarket": 0.59554
         },
         "ha": {
-          "from": "2007-11-12",
+          "from": "2007-11-13",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.375,
-          "perYear": 0.02371,
+          "perYear": 0.0268,
           "worstDrop": -0.50561,
           "longestLosingStreak": 5,
-          "inMarket": 0.57458
+          "inMarket": 0.57449
         },
         "hold": {
-          "from": "2007-11-12",
+          "from": "2007-11-13",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11987,
+          "perYear": 0.12327,
           "worstDrop": -0.73778,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-13",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 137146.93,
+          "perYear": 0.16422,
+          "worstVsPutIn": -0.60606,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -1620,34 +1908,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.44928,
-          "perYear": 0.02494,
+          "perYear": 0.02589,
           "worstDrop": -0.41972,
           "longestLosingStreak": 6,
-          "inMarket": 0.61833
+          "inMarket": 0.61825
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
-          "winRate": 0.46154,
-          "perYear": 0.02922,
+          "winRate": 0.48077,
+          "perYear": 0.03017,
           "worstDrop": -0.45079,
           "longestLosingStreak": 6,
-          "inMarket": 0.59229
+          "inMarket": 0.59221
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11781,
+          "perYear": 0.11889,
           "worstDrop": -0.45802,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 92236.6,
+          "perYear": 0.13011,
+          "worstVsPutIn": -0.35373,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -1670,34 +1967,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 63,
           "winRate": 0.52381,
-          "perYear": 0.0721,
+          "perYear": 0.07213,
           "worstDrop": -0.52599,
           "longestLosingStreak": 5,
-          "inMarket": 0.55146
+          "inMarket": 0.55157
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 42,
           "winRate": 0.57143,
-          "perYear": 0.08848,
+          "perYear": 0.08852,
           "worstDrop": -0.43493,
           "longestLosingStreak": 3,
-          "inMarket": 0.54625
+          "inMarket": 0.54636
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07612,
+          "perYear": 0.07756,
           "worstDrop": -0.60715,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 47377.78,
+          "perYear": 0.07061,
+          "worstVsPutIn": -0.43641,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1720,34 +2026,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 66,
           "winRate": 0.43939,
           "perYear": -0.0048,
           "worstDrop": -0.4233,
           "longestLosingStreak": 4,
-          "inMarket": 0.57208
+          "inMarket": 0.5722
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 50,
           "winRate": 0.42,
-          "perYear": -0.02354,
+          "perYear": -0.02408,
           "worstDrop": -0.47213,
           "longestLosingStreak": 3,
-          "inMarket": 0.55708
+          "inMarket": 0.55699
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04329,
+          "perYear": 0.04274,
           "worstDrop": -0.42836,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 39609.86,
+          "perYear": 0.05388,
+          "worstVsPutIn": -0.31156,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1770,34 +2085,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.43478,
-          "perYear": 0.04449,
+          "perYear": 0.0447,
           "worstDrop": -0.29648,
           "longestLosingStreak": 6,
-          "inMarket": 0.51708
+          "inMarket": 0.51698
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
           "winRate": 0.38462,
           "perYear": 0.00994,
           "worstDrop": -0.36928,
           "longestLosingStreak": 5,
-          "inMarket": 0.55854
+          "inMarket": 0.55866
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05824,
+          "perYear": 0.05846,
           "worstDrop": -0.57356,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 58658.86,
+          "perYear": 0.09009,
+          "worstVsPutIn": -0.42654,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1820,34 +2144,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 80,
           "winRate": 0.35,
-          "perYear": -0.00419,
+          "perYear": -0.00356,
           "worstDrop": -0.72295,
           "longestLosingStreak": 6,
-          "inMarket": 0.48938
+          "inMarket": 0.48927
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.33333,
-          "perYear": 0.01987,
+          "perYear": 0.02052,
           "worstDrop": -0.70838,
           "longestLosingStreak": 4,
-          "inMarket": 0.5225
+          "inMarket": 0.5224
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0167,
+          "perYear": 0.01735,
           "worstDrop": -0.85142,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 26613.7,
+          "perYear": 0.01502,
+          "worstVsPutIn": -0.76401,
+          "worstOn": "2008-11-19"
         }
       }
     },
@@ -1870,34 +2203,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 79,
           "winRate": 0.37975,
-          "perYear": 0.00712,
+          "perYear": 0.00713,
           "worstDrop": -0.5944,
           "longestLosingStreak": 5,
-          "inMarket": 0.53354
+          "inMarket": 0.53365
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 58,
           "winRate": 0.34483,
           "perYear": 0.01555,
           "worstDrop": -0.59397,
           "longestLosingStreak": 9,
-          "inMarket": 0.52312
+          "inMarket": 0.52323
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07174,
+          "perYear": 0.07238,
           "worstDrop": -0.67013,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 63322.06,
+          "perYear": 0.09697,
+          "worstVsPutIn": -0.54857,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1920,34 +2262,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 74,
           "winRate": 0.45946,
-          "perYear": 0.03497,
+          "perYear": 0.03611,
           "worstDrop": -0.41925,
           "longestLosingStreak": 5,
-          "inMarket": 0.59375
+          "inMarket": 0.59367
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.39583,
-          "perYear": 0.03651,
+          "perYear": 0.03765,
           "worstDrop": -0.44961,
           "longestLosingStreak": 5,
-          "inMarket": 0.63292
+          "inMarket": 0.63284
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07831,
+          "perYear": 0.07951,
           "worstDrop": -0.61617,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 72514.97,
+          "perYear": 0.10902,
+          "worstVsPutIn": -0.49983,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -1970,34 +2321,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 71,
           "winRate": 0.42254,
-          "perYear": 0.05929,
+          "perYear": 0.05932,
           "worstDrop": -0.46811,
           "longestLosingStreak": 8,
-          "inMarket": 0.51771
+          "inMarket": 0.51782
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.41667,
-          "perYear": 0.07244,
+          "perYear": 0.07247,
           "worstDrop": -0.60272,
           "longestLosingStreak": 9,
-          "inMarket": 0.54479
+          "inMarket": 0.54491
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03343,
+          "perYear": 0.03384,
           "worstDrop": -0.85438,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 93701.17,
+          "perYear": 0.13148,
+          "worstVsPutIn": -0.70534,
+          "worstOn": "2009-03-05"
         }
       }
     },
@@ -2020,34 +2380,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.31884,
-          "perYear": -0.00338,
+          "perYear": -0.00227,
           "worstDrop": -0.74673,
           "longestLosingStreak": 9,
-          "inMarket": 0.55688
+          "inMarket": 0.55678
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 44,
           "winRate": 0.43182,
-          "perYear": 0.04464,
+          "perYear": 0.04582,
           "worstDrop": -0.58116,
           "longestLosingStreak": 5,
-          "inMarket": 0.54583
+          "inMarket": 0.54574
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11266,
+          "perYear": 0.11395,
           "worstDrop": -0.53645,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 84738.2,
+          "perYear": 0.12272,
+          "worstVsPutIn": -0.306,
+          "worstOn": "2010-07-16"
         }
       }
     },
@@ -2098,6 +2467,15 @@
           "worstDrop": -0.63855,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2009-11-17",
+          "to": "2026-12-09",
+          "putIn": 20500,
+          "worth": 218278.69,
+          "perYear": 0.24187,
+          "worstVsPutIn": -0.36746,
+          "worstOn": "2010-08-11"
         }
       }
     },
@@ -2120,34 +2498,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 77,
-          "winRate": 0.49351,
-          "perYear": 0.09715,
+          "trades": 76,
+          "winRate": 0.5,
+          "perYear": 0.09886,
           "worstDrop": -0.35783,
           "longestLosingStreak": 6,
-          "inMarket": 0.55583
+          "inMarket": 0.55574
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.47059,
-          "perYear": 0.11558,
+          "perYear": 0.11722,
           "worstDrop": -0.35409,
           "longestLosingStreak": 5,
-          "inMarket": 0.57229
+          "inMarket": 0.5722
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15837,
+          "perYear": 0.16009,
           "worstDrop": -0.64166,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 220790.23,
+          "perYear": 0.20448,
+          "worstVsPutIn": -0.49612,
+          "worstOn": "2008-11-24"
         }
       }
     },
@@ -2170,34 +2557,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 72,
-          "winRate": 0.52778,
-          "perYear": 0.10568,
+          "trades": 71,
+          "winRate": 0.53521,
+          "perYear": 0.10742,
           "worstDrop": -0.37124,
           "longestLosingStreak": 6,
-          "inMarket": 0.55333
+          "inMarket": 0.55324
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 50,
           "winRate": 0.48,
-          "perYear": 0.1182,
+          "perYear": 0.11985,
           "worstDrop": -0.38379,
           "longestLosingStreak": 5,
-          "inMarket": 0.57229
+          "inMarket": 0.5722
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15894,
+          "perYear": 0.16066,
           "worstDrop": -0.64166,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 222302.45,
+          "perYear": 0.20505,
+          "worstVsPutIn": -0.49613,
+          "worstOn": "2008-11-24"
         }
       }
     },
@@ -2220,34 +2616,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.40789,
-          "perYear": 0.03398,
+          "perYear": 0.034,
           "worstDrop": -0.50589,
           "longestLosingStreak": 6,
-          "inMarket": 0.51938
+          "inMarket": 0.51948
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.38889,
           "perYear": 0.00212,
           "worstDrop": -0.64452,
           "longestLosingStreak": 6,
-          "inMarket": 0.53063
+          "inMarket": 0.53074
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0757,
+          "perYear": 0.07347,
           "worstDrop": -0.77712,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 92884.28,
+          "perYear": 0.13072,
+          "worstVsPutIn": -0.69103,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -2270,34 +2675,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 73,
           "winRate": 0.50685,
-          "perYear": 0.05097,
+          "perYear": 0.05099,
           "worstDrop": -0.38163,
           "longestLosingStreak": 3,
-          "inMarket": 0.62458
+          "inMarket": 0.62471
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.59574,
-          "perYear": 0.08771,
+          "perYear": 0.08775,
           "worstDrop": -0.3114,
           "longestLosingStreak": 3,
-          "inMarket": 0.62208
+          "inMarket": 0.62221
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14011,
+          "perYear": 0.14152,
           "worstDrop": -0.41253,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 103428.83,
+          "perYear": 0.14003,
+          "worstVsPutIn": -0.31466,
+          "worstOn": "2008-10-24"
         }
       }
     },
@@ -2320,34 +2734,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 73,
-          "winRate": 0.39726,
-          "perYear": 0.02033,
+          "trades": 72,
+          "winRate": 0.40278,
+          "perYear": 0.02135,
           "worstDrop": -0.42437,
           "longestLosingStreak": 6,
-          "inMarket": 0.59292
+          "inMarket": 0.59283
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 55,
           "winRate": 0.45455,
-          "perYear": 0.00526,
+          "perYear": 0.00615,
           "worstDrop": -0.48861,
           "longestLosingStreak": 5,
-          "inMarket": 0.58042
+          "inMarket": 0.58033
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08176,
+          "perYear": 0.08275,
           "worstDrop": -0.6279,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 65773.99,
+          "perYear": 0.10036,
+          "worstVsPutIn": -0.53876,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -2370,34 +2793,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.46053,
           "perYear": 0.00023,
           "worstDrop": -0.44798,
           "longestLosingStreak": 9,
-          "inMarket": 0.53875
+          "inMarket": 0.53886
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 55,
           "winRate": 0.43636,
-          "perYear": -0.02605,
+          "perYear": -0.02607,
           "worstDrop": -0.4982,
           "longestLosingStreak": 4,
-          "inMarket": 0.51021
+          "inMarket": 0.51031
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05592,
+          "perYear": 0.05757,
           "worstDrop": -0.56084,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 44640.67,
+          "perYear": 0.06509,
+          "worstVsPutIn": -0.365,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -2420,34 +2852,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 78,
-          "winRate": 0.37179,
-          "perYear": -0.02406,
+          "trades": 77,
+          "winRate": 0.37662,
+          "perYear": -0.02407,
           "worstDrop": -0.80424,
           "longestLosingStreak": 8,
-          "inMarket": 0.53375
+          "inMarket": 0.53365
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 56,
           "winRate": 0.35714,
-          "perYear": -0.01469,
+          "perYear": -0.0148,
           "worstDrop": -0.75693,
           "longestLosingStreak": 6,
-          "inMarket": 0.53271
+          "inMarket": 0.53261
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04382,
+          "perYear": 0.04374,
           "worstDrop": -0.73521,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 44284.99,
+          "perYear": 0.06435,
+          "worstVsPutIn": -0.43836,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -2470,34 +2911,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 75,
           "winRate": 0.50667,
           "perYear": 0.00197,
           "worstDrop": -0.58614,
           "longestLosingStreak": 5,
-          "inMarket": 0.58854
+          "inMarket": 0.58866
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 49,
-          "winRate": 0.55102,
-          "perYear": 0.02247,
+          "trades": 48,
+          "winRate": 0.5625,
+          "perYear": 0.02282,
           "worstDrop": -0.54433,
           "longestLosingStreak": 5,
-          "inMarket": 0.58771
+          "inMarket": 0.58762
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12494,
+          "perYear": 0.12526,
           "worstDrop": -0.68408,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 76481.77,
+          "perYear": 0.11373,
+          "worstVsPutIn": -0.2803,
+          "worstOn": "2008-11-19"
         }
       }
     },
@@ -2520,34 +2970,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
           "winRate": 0.49254,
           "perYear": 0.01948,
           "worstDrop": -0.33084,
           "longestLosingStreak": 6,
-          "inMarket": 0.5875
+          "inMarket": 0.58762
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.45833,
-          "perYear": 0.01768,
+          "perYear": 0.01769,
           "worstDrop": -0.46195,
           "longestLosingStreak": 6,
-          "inMarket": 0.57188
+          "inMarket": 0.57199
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07771,
+          "perYear": 0.07556,
           "worstDrop": -0.35475,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 59964.69,
+          "perYear": 0.09208,
+          "worstVsPutIn": -0.26336,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -2570,34 +3029,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 77,
           "winRate": 0.37662,
-          "perYear": -0.01449,
+          "perYear": -0.0145,
           "worstDrop": -0.63622,
           "longestLosingStreak": 7,
-          "inMarket": 0.61021
+          "inMarket": 0.61034
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 55,
           "winRate": 0.4,
-          "perYear": 0.01322,
+          "perYear": 0.01323,
           "worstDrop": -0.46344,
           "longestLosingStreak": 7,
-          "inMarket": 0.57938
+          "inMarket": 0.5795
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11171,
+          "perYear": 0.11077,
           "worstDrop": -0.68104,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 103123.51,
+          "perYear": 0.13977,
+          "worstVsPutIn": -0.57346,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -2648,6 +3116,15 @@
           "worstDrop": -0.79245,
           "longestLosingStreak": 1,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2016-04-20",
+          "to": "2026-12-09",
+          "putIn": 12900,
+          "worth": 8498.95,
+          "perYear": -0.08084,
+          "worstVsPutIn": -0.61502,
+          "worstOn": "2020-03-12"
         }
       }
     },
@@ -2670,34 +3147,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
-          "winRate": 0.37313,
-          "perYear": 0.00389,
+          "winRate": 0.38806,
+          "perYear": 0.00463,
           "worstDrop": -0.39943,
           "longestLosingStreak": 5,
-          "inMarket": 0.56021
+          "inMarket": 0.56012
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
           "winRate": 0.38462,
-          "perYear": -0.01751,
+          "perYear": -0.01679,
           "worstDrop": -0.57995,
           "longestLosingStreak": 5,
-          "inMarket": 0.53354
+          "inMarket": 0.53344
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.06146,
+          "perYear": 0.06228,
           "worstDrop": -0.42251,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 52250.1,
+          "perYear": 0.0796,
+          "worstVsPutIn": -0.28142,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -2720,34 +3206,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 74,
           "winRate": 0.43243,
-          "perYear": 0.00407,
+          "perYear": 0.00557,
           "worstDrop": -0.44765,
           "longestLosingStreak": 7,
-          "inMarket": 0.58979
+          "inMarket": 0.58971
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.5102,
-          "perYear": 0.02378,
+          "perYear": 0.02531,
           "worstDrop": -0.36614,
           "longestLosingStreak": 5,
-          "inMarket": 0.58562
+          "inMarket": 0.58554
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09966,
+          "perYear": 0.10134,
           "worstDrop": -0.5196,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 83415.83,
+          "perYear": 0.12134,
+          "worstVsPutIn": -0.4286,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -2770,34 +3265,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 71,
           "winRate": 0.47887,
-          "perYear": 0.06501,
+          "perYear": 0.06504,
           "worstDrop": -0.34942,
           "longestLosingStreak": 4,
-          "inMarket": 0.57917
+          "inMarket": 0.57929
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 55,
           "winRate": 0.4,
-          "perYear": 0.06953,
+          "perYear": 0.06956,
           "worstDrop": -0.50958,
           "longestLosingStreak": 5,
-          "inMarket": 0.605
+          "inMarket": 0.60513
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.18963,
+          "perYear": 0.18929,
           "worstDrop": -0.51959,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 418352.47,
+          "perYear": 0.25804,
+          "worstVsPutIn": -0.38093,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -2820,34 +3324,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
           "winRate": 0.46269,
-          "perYear": 0.04471,
+          "perYear": 0.043,
           "worstDrop": -0.34962,
           "longestLosingStreak": 5,
-          "inMarket": 0.60438
+          "inMarket": 0.60429
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 46,
           "winRate": 0.56522,
-          "perYear": 0.05623,
+          "perYear": 0.05451,
           "worstDrop": -0.34795,
           "longestLosingStreak": 3,
-          "inMarket": 0.58417
+          "inMarket": 0.58408
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0971,
+          "perYear": 0.09533,
           "worstDrop": -0.5135,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 83829.3,
+          "perYear": 0.12178,
+          "worstVsPutIn": -0.39136,
+          "worstOn": "2009-03-11"
         }
       }
     },
@@ -2870,34 +3383,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
           "winRate": 0.46269,
-          "perYear": 0.10545,
+          "perYear": 0.1055,
           "worstDrop": -0.30487,
           "longestLosingStreak": 3,
-          "inMarket": 0.57021
+          "inMarket": 0.57033
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 45,
           "winRate": 0.55556,
-          "perYear": 0.10338,
+          "perYear": 0.10343,
           "worstDrop": -0.38777,
           "longestLosingStreak": 2,
-          "inMarket": 0.55396
+          "inMarket": 0.55407
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12637,
+          "perYear": 0.12625,
           "worstDrop": -0.5106,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 102202.27,
+          "perYear": 0.139,
+          "worstVsPutIn": -0.39173,
+          "worstOn": "2009-03-06"
         }
       }
     },
@@ -2920,34 +3442,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 66,
           "winRate": 0.5303,
-          "perYear": 0.07101,
+          "perYear": 0.0693,
           "worstDrop": -0.50644,
           "longestLosingStreak": 8,
-          "inMarket": 0.59938
+          "inMarket": 0.59929
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.45833,
-          "perYear": 0.07141,
+          "perYear": 0.0697,
           "worstDrop": -0.56156,
           "longestLosingStreak": 9,
-          "inMarket": 0.61021
+          "inMarket": 0.61013
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.20752,
+          "perYear": 0.20566,
           "worstDrop": -0.62756,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 245012.95,
+          "perYear": 0.21322,
+          "worstVsPutIn": -0.43707,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -2970,34 +3501,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 68,
           "winRate": 0.42647,
-          "perYear": 0.02915,
+          "perYear": 0.02894,
           "worstDrop": -0.30596,
           "longestLosingStreak": 4,
-          "inMarket": 0.55208
+          "inMarket": 0.55199
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.42553,
-          "perYear": 0.02674,
+          "perYear": 0.02652,
           "worstDrop": -0.28985,
           "longestLosingStreak": 5,
-          "inMarket": 0.55458
+          "inMarket": 0.55449
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08544,
+          "perYear": 0.08523,
           "worstDrop": -0.38006,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 53986.66,
+          "perYear": 0.08258,
+          "worstVsPutIn": -0.14152,
+          "worstOn": "2008-01-29"
         }
       }
     },
@@ -3020,34 +3560,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 62,
           "winRate": 0.48387,
-          "perYear": -0.01256,
+          "perYear": -0.01257,
           "worstDrop": -0.43977,
           "longestLosingStreak": 5,
-          "inMarket": 0.57188
+          "inMarket": 0.57199
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 50,
           "winRate": 0.42,
           "perYear": -0.00756,
           "worstDrop": -0.36075,
           "longestLosingStreak": 7,
-          "inMarket": 0.54813
+          "inMarket": 0.54824
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03778,
+          "perYear": 0.03816,
           "worstDrop": -0.40945,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 36350.87,
+          "perYear": 0.04571,
+          "worstVsPutIn": -0.29695,
+          "worstOn": "2009-03-05"
         }
       }
     },
@@ -3070,34 +3619,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.42029,
-          "perYear": -0.00523,
+          "perYear": -0.00524,
           "worstDrop": -0.48607,
           "longestLosingStreak": 9,
-          "inMarket": 0.57708
+          "inMarket": 0.5772
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.47917,
           "perYear": 0.01412,
           "worstDrop": -0.47677,
           "longestLosingStreak": 6,
-          "inMarket": 0.55292
+          "inMarket": 0.55303
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03778,
+          "perYear": 0.03754,
           "worstDrop": -0.56888,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 33870.3,
+          "perYear": 0.0389,
+          "worstVsPutIn": -0.43382,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3120,34 +3678,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 68,
           "winRate": 0.38235,
           "perYear": 0.00387,
           "worstDrop": -0.45541,
           "longestLosingStreak": 6,
-          "inMarket": 0.53854
+          "inMarket": 0.53865
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
           "winRate": 0.34615,
-          "perYear": -0.04977,
+          "perYear": -0.04979,
           "worstDrop": -0.76427,
           "longestLosingStreak": 5,
-          "inMarket": 0.52896
+          "inMarket": 0.52907
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.02914,
+          "perYear": 0.02927,
           "worstDrop": -0.81714,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 50368.74,
+          "perYear": 0.07624,
+          "worstVsPutIn": -0.71972,
+          "worstOn": "2009-03-05"
         }
       }
     },
@@ -3198,6 +3765,15 @@
           "worstDrop": -0.76736,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2013-03-08",
+          "to": "2026-12-09",
+          "putIn": 16600,
+          "worth": 79294.56,
+          "perYear": 0.20684,
+          "worstVsPutIn": -0.1686,
+          "worstOn": "2022-11-03"
         }
       }
     },
@@ -3220,34 +3796,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 72,
           "winRate": 0.38889,
           "perYear": 0.00089,
           "worstDrop": -0.60165,
           "longestLosingStreak": 9,
-          "inMarket": 0.56583
+          "inMarket": 0.56595
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 46,
           "winRate": 0.3913,
-          "perYear": 0.02441,
+          "perYear": 0.02442,
           "worstDrop": -0.58075,
           "longestLosingStreak": 6,
-          "inMarket": 0.5475
+          "inMarket": 0.54761
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05698,
+          "perYear": 0.05732,
           "worstDrop": -0.66903,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 43728.19,
+          "perYear": 0.06317,
+          "worstVsPutIn": -0.39178,
+          "worstOn": "2009-03-06"
         }
       }
     },
@@ -3259,7 +3844,7 @@
       "asOf": "2026-12-09",
       "daily": {
         "trend": 1,
-        "macdHist": 0.29770832187722085,
+        "macdHist": 0.29770832187721175,
         "flippedAt": "2026-12-04"
       },
       "weekly": {
@@ -3270,34 +3855,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.51429,
-          "perYear": 0.01958,
+          "perYear": 0.01998,
           "worstDrop": -0.55647,
           "longestLosingStreak": 9,
-          "inMarket": 0.56083
+          "inMarket": 0.56074
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.54902,
-          "perYear": 0.02888,
+          "perYear": 0.02928,
           "worstDrop": -0.4094,
           "longestLosingStreak": 8,
-          "inMarket": 0.53729
+          "inMarket": 0.5372
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.00361,
+          "perYear": 0.004,
           "worstDrop": -0.81757,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 47083.01,
+          "perYear": 0.07003,
+          "worstVsPutIn": -0.70364,
+          "worstOn": "2008-03-31"
         }
       }
     },
@@ -3320,34 +3914,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 72,
           "winRate": 0.375,
-          "perYear": -0.02536,
+          "perYear": -0.02537,
           "worstDrop": -0.5522,
           "longestLosingStreak": 8,
-          "inMarket": 0.56542
+          "inMarket": 0.56553
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 53,
           "winRate": 0.30189,
-          "perYear": -0.03317,
+          "perYear": -0.03354,
           "worstDrop": -0.68825,
           "longestLosingStreak": 10,
-          "inMarket": 0.56979
+          "inMarket": 0.5697
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05294,
+          "perYear": 0.05257,
           "worstDrop": -0.6546,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 60042.98,
+          "perYear": 0.09219,
+          "worstVsPutIn": -0.41804,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3370,34 +3973,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 80,
           "winRate": 0.375,
-          "perYear": -0.01301,
+          "perYear": -0.01302,
           "worstDrop": -0.66387,
           "longestLosingStreak": 10,
-          "inMarket": 0.55771
+          "inMarket": 0.55782
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.40741,
-          "perYear": -0.01796,
+          "perYear": -0.01797,
           "worstDrop": -0.74014,
           "longestLosingStreak": 5,
-          "inMarket": 0.55229
+          "inMarket": 0.55241
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.06374,
+          "perYear": 0.06192,
           "worstDrop": -0.8353,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 100759.88,
+          "perYear": 0.13777,
+          "worstVsPutIn": -0.76942,
+          "worstOn": "2008-10-10"
         }
       }
     },
@@ -3420,34 +4032,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 70,
-          "winRate": 0.47143,
-          "perYear": 0.05264,
+          "trades": 69,
+          "winRate": 0.47826,
+          "perYear": 0.05418,
           "worstDrop": -0.40235,
           "longestLosingStreak": 4,
-          "inMarket": 0.55979
+          "inMarket": 0.5597
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
-          "winRate": 0.48936,
-          "perYear": 0.07384,
+          "winRate": 0.51064,
+          "perYear": 0.07531,
           "worstDrop": -0.34523,
           "longestLosingStreak": 3,
-          "inMarket": 0.57979
+          "inMarket": 0.5797
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14561,
+          "perYear": 0.1472,
           "worstDrop": -0.58618,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 191305.05,
+          "perYear": 0.19241,
+          "worstVsPutIn": -0.39589,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3470,34 +4091,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
           "winRate": 0.44776,
-          "perYear": 0.0147,
+          "perYear": 0.01318,
           "worstDrop": -0.41604,
           "longestLosingStreak": 7,
-          "inMarket": 0.64021
+          "inMarket": 0.64013
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 48,
           "winRate": 0.4375,
-          "perYear": 0.00225,
+          "perYear": 0.00074,
           "worstDrop": -0.47211,
           "longestLosingStreak": 6,
-          "inMarket": 0.60375
+          "inMarket": 0.60367
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08876,
+          "perYear": 0.08716,
           "worstDrop": -0.48897,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 70978.78,
+          "perYear": 0.10713,
+          "worstVsPutIn": -0.41674,
+          "worstOn": "2008-10-10"
         }
       }
     },
@@ -3520,34 +4150,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.54286,
-          "perYear": 0.1904,
+          "perYear": 0.19454,
           "worstDrop": -0.54563,
           "longestLosingStreak": 5,
-          "inMarket": 0.5675
+          "inMarket": 0.56741
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.55319,
-          "perYear": 0.24383,
+          "perYear": 0.24817,
           "worstDrop": -0.60031,
           "longestLosingStreak": 4,
-          "inMarket": 0.60396
+          "inMarket": 0.60388
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.30305,
+          "perYear": 0.30762,
           "worstDrop": -0.8199,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 556448.54,
+          "perYear": 0.28194,
+          "worstVsPutIn": -0.37469,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -3570,34 +4209,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 75,
           "winRate": 0.36,
-          "perYear": -0.04203,
+          "perYear": -0.04154,
           "worstDrop": -0.77695,
           "longestLosingStreak": 7,
-          "inMarket": 0.56167
+          "inMarket": 0.56158
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.45098,
-          "perYear": -0.01321,
+          "perYear": -0.01269,
           "worstDrop": -0.73735,
           "longestLosingStreak": 10,
-          "inMarket": 0.50521
+          "inMarket": 0.50511
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04364,
+          "perYear": 0.04422,
           "worstDrop": -0.81455,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 21618.03,
+          "perYear": -0.00653,
+          "worstVsPutIn": -0.33695,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3620,34 +4268,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 75,
           "winRate": 0.37333,
-          "perYear": 0.14939,
+          "perYear": 0.14945,
           "worstDrop": -0.76229,
           "longestLosingStreak": 9,
-          "inMarket": 0.56
+          "inMarket": 0.56012
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 46,
           "winRate": 0.3913,
-          "perYear": 0.23288,
+          "perYear": 0.23299,
           "worstDrop": -0.56536,
           "longestLosingStreak": 5,
-          "inMarket": 0.5825
+          "inMarket": 0.58262
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.3019,
+          "perYear": 0.30446,
           "worstDrop": -0.83729,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 3800409.59,
+          "perYear": 0.44631,
+          "worstVsPutIn": -0.66272,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -3670,34 +4327,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 78,
           "winRate": 0.41026,
-          "perYear": 0.01734,
+          "perYear": 0.01735,
           "worstDrop": -0.46375,
           "longestLosingStreak": 9,
-          "inMarket": 0.54063
+          "inMarket": 0.54074
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 61,
           "winRate": 0.40984,
-          "perYear": -0.01157,
+          "perYear": -0.01158,
           "worstDrop": -0.48206,
           "longestLosingStreak": 7,
-          "inMarket": 0.56437
+          "inMarket": 0.56449
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08777,
+          "perYear": 0.08979,
           "worstDrop": -0.71127,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 54324.51,
+          "perYear": 0.08314,
+          "worstVsPutIn": -0.28438,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3720,34 +4386,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.4058,
           "perYear": -0.01055,
           "worstDrop": -0.33483,
           "longestLosingStreak": 5,
-          "inMarket": 0.56792
+          "inMarket": 0.56804
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
-          "winRate": 0.38776,
-          "perYear": -0.00175,
+          "winRate": 0.40816,
+          "perYear": -0.00146,
           "worstDrop": -0.30542,
           "longestLosingStreak": 6,
-          "inMarket": 0.51292
+          "inMarket": 0.51282
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03283,
+          "perYear": 0.03314,
           "worstDrop": -0.42428,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 32176.09,
+          "perYear": 0.0339,
+          "worstVsPutIn": -0.28315,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3770,34 +4445,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 66,
           "winRate": 0.36364,
-          "perYear": -0.0301,
+          "perYear": -0.03011,
           "worstDrop": -0.60705,
           "longestLosingStreak": 8,
-          "inMarket": 0.55333
+          "inMarket": 0.55345
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 44,
           "winRate": 0.36364,
-          "perYear": -0.01395,
+          "perYear": -0.01396,
           "worstDrop": -0.62895,
           "longestLosingStreak": 7,
-          "inMarket": 0.515
+          "inMarket": 0.51511
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.01354,
+          "perYear": 0.01419,
           "worstDrop": -0.64751,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 24761.88,
+          "perYear": 0.00766,
+          "worstVsPutIn": -0.37786,
+          "worstOn": "2009-03-02"
         }
       }
     },
@@ -3820,34 +4504,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 68,
           "winRate": 0.44118,
           "perYear": 0.01494,
           "worstDrop": -0.27454,
           "longestLosingStreak": 6,
-          "inMarket": 0.575
+          "inMarket": 0.57512
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
           "winRate": 0.46154,
-          "perYear": 0.00463,
+          "perYear": 0.00464,
           "worstDrop": -0.34344,
           "longestLosingStreak": 6,
-          "inMarket": 0.55229
+          "inMarket": 0.55241
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04918,
+          "perYear": 0.04929,
           "worstDrop": -0.40833,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 45164.51,
+          "perYear": 0.06618,
+          "worstVsPutIn": -0.31669,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -3898,6 +4591,15 @@
           "worstDrop": -0.79145,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2021-07-19",
+          "to": "2026-12-09",
+          "putIn": 6600,
+          "worth": 60119.86,
+          "perYear": 0.8932,
+          "worstVsPutIn": -0.6121,
+          "worstOn": "2022-05-11"
         }
       }
     },
@@ -3948,6 +4650,15 @@
           "worstDrop": -0.51196,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2008-12-30",
+          "to": "2026-12-09",
+          "putIn": 21700,
+          "worth": 48899.17,
+          "perYear": 0.08379,
+          "worstVsPutIn": -0.1836,
+          "worstOn": "2020-03-23"
         }
       }
     },
@@ -3998,6 +4709,15 @@
           "worstDrop": -0.87333,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2016-04-20",
+          "to": "2026-12-09",
+          "putIn": 12900,
+          "worth": 9902.86,
+          "perYear": -0.05048,
+          "worstVsPutIn": -0.4928,
+          "worstOn": "2026-02-12"
         }
       }
     },
@@ -4020,34 +4740,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
           "winRate": 0.38806,
-          "perYear": 0.0412,
+          "perYear": 0.04122,
           "worstDrop": -0.4907,
           "longestLosingStreak": 7,
-          "inMarket": 0.52625
+          "inMarket": 0.52636
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 47,
-          "winRate": 0.40426,
-          "perYear": 0.0382,
+          "trades": 46,
+          "winRate": 0.3913,
+          "perYear": 0.0359,
           "worstDrop": -0.41684,
           "longestLosingStreak": 4,
-          "inMarket": 0.51438
+          "inMarket": 0.51427
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0803,
+          "perYear": 0.07781,
           "worstDrop": -0.48182,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 53037.33,
+          "perYear": 0.08096,
+          "worstVsPutIn": -0.32404,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -4070,34 +4799,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 73,
           "winRate": 0.38356,
-          "perYear": 0.03634,
+          "perYear": 0.03635,
           "worstDrop": -0.3099,
           "longestLosingStreak": 7,
-          "inMarket": 0.585
+          "inMarket": 0.58512
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.5102,
-          "perYear": 0.03091,
+          "perYear": 0.03092,
           "worstDrop": -0.39884,
           "longestLosingStreak": 5,
-          "inMarket": 0.585
+          "inMarket": 0.58512
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08064,
+          "perYear": 0.0815,
           "worstDrop": -0.52353,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 71879.37,
+          "perYear": 0.10825,
+          "worstVsPutIn": -0.3859,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -4120,34 +4858,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 63,
           "winRate": 0.50794,
-          "perYear": 0.05714,
+          "perYear": 0.05717,
           "worstDrop": -0.54432,
           "longestLosingStreak": 6,
-          "inMarket": 0.59854
+          "inMarket": 0.59867
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 41,
           "winRate": 0.56098,
-          "perYear": 0.08006,
+          "perYear": 0.08009,
           "worstDrop": -0.53101,
           "longestLosingStreak": 4,
-          "inMarket": 0.55625
+          "inMarket": 0.55637
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12439,
+          "perYear": 0.12556,
           "worstDrop": -0.70433,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 88657.5,
+          "perYear": 0.12667,
+          "worstVsPutIn": -0.58095,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -4170,34 +4917,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 67,
           "winRate": 0.41791,
-          "perYear": 0.05584,
+          "perYear": 0.05527,
           "worstDrop": -0.44568,
           "longestLosingStreak": 9,
-          "inMarket": 0.56063
+          "inMarket": 0.56053
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 46,
           "winRate": 0.45652,
-          "perYear": 0.05849,
+          "perYear": 0.05791,
           "worstDrop": -0.42109,
           "longestLosingStreak": 5,
-          "inMarket": 0.52583
+          "inMarket": 0.52573
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07869,
+          "perYear": 0.07811,
           "worstDrop": -0.58654,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 72729.53,
+          "perYear": 0.10929,
+          "worstVsPutIn": -0.42273,
+          "worstOn": "2009-03-05"
         }
       }
     },
@@ -4220,34 +4976,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 63,
           "winRate": 0.47619,
           "perYear": 0.01051,
           "worstDrop": -0.32552,
           "longestLosingStreak": 6,
-          "inMarket": 0.57792
+          "inMarket": 0.57804
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 45,
           "winRate": 0.48889,
-          "perYear": 0.01315,
+          "perYear": 0.01309,
           "worstDrop": -0.288,
           "longestLosingStreak": 5,
-          "inMarket": 0.55229
+          "inMarket": 0.5522
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0521,
+          "perYear": 0.05205,
           "worstDrop": -0.38984,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 43665.13,
+          "perYear": 0.06304,
+          "worstVsPutIn": -0.24798,
+          "worstOn": "2009-03-12"
         }
       }
     },
@@ -4270,34 +5035,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 60,
           "winRate": 0.5,
-          "perYear": 0.09429,
+          "perYear": 0.09434,
           "worstDrop": -0.53551,
           "longestLosingStreak": 6,
-          "inMarket": 0.54125
+          "inMarket": 0.54136
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 41,
           "winRate": 0.4878,
-          "perYear": 0.08016,
+          "perYear": 0.0802,
           "worstDrop": -0.57071,
           "longestLosingStreak": 6,
-          "inMarket": 0.56917
+          "inMarket": 0.56929
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05279,
+          "perYear": 0.05368,
           "worstDrop": -0.80663,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 45205.54,
+          "perYear": 0.06626,
+          "worstVsPutIn": -0.63104,
+          "worstOn": "2009-03-06"
         }
       }
     },
@@ -4320,34 +5094,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 71,
           "winRate": 0.35211,
-          "perYear": -0.04858,
+          "perYear": -0.0486,
           "worstDrop": -0.69763,
           "longestLosingStreak": 7,
-          "inMarket": 0.47604
+          "inMarket": 0.47614
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.31373,
-          "perYear": -0.04544,
+          "perYear": -0.04546,
           "worstDrop": -0.71004,
           "longestLosingStreak": 7,
-          "inMarket": 0.46688
+          "inMarket": 0.46697
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.01412,
+          "perYear": -0.01453,
           "worstDrop": -0.59034,
           "longestLosingStreak": 1,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 22137.21,
+          "perYear": -0.00402,
+          "worstVsPutIn": -0.42953,
+          "worstOn": "2023-07-18"
         }
       }
     },
@@ -4370,34 +5153,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 64,
           "winRate": 0.5,
-          "perYear": 0.06935,
+          "perYear": 0.06938,
           "worstDrop": -0.41248,
           "longestLosingStreak": 6,
-          "inMarket": 0.52896
+          "inMarket": 0.52907
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 45,
           "winRate": 0.46667,
-          "perYear": 0.05374,
+          "perYear": 0.05376,
           "worstDrop": -0.47584,
           "longestLosingStreak": 4,
-          "inMarket": 0.5375
+          "inMarket": 0.53761
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05849,
+          "perYear": 0.06046,
           "worstDrop": -0.68587,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 52449.39,
+          "perYear": 0.07995,
+          "worstVsPutIn": -0.46909,
+          "worstOn": "2008-11-19"
         }
       }
     },
@@ -4420,34 +5212,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.47143,
-          "perYear": 0.06609,
+          "perYear": 0.06605,
           "worstDrop": -0.32663,
           "longestLosingStreak": 6,
-          "inMarket": 0.58979
+          "inMarket": 0.58971
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 50,
           "winRate": 0.46,
-          "perYear": 0.05156,
+          "perYear": 0.05151,
           "worstDrop": -0.4236,
           "longestLosingStreak": 6,
-          "inMarket": 0.58917
+          "inMarket": 0.58908
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14049,
+          "perYear": 0.14048,
           "worstDrop": -0.53907,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 139168.2,
+          "perYear": 0.16546,
+          "worstVsPutIn": -0.47621,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -4498,6 +5299,15 @@
           "worstDrop": -0.74668,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2008-02-04",
+          "to": "2026-12-09",
+          "putIn": 22700,
+          "worth": 88909.37,
+          "perYear": 0.12985,
+          "worstVsPutIn": -0.57436,
+          "worstOn": "2009-11-10"
         }
       }
     },
@@ -4548,6 +5358,15 @@
           "worstDrop": -0.73632,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2011-04-13",
+          "to": "2026-12-09",
+          "putIn": 18900,
+          "worth": 635040.29,
+          "perYear": 0.38858,
+          "worstVsPutIn": -0.21657,
+          "worstOn": "2011-08-22"
         }
       }
     },
@@ -4570,34 +5389,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 75,
           "winRate": 0.38667,
           "perYear": 0.01279,
           "worstDrop": -0.52191,
           "longestLosingStreak": 6,
-          "inMarket": 0.545
+          "inMarket": 0.54511
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.44681,
-          "perYear": 0.03052,
+          "perYear": 0.03053,
           "worstDrop": -0.5889,
           "longestLosingStreak": 5,
-          "inMarket": 0.54063
+          "inMarket": 0.54074
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12265,
+          "perYear": 0.12232,
           "worstDrop": -0.59642,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 121164.3,
+          "perYear": 0.15364,
+          "worstVsPutIn": -0.48902,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -4620,34 +5448,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 73,
           "winRate": 0.43836,
-          "perYear": 0.0002,
+          "perYear": -0.00112,
           "worstDrop": -0.45898,
           "longestLosingStreak": 4,
-          "inMarket": 0.59729
+          "inMarket": 0.59721
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 51,
           "winRate": 0.45098,
-          "perYear": 0.01375,
+          "perYear": 0.01376,
           "worstDrop": -0.62991,
           "longestLosingStreak": 5,
-          "inMarket": 0.59
+          "inMarket": 0.59012
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10865,
+          "perYear": 0.10723,
           "worstDrop": -0.72368,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 95265.38,
+          "perYear": 0.13291,
+          "worstVsPutIn": -0.53322,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -4670,34 +5507,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.53623,
-          "perYear": 0.04038,
+          "perYear": 0.04052,
           "worstDrop": -0.45567,
           "longestLosingStreak": 3,
-          "inMarket": 0.60813
+          "inMarket": 0.60804
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 49,
           "winRate": 0.42857,
-          "perYear": 0.04662,
+          "perYear": 0.04676,
           "worstDrop": -0.48992,
           "longestLosingStreak": 8,
-          "inMarket": 0.62958
+          "inMarket": 0.62951
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12439,
+          "perYear": 0.12458,
           "worstDrop": -0.59928,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 83939.39,
+          "perYear": 0.12189,
+          "worstVsPutIn": -0.44816,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -4720,34 +5566,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.38571,
           "perYear": -0.01422,
           "worstDrop": -0.63557,
           "longestLosingStreak": 9,
-          "inMarket": 0.5125
+          "inMarket": 0.51261
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 50,
           "winRate": 0.34,
-          "perYear": -0.01246,
+          "perYear": -0.01247,
           "worstDrop": -0.67068,
           "longestLosingStreak": 11,
-          "inMarket": 0.50396
+          "inMarket": 0.50406
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.02479,
+          "perYear": 0.02488,
           "worstDrop": -0.64422,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 27252.5,
+          "perYear": 0.01742,
+          "worstVsPutIn": -0.37267,
+          "worstOn": "2009-03-09"
         }
       }
     },
@@ -4770,34 +5625,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 63,
           "winRate": 0.4127,
-          "perYear": 0.01036,
+          "perYear": 0.01037,
           "worstDrop": -0.66834,
           "longestLosingStreak": 5,
-          "inMarket": 0.57896
+          "inMarket": 0.57908
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 50,
           "winRate": 0.36,
-          "perYear": 0.01887,
+          "perYear": 0.01888,
           "worstDrop": -0.46559,
           "longestLosingStreak": 6,
-          "inMarket": 0.5675
+          "inMarket": 0.56762
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03118,
+          "perYear": 0.03115,
           "worstDrop": -0.76783,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 33986.04,
+          "perYear": 0.03923,
+          "worstVsPutIn": -0.67486,
+          "worstOn": "2009-03-06"
         }
       }
     },
@@ -4848,6 +5712,15 @@
           "worstDrop": -0.36365,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2009-01-02",
+          "to": "2026-12-09",
+          "putIn": 21600,
+          "worth": 167544.94,
+          "perYear": 0.19976,
+          "worstVsPutIn": -0.19921,
+          "worstOn": "2009-01-20"
         }
       }
     },
@@ -4870,34 +5743,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.31579,
-          "perYear": -0.04522,
+          "perYear": -0.04524,
           "worstDrop": -0.68151,
           "longestLosingStreak": 14,
-          "inMarket": 0.49896
+          "inMarket": 0.49906
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 54,
           "winRate": 0.2963,
-          "perYear": -0.03772,
+          "perYear": -0.03773,
           "worstDrop": -0.62789,
           "longestLosingStreak": 7,
-          "inMarket": 0.45708
+          "inMarket": 0.45718
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.01094,
+          "perYear": 0.01005,
           "worstDrop": -0.50588,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 25912.55,
+          "perYear": 0.01231,
+          "worstVsPutIn": -0.33387,
+          "worstOn": "2008-10-24"
         }
       }
     },
@@ -4920,34 +5802,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 70,
           "winRate": 0.4,
-          "perYear": 0.01699,
+          "perYear": 0.017,
           "worstDrop": -0.58053,
           "longestLosingStreak": 9,
-          "inMarket": 0.57042
+          "inMarket": 0.57054
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 52,
           "winRate": 0.44231,
-          "perYear": 0.00674,
+          "perYear": 0.00675,
           "worstDrop": -0.50812,
           "longestLosingStreak": 5,
-          "inMarket": 0.56521
+          "inMarket": 0.56533
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05021,
+          "perYear": 0.04952,
           "worstDrop": -0.79598,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 45226.71,
+          "perYear": 0.06631,
+          "worstVsPutIn": -0.69385,
+          "worstOn": "2009-03-05"
         }
       }
     },
@@ -4970,34 +5861,43 @@
       "alignment": "up",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 69,
           "winRate": 0.42029,
-          "perYear": 0.03203,
+          "perYear": 0.03204,
           "worstDrop": -0.3303,
           "longestLosingStreak": 5,
-          "inMarket": 0.59062
+          "inMarket": 0.59075
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 41,
-          "winRate": 0.56098,
-          "perYear": 0.08143,
+          "trades": 40,
+          "winRate": 0.575,
+          "perYear": 0.0818,
           "worstDrop": -0.23737,
           "longestLosingStreak": 3,
-          "inMarket": 0.61333
+          "inMarket": 0.61325
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12049,
+          "perYear": 0.12078,
           "worstDrop": -0.37637,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 100992.53,
+          "perYear": 0.13797,
+          "worstVsPutIn": -0.12473,
+          "worstOn": "2009-02-04"
         }
       }
     },
@@ -5020,34 +5920,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 66,
           "winRate": 0.36364,
-          "perYear": 0.02407,
+          "perYear": 0.02408,
           "worstDrop": -0.41149,
           "longestLosingStreak": 8,
-          "inMarket": 0.50542
+          "inMarket": 0.50552
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 47,
           "winRate": 0.3617,
           "perYear": 0.0043,
           "worstDrop": -0.46114,
           "longestLosingStreak": 6,
-          "inMarket": 0.51542
+          "inMarket": 0.51552
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0323,
+          "perYear": 0.03399,
           "worstDrop": -0.6987,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 46462.48,
+          "perYear": 0.06881,
+          "worstVsPutIn": -0.60692,
+          "worstOn": "2020-03-23"
         }
       }
     },
@@ -5070,34 +5979,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 76,
           "winRate": 0.5,
-          "perYear": 0.07917,
+          "perYear": 0.0792,
           "worstDrop": -0.21961,
           "longestLosingStreak": 4,
-          "inMarket": 0.60417
+          "inMarket": 0.60429
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
-          "trades": 49,
-          "winRate": 0.59184,
-          "perYear": 0.08937,
+          "trades": 48,
+          "winRate": 0.60417,
+          "perYear": 0.09044,
           "worstDrop": -0.31847,
           "longestLosingStreak": 4,
-          "inMarket": 0.615
+          "inMarket": 0.61492
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14327,
+          "perYear": 0.14431,
           "worstDrop": -0.51351,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 149141.17,
+          "perYear": 0.17135,
+          "worstVsPutIn": -0.43047,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -5120,34 +6038,43 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 81,
           "winRate": 0.45679,
-          "perYear": 0.0497,
+          "perYear": 0.04972,
           "worstDrop": -0.18713,
           "longestLosingStreak": 4,
-          "inMarket": 0.615
+          "inMarket": 0.61513
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 53,
           "winRate": 0.45283,
-          "perYear": 0.04634,
+          "perYear": 0.04636,
           "worstDrop": -0.26101,
           "longestLosingStreak": 6,
-          "inMarket": 0.61042
+          "inMarket": 0.61054
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08765,
+          "perYear": 0.08788,
           "worstDrop": -0.55214,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 79669.86,
+          "perYear": 0.11732,
+          "worstVsPutIn": -0.4228,
+          "worstOn": "2008-11-20"
         }
       }
     },
@@ -5170,34 +6097,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 89,
           "winRate": 0.39326,
-          "perYear": 0.02298,
+          "perYear": 0.0239,
           "worstDrop": -0.27618,
           "longestLosingStreak": 7,
-          "inMarket": 0.51104
+          "inMarket": 0.51094
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 57,
           "winRate": 0.49123,
-          "perYear": 0.05274,
+          "perYear": 0.0537,
           "worstDrop": -0.34423,
           "longestLosingStreak": 6,
-          "inMarket": 0.53625
+          "inMarket": 0.53615
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07954,
+          "perYear": 0.08054,
           "worstDrop": -0.45555,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 58006.48,
+          "perYear": 0.08908,
+          "worstVsPutIn": -0.17953,
+          "worstOn": "2008-10-23"
         }
       }
     },
@@ -5220,34 +6156,43 @@
       "alignment": "mixed",
       "backtest": {
         "candles": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 84,
           "winRate": 0.42857,
-          "perYear": 0.05202,
+          "perYear": 0.05436,
           "worstDrop": -0.58895,
           "longestLosingStreak": 7,
-          "inMarket": 0.4575
+          "inMarket": 0.45739
         },
         "ha": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 62,
           "winRate": 0.3871,
-          "perYear": 0.00945,
+          "perYear": 0.01167,
           "worstDrop": -0.71894,
           "longestLosingStreak": 7,
-          "inMarket": 0.46771
+          "inMarket": 0.4676
         },
         "hold": {
-          "from": "2007-11-09",
+          "from": "2007-11-12",
           "to": "2026-12-09",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05478,
+          "perYear": 0.05712,
           "worstDrop": -0.7628,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2007-11-12",
+          "to": "2026-12-09",
+          "putIn": 23000,
+          "worth": 49757.32,
+          "perYear": 0.07512,
+          "worstVsPutIn": -0.42921,
+          "worstOn": "2008-10-27"
         }
       }
     },
@@ -5298,6 +6243,15 @@
           "worstDrop": -0.76631,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2018-03-16",
+          "to": "2026-12-09",
+          "putIn": 10600,
+          "worth": 32391.15,
+          "perYear": 0.24546,
+          "worstVsPutIn": -0.52157,
+          "worstOn": "2018-12-15"
         }
       }
     },
@@ -5348,6 +6302,15 @@
           "worstDrop": -0.79544,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2018-08-05",
+          "to": "2026-12-09",
+          "putIn": 10100,
+          "worth": 27413.71,
+          "perYear": 0.23184,
+          "worstVsPutIn": -0.59637,
+          "worstOn": "2018-12-14"
         }
       }
     },
@@ -5398,6 +6361,15 @@
           "worstDrop": -0.3615,
           "longestLosingStreak": 0,
           "inMarket": 1
+        },
+        "monthly": {
+          "from": "2022-11-24",
+          "to": "2026-12-09",
+          "putIn": 5000,
+          "worth": 7195.25,
+          "perYear": 0.18153,
+          "worstVsPutIn": -0.03003,
+          "worstOn": "2023-10-03"
         }
       }
     }
