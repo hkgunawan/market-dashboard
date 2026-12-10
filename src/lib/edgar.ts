@@ -62,7 +62,7 @@ export interface IssuerSignal {
  * Finished reports are kept for a day, also over a deployment. Raise this when the report or the
  * way it is made changes, or visitors still get the old one.
  */
-export const REPORT_VERSION = 1;
+export const REPORT_VERSION = 2;
 
 export interface SmartMoneyReport {
   asOfPeriod: string; // e.g. "2026-03-31"
@@ -169,6 +169,72 @@ async function getHoldings(cik: number, acc: string): Promise<Map<string, Holdin
   return holdings;
 }
 
+// Stock splits. After an r-for-1 split a fund that did nothing holds r times the shares, and one
+// share is worth about 1/r of what it was: the price moved in the quarter too. NVIDIA's 10-for-1
+// of June 2024 looked like every holder had bought 900% more. A reverse split usually gets a new
+// CUSIP, so it shows as an exit and a new position; these funds rarely hold such companies.
+const SPLIT_RATIOS = [2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25, 30, 40, 50];
+
+/** The value of one share a quarter ago, divided by its value now. */
+const perShareFall = (before: Holding, after: Holding) => before.value / before.shares / (after.value / after.shares);
+const positive = (...holdings: Holding[]) => holdings.every((x) => x.shares > 0 && x.value > 0);
+
+/**
+ * The r of an r-for-1 split between two quarters, or null. The shares must be an exact multiple,
+ * because a fund that also traded can't be told from one that bought, and one share must have lost
+ * about that much value: a fund that doubled by buying kept its price per share.
+ */
+export function splitRatio(before: Holding, after: Holding): number | null {
+  if (!positive(before, after)) return null;
+  const r = Math.round(after.shares / before.shares);
+  if (!SPLIT_RATIOS.includes(r)) return null;
+  // whole shares: each account can lose a few to rounding
+  if (Math.abs(after.shares - r * before.shares) > r + 1e-4 * after.shares) return null;
+  const fall = perShareFall(before, after);
+  const priceMove = r / fall; // 1 + what the price did in the quarter
+  return fall >= 1.4 && priceMove >= 0.55 && priceMove <= 2.2 ? r : null;
+}
+
+/**
+ * Splits between the two quarters, by CUSIP, found in any fund that held the stock in both. A fund
+ * that still has the same number of shares rules a split out, because a split changes every holder.
+ */
+export function findSplits(funds: { now: Map<string, Holding>; prev: Map<string, Holding> }[]): Map<string, number> {
+  const splits = new Map<string, number>();
+  const unchanged = new Set<string>();
+  for (const { now, prev } of funds) {
+    for (const [cusip, after] of now) {
+      const before = prev.get(cusip);
+      if (!before) continue;
+      if (before.shares === after.shares) unchanged.add(cusip);
+      const r = splitRatio(before, after);
+      if (r && !splits.has(cusip)) splits.set(cusip, r);
+    }
+  }
+  for (const cusip of unchanged) splits.delete(cusip);
+  return splits;
+}
+
+/** The quarter before in today's shares: r times as many after a split, worth the same. */
+export function inTodaysShares(prev: Map<string, Holding>, splits: Map<string, number>): Map<string, Holding> {
+  const out = new Map<string, Holding>();
+  for (const [cusip, h] of prev) {
+    const r = splits.get(cusip);
+    out.set(cusip, r ? { ...h, shares: h.shares * r } : h);
+  }
+  return out;
+}
+
+/**
+ * Many more shares while one share lost much of its value: most likely a split that no fund could
+ * confirm, because every holder also traded. Buying into a crash looks the same, but no move is
+ * better than a wrong one.
+ */
+export function unclearSplit(before: Holding, after: Holding): boolean {
+  return positive(before, after) && after.shares / before.shares >= 1.5 && perShareFall(before, after) >= 1.5;
+}
+
+/** `prev` must already be in today's shares (`inTodaysShares`). */
 export function diffFund(
   fund: { name: string; manager: string },
   now: Map<string, Holding>,
@@ -179,6 +245,7 @@ export function diffFund(
 
   for (const [cusip, h] of now) {
     const old = prev.get(cusip);
+    if (old && unclearSplit(old, h)) continue;
     const sharesPrev = old?.shares ?? 0;
     if (h.shares === sharesPrev) continue;
     const delta = h.shares - sharesPrev;
@@ -282,6 +349,8 @@ export async function buildSmartMoneyReport(): Promise<SmartMoneyReport> {
   const qPrev = new Map<string, { value: number; shares: number }>(); // same, for the prior quarter — used to estimate where they accumulated
   const fundMeta: SmartMoneyReport["funds"] = [];
 
+  // Every fund first: a split shows in a fund that didn't trade the stock, and it counts for all.
+  const held: { fund: (typeof FUNDS)[number]; now: Map<string, Holding>; prev: Map<string, Holding> }[] = [];
   for (const fund of FUNDS) {
     const filings = lists.get(fund.cik);
     const note = (missing: SmartMoneyReport["funds"][number]["missing"]) =>
@@ -294,40 +363,48 @@ export async function buildSmartMoneyReport(): Promise<SmartMoneyReport> {
       if (!filings) throw new Error("no list of filings");
       const now = await holdingsAt(fund.cik, filings, asOfPeriod);
       const prev = await holdingsAt(fund.cik, filings, comparedTo);
-      for (const h of now.values()) {
-        const e = qEnd.get(h.cusip);
-        if (e) {
-          e.value += h.value;
-          e.shares += h.shares;
-        } else {
-          qEnd.set(h.cusip, { value: h.value, shares: h.shares });
-        }
-      }
-      for (const h of prev.values()) {
-        const e = qPrev.get(h.cusip);
-        if (e) {
-          e.value += h.value;
-          e.shares += h.shares;
-        } else {
-          qPrev.set(h.cusip, { value: h.value, shares: h.shares });
-        }
-      }
+      held.push({ fund, now, prev });
       note(null);
-
-      for (const { cusip, name, move } of diffFund(fund, now, prev)) {
-        if (move.estDollarsMoved < MIN_DOLLARS) continue;
-        let sig = issuers.get(cusip);
-        if (!sig) {
-          sig = { name, cusip, ticker: null, priceAtPeriod: null, estBuyPrice: null, buyers: [], sellers: [], score: 0, estDollarsAdded: 0, estDollarsNew: 0 };
-          issuers.set(cusip, sig);
-        }
-        (move.type === "NEW" || move.type === "ADD" ? sig.buyers : sig.sellers).push(move);
-        sig.score += scoreMove(move);
-        sig.estDollarsAdded += (move.type === "NEW" || move.type === "ADD" ? 1 : -1) * move.estDollarsMoved;
-        if (move.type === "NEW") sig.estDollarsNew += move.estDollarsMoved;
-      }
     } catch {
       note("no answer");
+    }
+  }
+
+  const splits = findSplits(held);
+  for (const { fund, now, prev: asFiled } of held) {
+    const prev = inTodaysShares(asFiled, splits);
+    for (const h of now.values()) {
+      const e = qEnd.get(h.cusip);
+      if (e) {
+        e.value += h.value;
+        e.shares += h.shares;
+      } else {
+        qEnd.set(h.cusip, { value: h.value, shares: h.shares });
+      }
+    }
+    for (const h of prev.values()) {
+      const after = now.get(h.cusip);
+      if (after && unclearSplit(h, after)) continue; // its price can't be compared with today's
+      const e = qPrev.get(h.cusip);
+      if (e) {
+        e.value += h.value;
+        e.shares += h.shares;
+      } else {
+        qPrev.set(h.cusip, { value: h.value, shares: h.shares });
+      }
+    }
+
+    for (const { cusip, name, move } of diffFund(fund, now, prev)) {
+      if (move.estDollarsMoved < MIN_DOLLARS) continue;
+      let sig = issuers.get(cusip);
+      if (!sig) {
+        sig = { name, cusip, ticker: null, priceAtPeriod: null, estBuyPrice: null, buyers: [], sellers: [], score: 0, estDollarsAdded: 0, estDollarsNew: 0 };
+        issuers.set(cusip, sig);
+      }
+      (move.type === "NEW" || move.type === "ADD" ? sig.buyers : sig.sellers).push(move);
+      sig.score += scoreMove(move);
+      sig.estDollarsAdded += (move.type === "NEW" || move.type === "ADD" ? 1 : -1) * move.estDollarsMoved;
+      if (move.type === "NEW") sig.estDollarsNew += move.estDollarsMoved;
     }
   }
 

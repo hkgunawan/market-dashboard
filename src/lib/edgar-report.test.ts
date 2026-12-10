@@ -14,7 +14,8 @@ interface Report {
   form?: string;
   period: string;
   filed?: string;
-  shares: Record<string, number>; // company → shares, all at $100
+  shares: Record<string, number>; // company → shares
+  price?: Record<string, number>; // company → price of one share, $100 when not given
   amendment?: "RESTATEMENT" | "NEW HOLDINGS";
 }
 
@@ -25,12 +26,12 @@ const both = (now: Record<string, number>, before: Record<string, number>): Repo
 ];
 
 const cusip = (company: string) => (/^\w{9}$/.test(company) ? company : company.toUpperCase().padEnd(9, "0"));
-const table = (shares: Record<string, number>) =>
+const table = (shares: Record<string, number>, price: Record<string, number> = {}) =>
   `<informationTable>${Object.entries(shares)
     .map(
       ([company, n]) =>
         `<ns1:infoTable><ns1:nameOfIssuer>${company}</ns1:nameOfIssuer><ns1:cusip>${cusip(company)}</ns1:cusip>` +
-        `<ns1:value>${n * 100}</ns1:value><ns1:shrsOrPrnAmt><ns1:sshPrnamt>${n}</ns1:sshPrnamt>` +
+        `<ns1:value>${Math.round(n * (price[company] ?? 100))}</ns1:value><ns1:shrsOrPrnAmt><ns1:sshPrnamt>${n}</ns1:sshPrnamt>` +
         `<ns1:sshPrnamtType>SH</ns1:sshPrnamtType></ns1:shrsOrPrnAmt></ns1:infoTable>`
     )
     .join("")}</informationTable>`;
@@ -81,7 +82,7 @@ function edgar(reports: (cik: number) => Report[], refuse: (url: string) => bool
       return new Response(
         file === "primary_doc.xml"
           ? `<coverPage><amendmentInfo><amendmentType>${report.amendment}</amendmentType></amendmentInfo></coverPage>`
-          : table(report.shares)
+          : table(report.shares, report.price)
       );
     })
   );
@@ -196,6 +197,68 @@ describe("the biggest new positions", () => {
   });
 });
 
+// NVIDIA split 10-for-1 in June 2024: a share closed at $903.56 on 28 March and at $123.54 on
+// 28 June. Every fund that held it had ten times the shares without buying one, and the page
+// counted that as buying 900% more.
+describe("a stock split", () => {
+  const nvidia = (before: number, after: number): Report[] => [
+    { period: Q3, shares: { Nvidia: after }, price: { Nvidia: 123.54 } },
+    { period: Q2, shares: { Nvidia: before }, price: { Nvidia: 903.56 } },
+  ];
+
+  it("is not buying, and the shares before it count ten times", async () => {
+    edgar((cik) =>
+      cik === first.cik
+        ? nvidia(M, 10 * M) // did nothing
+        : cik === second.cik
+          ? nvidia(M, 13 * M) // bought 3 million of the new shares
+          : both({}, {})
+    );
+    const r = await report();
+    expect(bought(r)).toEqual({ Nvidia: [`${second.name} ADD`] });
+    const [s] = r.topAccumulated;
+    expect(s.buyers[0].pctChange).toBeCloseTo(30);
+    expect(s.estDollarsAdded).toBeCloseTo(3 * M * 123.54);
+    expect(s.estBuyPrice).toBeCloseTo((903.56 / 10 + 123.54) / 2); // the price before, in new shares
+  });
+
+  it("that no fund confirms is left out rather than guessed", async () => {
+    // 13 times the shares and a share worth a seventh: a split plus buying, or buying into a crash?
+    edgar((cik) => (cik === first.cik ? nvidia(M, 13 * M) : both({}, {})));
+    expect(bought(await report())).toEqual({});
+  });
+
+  it("is never a fund that bought twice as many shares", async () => {
+    edgar((cik) =>
+      cik === first.cik
+        ? [
+            { period: Q3, shares: { Apple: 2 * M }, price: { Apple: 105 } },
+            { period: Q2, shares: { Apple: M } },
+          ]
+        : both({}, {})
+    );
+    expect(bought(await report())).toEqual({ Apple: [`${first.name} ADD`] });
+  });
+
+  it("is not there when another fund still has the same number of shares", async () => {
+    // a crash of 30% and a fund that doubled exactly: but a split would have changed every fund
+    edgar((cik) =>
+      cik === first.cik
+        ? [
+            { period: Q3, shares: { Tesla: 2 * M }, price: { Tesla: 70 } },
+            { period: Q2, shares: { Tesla: M } },
+          ]
+        : cik === second.cik
+          ? [
+              { period: Q3, shares: { Tesla: 5 * M }, price: { Tesla: 70 } },
+              { period: Q2, shares: { Tesla: 5 * M } },
+            ]
+          : both({}, {})
+    );
+    expect(bought(await report())).toEqual({ Tesla: [`${first.name} ADD`] });
+  });
+});
+
 describe("the ticker of a company", () => {
   it("comes from its number, and foreign companies have another kind of number", async () => {
     edgar(() => both({ N3167Y103: 2 * M, "037833100": 3 * M }, {}));
@@ -212,7 +275,7 @@ describe("the saved report", () => {
     edgar(() => both({ New: 2 * M }, {}));
     const r = await report();
     expect({ version: REPORT_VERSION, report: Object.keys(r), company: Object.keys(r.topNewPositions[0]) }).toEqual({
-      version: 1,
+      version: 2,
       report: ["asOfPeriod", "comparedTo", "generatedAt", "funds", "topAccumulated", "topNewPositions"],
       company: [
         "name", "cusip", "ticker", "priceAtPeriod", "estBuyPrice",
