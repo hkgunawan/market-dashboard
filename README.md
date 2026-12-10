@@ -66,10 +66,11 @@ I trade by the Supertrend turns that the site draws, so the site should say whet
 - 0.1% cost for each buy and each sell. Long only: in the market while the trend is up, in cash while it is down.
 - **One setting, the one I use** (10, 3). No search for the best one: a setting picked to fit the past only describes the past.
 - Holding is always shown next to it, on the same days and with the same costs.
+- **And $100 every month.** The same days also show a plan with no timing at all: $100 bought at the first open of every month, with the same cost, never sold. Its % a year is money-weighted (each $100 counts from the day it went in), so it is not the same measure as holding's. It isn't there because it wins: when the money is already there, putting it all in at once did better about two times in three in [Vanguard's study](https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf). It is there because pay comes once a month, and the line shows how far below the money put in it fell on the way.
 
 The first run, on 6 December 2026, was not kind to my rule. On 103 US stocks, trading the turns made more than holding on only 7. It did have a smaller worst drop on 89 of them (median −49% against −64%), but a typical stock lost 57% of its trades. On Bitcoin since 2018 the turns did better: 22.8% a year against 16.4%. The Flips page counts this again every night, from the data of that day.
 
-The test flatters holding in one way: today's list only has the companies that survived. It also leaves out dividends and interest on cash. It is past data, not a forecast.
+The test flatters holding and the monthly buys in one way: today's list only has the companies that survived. It also leaves out dividends and interest on cash. It is past data, not a forecast.
 
 ## Jobs that say when they are broken
 

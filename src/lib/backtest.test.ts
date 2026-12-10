@@ -1,5 +1,13 @@
 import { describe, it, expect } from "vitest";
-import { backtestFlips, positionsFromTrend, simulate, COST_PER_SIDE, WARMUP_BARS } from "./backtest";
+import {
+  backtestFlips,
+  monthlyBuys,
+  positionsFromTrend,
+  simulate,
+  COST_PER_SIDE,
+  MONTHLY_AMOUNT,
+  WARMUP_BARS,
+} from "./backtest";
 import { heikinAshi, supertrend, type Bar } from "./indicators";
 
 const DAY = 86_400;
@@ -137,5 +145,74 @@ describe("backtestFlips", () => {
     const result = backtestFlips(bars)!;
     expect(result.hold.from).toBe(new Date(bars[WARMUP_BARS].time * 1000).toISOString().slice(0, 10));
     expect(result.hold.to).toBe(new Date(bars[699].time * 1000).toISOString().slice(0, 10));
+  });
+
+  it("comes with the monthly buys, on the same days as holding", () => {
+    const bars = walk(700);
+    const result = backtestFlips(bars)!;
+    expect(result.monthly).toEqual(monthlyBuys(bars, WARMUP_BARS));
+    expect([result.monthly!.from, result.monthly!.to]).toEqual([result.hold.from, result.hold.to]);
+  });
+});
+
+// Bars on named days, from [day, open, close].
+function onDays(rows: [string, number, number][]): Bar[] {
+  return rows.map(([day, open, close]) => ({
+    time: Date.parse(`${day}T00:00:00Z`) / 1000,
+    open,
+    high: Math.max(open, close),
+    low: Math.min(open, close),
+    close,
+  }));
+}
+
+const monthOf = (b: Bar) => new Date(b.time * 1000).toISOString().slice(0, 7);
+
+describe("monthlyBuys", () => {
+  it("buys $100 at the first open of every month, starting on the first test day", () => {
+    const bars = onDays([
+      ["2026-01-29", 50, 50], // before the test: not bought
+      ["2026-01-30", 10, 10], // first test day: 99.9 / 10 = 9.99 units for $100
+      ["2026-02-02", 8, 8], // first trading day of February: 12.4875 more, $200 in
+      ["2026-02-03", 8, 6], // 22.4775 units × 6 = $134.87 against $200: the worst close
+      ["2026-02-27", 6, 9],
+      ["2026-03-02", 10, 11], // March: 9.99 more, 32.4675 units × 11 = $357.14 against $300
+    ]);
+    const r = monthlyBuys(bars, 1);
+    expect(r).toMatchObject({ from: "2026-01-30", to: "2026-03-02", putIn: 300, worstOn: "2026-02-03" });
+    expect(r.worth).toBeCloseTo(32.4675 * 11, 2);
+    expect(r.worstVsPutIn).toBeCloseTo((22.4775 * 6) / 200 - 1, 4);
+  });
+
+  it("gives the yearly rate that grows every $100, from its own day, into what it is worth", () => {
+    const bars = walk(900);
+    const r = monthlyBuys(bars, WARMUP_BARS);
+    const test = bars.slice(WARMUP_BARS);
+    const buyDays = test.filter((b, i) => i === 0 || monthOf(b) !== monthOf(test[i - 1]));
+    const end = test[test.length - 1].time;
+    const grown = buyDays.reduce((sum, b) => sum + MONTHLY_AMOUNT * (1 + r.perYear) ** ((end - b.time) / DAY / 365.25), 0);
+    expect(r.putIn).toBe(buyDays.length * MONTHLY_AMOUNT);
+    expect(grown / r.worth).toBeCloseTo(1, 4);
+  });
+
+  it.each([0.2, -0.5])("earns about the price's own %s a year when it moves at a steady rate", (rate) => {
+    // every calendar day, like a coin
+    const bars = Array.from({ length: 900 }, (_, i): Bar => {
+      const price = 100 * (1 + rate) ** (i / 365.25);
+      return { time: T0 + i * DAY, open: price, high: price, low: price, close: price };
+    });
+    const r = monthlyBuys(bars, WARMUP_BARS);
+    expect(r.perYear).toBeLessThan(rate); // the 0.1% of every buy
+    expect(r.perYear).toBeCloseTo(rate, 2);
+  });
+
+  it("is only the cost below the money put in when the price never falls", () => {
+    const bars = Array.from({ length: 900 }, (_, i): Bar => {
+      const price = 100 + i;
+      return { time: T0 + i * DAY, open: price, high: price, low: price, close: price };
+    });
+    const r = monthlyBuys(bars, WARMUP_BARS);
+    expect(r.worstVsPutIn).toBeCloseTo(-COST_PER_SIDE, 6);
+    expect(r.worstOn).toBe(r.from);
   });
 });

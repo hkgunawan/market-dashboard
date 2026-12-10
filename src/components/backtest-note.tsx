@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Backtest } from "@/lib/backtest";
-import { monthYear, percent } from "@/lib/format";
+import { dollars, monthYear, percent } from "@/lib/format";
 
 interface Answer {
   backtest: Backtest | null;
@@ -42,6 +42,7 @@ export default function BacktestNote({ symbol, type }: { symbol: string; type: "
   }
 
   const flips = type === "ha" ? bt.ha : bt.candles;
+  const m = bt.monthly; // missing until the first scan that writes it
   const num = "text-[#e6edf3]";
   return (
     <section className="mt-3 border-t border-[#21262d] pt-3 font-mono text-xs leading-relaxed text-[#8b949e]">
@@ -63,11 +64,31 @@ export default function BacktestNote({ symbol, type }: { symbol: string; type: "
           <span className={num}>{percent(bt.hold.perYear)}</span> a year · worst drop{" "}
           <span className={num}>{percent(bt.hold.worstDrop, 0)}</span>
         </span>
+        {m && (
+          <>
+            <span className="text-[#7d8590]">$100/month</span>
+            <span>
+              <span className={num}>{dollars(m.putIn)}</span> put in · worth <span className={num}>{dollars(m.worth)}</span> ·{" "}
+              <span className={num}>{percent(m.perYear)}</span> a year ·{" "}
+              {m.worstVsPutIn < 0 ? (
+                <>
+                  at worst <span className={num}>{percent(-m.worstVsPutIn, 0)}</span> below the money put in{" "}
+                  <span className="whitespace-nowrap">({monthYear(m.worstOn)})</span>
+                </>
+              ) : (
+                "never below the money put in"
+              )}
+            </span>
+          </>
+        )}
       </div>
       <p className="mt-1 text-[#7d8590]">
         Bought at the next open after the daily trend turned up, sold at the next open after it turned down, 0.1%
-        cost each way. The scan only has symbols that are still around, which flatters holding. Past data, not a
-        forecast.
+        cost each way.
+        {m &&
+          " $100/month buys at the first open of every month and never sells. Its % a year counts each $100 from the day it went in, a different measure from holding's."}{" "}
+        The scan only has symbols that are still around, which flatters holding{m ? " and the monthly buys" : ""}. Past
+        data, not a forecast.
       </p>
     </section>
   );

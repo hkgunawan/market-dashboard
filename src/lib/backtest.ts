@@ -39,6 +39,27 @@ export interface Backtest {
   ha: BacktestResult;
   /** Bought at the first open of the test and kept. */
   hold: BacktestResult;
+  /** MONTHLY_AMOUNT at the first open of every month. Missing in files from before 10 Dec 2026. */
+  monthly?: MonthlyBuys;
+}
+
+/** Dollars put in each month: a round sum that is easy to read, nothing more. */
+export const MONTHLY_AMOUNT = 100;
+
+export interface MonthlyBuys {
+  /** First buy and last close, YYYY-MM-DD (UTC): the same days as the other results. */
+  from: string;
+  to: string;
+  /** Dollars put in. */
+  putIn: number;
+  /** Dollars it was worth at the last close. */
+  worth: number;
+  /** Money-weighted: the yearly rate that grows each payment, from its own day, into `worth`.
+   *  Not the same measure as holding's perYear, which counts all the money from the first day. */
+  perYear: number;
+  /** The lowest close against the money put in by then: -0.4 is 40% below it. */
+  worstVsPutIn: number;
+  worstOn: string;
 }
 
 /** 1 = in the market after this bar's close, 0 = out. Warm-up (null) counts as out. */
@@ -112,6 +133,60 @@ export function simulate(bars: Bar[], positions: (0 | 1)[] | null, from: number)
   };
 }
 
+/**
+ * MONTHLY_AMOUNT at bar `from` and at the first open of every month after it, never sold: no
+ * timing at all, the plan of someone who saves part of a salary. Same cost as a trade.
+ */
+export function monthlyBuys(bars: Bar[], from: number): MonthlyBuys {
+  const end = bars[bars.length - 1].time;
+  let units = 0;
+  let putIn = 0;
+  let worstVsPutIn = Infinity;
+  let worstOn = "";
+  let month = "";
+  const yearsLeft: number[] = []; // from each buy to the last close
+  for (let i = from; i < bars.length; i++) {
+    const bar = bars[i];
+    const day = isoDay(bar.time);
+    if (day.slice(0, 7) !== month) {
+      month = day.slice(0, 7);
+      units += (MONTHLY_AMOUNT * (1 - COST_PER_SIDE)) / bar.open;
+      putIn += MONTHLY_AMOUNT;
+      yearsLeft.push((end - bar.time) / DAY / 365.25);
+    }
+    const vs = (units * bar.close) / putIn - 1;
+    if (vs < worstVsPutIn) {
+      worstVsPutIn = vs;
+      worstOn = day;
+    }
+  }
+  const worth = units * bars[bars.length - 1].close;
+  return {
+    from: isoDay(bars[from].time),
+    to: isoDay(end),
+    putIn,
+    worth: Math.round(worth * 100) / 100,
+    perYear: round(moneyWeighted(yearsLeft, worth)),
+    worstVsPutIn: round(worstVsPutIn),
+    worstOn,
+  };
+}
+
+// The yearly rate r at which every payment, grown by (1 + r) for its years, adds up to `worth`.
+// That sum only rises with r, so halving the range always closes in on the answer.
+function moneyWeighted(yearsLeft: number[], worth: number): number {
+  const grown = (r: number) => yearsLeft.reduce((sum, t) => sum + MONTHLY_AMOUNT * (1 + r) ** t, 0);
+  let lo = -0.9999;
+  let hi = 1;
+  while (grown(hi) < worth && hi < 1e6) hi *= 2;
+  for (let i = 0; i < 200; i++) {
+    const mid = (lo + hi) / 2;
+    if (grown(mid) < worth) lo = mid;
+    else hi = mid;
+  }
+  return (lo + hi) / 2;
+}
+
 /** null when the history is too short, or when a price can't be right. */
 export function backtestFlips(bars: Bar[]): Backtest | null {
   if (bars.length <= WARMUP_BARS) return null;
@@ -126,5 +201,6 @@ export function backtestFlips(bars: Bar[]): Backtest | null {
     candles: simulate(bars, candles, WARMUP_BARS),
     ha: simulate(bars, ha, WARMUP_BARS), // real bars: the HA series only decides
     hold: simulate(bars, null, WARMUP_BARS),
+    monthly: monthlyBuys(bars, WARMUP_BARS),
   };
 }

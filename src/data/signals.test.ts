@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import signals from "./signals.json";
 import { UNIVERSE } from "@/lib/universe";
 import type { SignalsFile } from "@/lib/flips";
+import { MONTHLY_AMOUNT } from "@/lib/backtest";
 
 const data = signals as SignalsFile;
 
@@ -39,7 +40,8 @@ describe("signals.json", () => {
 
   it("has sane backtest numbers where there are any", () => {
     for (const s of tested) {
-      for (const [rule, r] of Object.entries(s.backtest!)) {
+      for (const rule of ["candles", "ha", "hold"] as const) {
+        const r = s.backtest![rule];
         const at = `${s.symbol} ${rule}`;
         expect(r.from < r.to, at).toBe(true);
         expect(r.to, at).toBe(s.asOf); // tested to the same day as the signal
@@ -59,6 +61,28 @@ describe("signals.json", () => {
   it.skipIf(tested.length === 0)("has a backtest for nearly every symbol once the scan writes them", () => {
     // only a symbol with less than about two years of history may miss it
     expect(tested.length / data.symbols.length).toBeGreaterThanOrEqual(0.9);
+  });
+
+  // The monthly buys start with the first scan after 10 Dec 2026.
+  const monthly = tested.filter((s) => s.backtest!.monthly);
+
+  it("has sane monthly-buy numbers where there are any", () => {
+    for (const s of monthly) {
+      const m = s.backtest!.monthly!;
+      expect([m.from, m.to], s.symbol).toEqual([s.backtest!.hold.from, s.backtest!.hold.to]);
+      expect(m.putIn, s.symbol).toBeGreaterThan(0);
+      expect(m.putIn % MONTHLY_AMOUNT, s.symbol).toBe(0);
+      expect(Number.isFinite(m.worth) && m.worth >= 0, s.symbol).toBe(true);
+      expect(Number.isFinite(m.perYear) && m.perYear > -1, s.symbol).toBe(true);
+      // the last close is one of the days, so the worst can't be better than it (less rounding)
+      expect(m.worstVsPutIn, s.symbol).toBeLessThanOrEqual(m.worth / m.putIn - 1 + 1e-4);
+      expect(m.worstVsPutIn, s.symbol).toBeGreaterThanOrEqual(-1);
+      expect(m.from <= m.worstOn && m.worstOn <= m.to, s.symbol).toBe(true);
+    }
+  });
+
+  it.skipIf(monthly.length === 0)("has the monthly buys in every backtest once the scan writes them", () => {
+    expect(monthly.length).toBe(tested.length);
   });
 
   // Crypto and the US listings keep different calendars, so they must be
