@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { FUNDS, REPORT_VERSION, buildSmartMoneyReport, quarterBefore } from "./edgar";
+import saved from "@/data/smart-money.json";
+import { FUNDS, buildSmartMoneyReport, quarterBefore } from "./edgar";
 
 // On 4 December 2026 the page said "What 10 famous funds accumulated in the quarter ending
 // 2026-09-30". But it compared the two newest reports of each fund, whatever their quarter.
@@ -271,17 +272,13 @@ describe("the ticker of a company", () => {
 });
 
 describe("the saved report", () => {
-  it("gets a new version when its fields change: the page can't read an old one", async () => {
+  // The page reads the file, so a new field is only there after: npm run smart-money
+  it("has the same fields as a new one", async () => {
     edgar(() => both({ New: 2 * M }, {}));
     const r = await report();
-    expect({ version: REPORT_VERSION, report: Object.keys(r), company: Object.keys(r.topNewPositions[0]) }).toEqual({
-      version: 2,
-      report: ["asOfPeriod", "comparedTo", "generatedAt", "funds", "topAccumulated", "topNewPositions"],
-      company: [
-        "name", "cusip", "ticker", "priceAtPeriod", "estBuyPrice",
-        "buyers", "sellers", "score", "estDollarsAdded", "estDollarsNew",
-      ],
-    });
+    expect(Object.keys(saved)).toEqual(Object.keys(r));
+    expect(Object.keys(saved.topNewPositions[0])).toEqual(Object.keys(r.topNewPositions[0]));
+    expect(Object.keys(saved.topNewPositions[0].buyers[0])).toEqual(Object.keys(r.topNewPositions[0].buyers[0]));
   });
 });
 

@@ -2,7 +2,7 @@
 // Compares the holdings of each fund at the end of two quarters, the same two for every
 // fund, to find what it accumulated, then aggregates across funds.
 // EDGAR asks for a descriptive User-Agent and ≤10 req/s; we fetch sequentially. That takes
-// about 10 seconds, so the route keeps the finished report for a day.
+// 10 to 20 seconds, so a daily job saves the report as src/data/smart-money.json.
 
 import { searchSymbol } from "./finnhub";
 import { retry } from "./retry";
@@ -57,12 +57,6 @@ export interface IssuerSignal {
   /** Only what funds bought that didn't own the stock a quarter ago. */
   estDollarsNew: number;
 }
-
-/**
- * Finished reports are kept for a day, also over a deployment. Raise this when the report or the
- * way it is made changes, or visitors still get the old one.
- */
-export const REPORT_VERSION = 2;
 
 export interface SmartMoneyReport {
   asOfPeriod: string; // e.g. "2026-03-31"

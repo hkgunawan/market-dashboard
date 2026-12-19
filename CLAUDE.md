@@ -20,7 +20,7 @@ Tell me what you did not check. Green is not proof: the brief job was green 80 t
 npm run lint
 npm test             # no network, takes seconds
 npm run build        # CI does not run this one
-git pull --rebase    # two jobs commit to main every day
+git pull --rebase    # up to three jobs commit to main every day
 ```
 
 If something visible changed, look at it on a computer and at 390 px, the width of a phone. A wide table scrolls inside its own box, never the whole page. The site is dark for everyone. After a change to the chart, look at one where the trend turns several times: with a single turn, drawing bugs stay hidden.

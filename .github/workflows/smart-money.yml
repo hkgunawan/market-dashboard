@@ -1,0 +1,92 @@
+name: Update smart money
+
+# Rebuilds src/data/smart-money.json from the newest 13F filings once a day and commits it if
+# something changed, which triggers Vercel's auto-deploy. Runs at 03:20 UTC: the SEC takes
+# filings until 22:00 in New York, so the day is complete, and the scan (23:30 UTC) and the
+# brief (00:15 UTC) are normally done.
+#
+# If the SEC doesn't answer, build-smart-money.ts tries again, then fails and writes nothing.
+# The page keeps the last good report.
+
+on:
+  schedule:
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write # so a persistent failure can raise (and later close) an alert
+
+jobs:
+  smart-money:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60 # up to four tries, with waits of 1, 5 and 15 minutes between them
+    concurrency:
+      group: smart-money
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Build the report
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }} # optional, finds a few more tickers
+        run: npm run smart-money
+
+      - name: Sanity-check
+        run: npm test
+
+      - name: Commit if the report changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- src/data/smart-money.json; then
+            echo "No change — nothing to deploy."
+          else
+            git add src/data/smart-money.json
+            git commit -m "chore: new fund holdings"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push
+          fi
+
+      - name: Raise an alert issue on failure
+        # `failure()` alone does NOT fire when a job is CANCELLED, and exceeding
+        # timeout-minutes cancels rather than fails — same trap as scan.yml.
+        if: failure() || cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "🟠 Smart money update is failing"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --state open --limit 100 --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
+          body="The scheduled \`smart-money.yml\` run failed. The Smart money page keeps its last good report, so nothing is broken for readers, but a new filing would be missing.
+
+          Failed run: $RUN_URL
+
+          - **Build the report**: the SEC didn't send all filings in four tries over about 20 minutes. One bad day is harmless.
+          - **Any other step**: something structural broke, such as \`npm ci\` or a test.
+
+          This issue closes itself automatically once a run succeeds."
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "Still failing — $RUN_URL"
+          else
+            gh issue create --title "$TITLE" --body "$body"
+          fi
+
+      - name: Close the alert issue once healthy again
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "🟠 Smart money update is failing"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          existing=$(gh issue list --state open --limit 100 --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
+          if [ -n "$existing" ]; then
+            gh issue close "$existing" --comment "Recovered — the update succeeded in $RUN_URL"
+          fi

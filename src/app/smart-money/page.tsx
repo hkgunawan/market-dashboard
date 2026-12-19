@@ -122,13 +122,13 @@ export default function SmartMoney() {
 
       {failed && (
         <p className="py-12 text-center font-mono text-sm text-[#d29922]">
-          The SEC, the source of these filings, doesn&apos;t answer at the moment. Please try again in a few minutes.
+          The report doesn&apos;t load at the moment. Please try again in a few minutes.
         </p>
       )}
 
       {!report && !failed && (
         <div className="py-16 text-center font-mono text-sm text-[#8b949e]">
-          <p>reading 13F filings from SEC EDGAR…</p>
+          <p>loading the report…</p>
           <div className="mx-auto mt-6 h-1 w-48 animate-pulse rounded bg-[#21262d]" />
         </div>
       )}
@@ -271,7 +271,6 @@ export default function SmartMoney() {
                 >
                   {f.name}
                   {f.missing === "not filed" && " · no report for this quarter"}
-                  {f.missing === "no answer" && " · the SEC didn't send its report, please try again later"}
                 </span>
               ))}
             </div>

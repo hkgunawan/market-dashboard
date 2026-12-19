@@ -1,0 +1,1315 @@
+{
+  "asOfPeriod": "2026-09-30",
+  "comparedTo": "2026-06-30",
+  "generatedAt": "2026-12-19T05:53:13.039Z",
+  "funds": [
+    {
+      "name": "Berkshire Hathaway",
+      "manager": "Greg Abel",
+      "missing": null
+    },
+    {
+      "name": "Pershing Square",
+      "manager": "Bill Ackman",
+      "missing": null
+    },
+    {
+      "name": "Duquesne Family Office",
+      "manager": "Stanley Druckenmiller",
+      "missing": null
+    },
+    {
+      "name": "Appaloosa",
+      "manager": "David Tepper",
+      "missing": null
+    },
+    {
+      "name": "Third Point",
+      "manager": "Dan Loeb",
+      "missing": null
+    },
+    {
+      "name": "Baupost Group",
+      "manager": "Seth Klarman",
+      "missing": null
+    },
+    {
+      "name": "Soros Fund Management",
+      "manager": "Soros family office",
+      "missing": null
+    },
+    {
+      "name": "Coatue Management",
+      "manager": "Philippe Laffont",
+      "missing": null
+    },
+    {
+      "name": "Tiger Global",
+      "manager": "Chase Coleman",
+      "missing": null
+    }
+  ],
+  "topAccumulated": [
+    {
+      "name": "NVIDIA CORPORATION",
+      "cusip": "67066G104",
+      "ticker": "NVDA",
+      "priceAtPeriod": 228.37999993985207,
+      "estBuyPrice": 214.23499995858737,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "ADD",
+          "pctChange": 31.147540983606557,
+          "sharesNow": 2000000,
+          "sharesPrev": 1525000,
+          "estDollarsMoved": 108480500
+        },
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 1500000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 342570000
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 3.251801716773212,
+          "sharesNow": 6252100,
+          "sharesPrev": 6055197,
+          "estDollarsMoved": 44968707.108506106
+        },
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "ADD",
+          "pctChange": 7.154596311578063,
+          "sharesNow": 12000000,
+          "sharesPrev": 11198773,
+          "estDollarsMoved": 182984222.26
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "TRIM",
+          "pctChange": -19.331789768324356,
+          "sharesNow": 858822,
+          "sharesPrev": 1064635,
+          "estDollarsMoved": 47003572.85372755
+        }
+      ],
+      "score": 5,
+      "estDollarsAdded": 631999856.5147785,
+      "estDollarsNew": 342570000
+    },
+    {
+      "name": "INTEL CORP",
+      "cusip": "458140100",
+      "ticker": "INTC",
+      "priceAtPeriod": 120.22999996711974,
+      "estBuyPrice": 129.92999996196187,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "ADD",
+          "pctChange": 2730,
+          "sharesNow": 2830000,
+          "sharesPrev": 100000,
+          "estDollarsMoved": 328227900
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 29.528053851584406,
+          "sharesNow": 15652205,
+          "sharesPrev": 12084027,
+          "estDollarsMoved": 429002040.67783856
+        },
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "ADD",
+          "pctChange": 30.373199081052228,
+          "sharesNow": 5544368,
+          "sharesPrev": 4252690,
+          "estDollarsMoved": 155298446.02386963
+        }
+      ],
+      "sellers": [],
+      "score": 4.5,
+      "estDollarsAdded": 912528386.7017082,
+      "estDollarsNew": 0
+    },
+    {
+      "name": "SPACE EXPLORATION TECHN CORP",
+      "cusip": "84615Q103",
+      "ticker": "SPCX",
+      "priceAtPeriod": 148.45997108511935,
+      "estBuyPrice": 159.65998555031473,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "ADD",
+          "pctChange": 1625.9239999999998,
+          "sharesNow": 3883329,
+          "sharesPrev": 225000,
+          "estDollarsMoved": 524300737.0169764
+        },
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "ADD",
+          "pctChange": 443.42211013496666,
+          "sharesNow": 980415,
+          "sharesPrev": 180415,
+          "estDollarsMoved": 120688000.0815981
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 4.819397708624927,
+          "sharesNow": 19456346,
+          "sharesPrev": 18561780,
+          "estDollarsMoved": 134954226.73425224
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 779942963.8328267,
+      "estDollarsNew": 0
+    },
+    {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": "META",
+      "priceAtPeriod": 725.1800001866828,
+      "estBuyPrice": 644.2350000316669,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 655000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 474992899.99999994
+        },
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "ADD",
+          "pctChange": 595.7430198383541,
+          "sharesNow": 151505,
+          "sharesPrev": 21776,
+          "estDollarsMoved": 94076876.30562688
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 78.7171502679284,
+          "sharesNow": 4514481,
+          "sharesPrev": 2526048,
+          "estDollarsMoved": 1441971843.5654483
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "TRIM",
+          "pctChange": -11.350311727369494,
+          "sharesNow": 2833299,
+          "sharesPrev": 3196062,
+          "estDollarsMoved": 263068472.3630464
+        },
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "TRIM",
+          "pctChange": -22.22222222222222,
+          "sharesNow": 525000,
+          "sharesPrev": 675000,
+          "estDollarsMoved": 108776999.99999999
+        },
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "TRIM",
+          "pctChange": -20.361542657570542,
+          "sharesNow": 2248337,
+          "sharesPrev": 2823180,
+          "estDollarsMoved": 416864646.8269294
+        }
+      ],
+      "score": 3.5,
+      "estDollarsAdded": 1222331500.6810994,
+      "estDollarsNew": 474992899.99999994
+    },
+    {
+      "name": "INTERCONTINENTAL EXCHANGE IN",
+      "cusip": "45866F104",
+      "ticker": "ICE",
+      "priceAtPeriod": 152.0300000682197,
+      "estBuyPrice": 152.0300000682197,
+      "buyers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 6635899,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1008855725
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 6556771,
+          "sharesPrev": 0,
+          "estDollarsMoved": 996825896
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 2005681621,
+      "estDollarsNew": 2005681621
+    },
+    {
+      "name": "SK HYNIX INC",
+      "cusip": "78392B206",
+      "ticker": "SKHY",
+      "priceAtPeriod": 184.149999969462,
+      "estBuyPrice": 184.149999969462,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 325000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 59848750
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 9498822,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1749208071
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 1809056821,
+      "estDollarsNew": 1809056821
+    },
+    {
+      "name": "SHOPIFY INC",
+      "cusip": "82509L107",
+      "ticker": "SHOP",
+      "priceAtPeriod": 148.2999999875298,
+      "estBuyPrice": 148.2999999875298,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 222745,
+          "sharesPrev": 0,
+          "estDollarsMoved": 33033084.000000004
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 7796372,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1156201967
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 1189235051,
+      "estDollarsNew": 1189235051
+    },
+    {
+      "name": "MICROSOFT CORP",
+      "cusip": "594918104",
+      "ticker": "MSFT",
+      "priceAtPeriod": 512.8999999775482,
+      "estBuyPrice": 442.9599999689466,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 450000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 230805000
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 119.93254345699118,
+          "sharesNow": 6458119,
+          "sharesPrev": 2936409,
+          "estDollarsMoved": 1806285058.9454684
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "TRIM",
+          "pctChange": -34.510136577553716,
+          "sharesNow": 4064779,
+          "sharesPrev": 6206730,
+          "estDollarsMoved": 1098606667.8473046
+        },
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "TRIM",
+          "pctChange": -35.69228987582315,
+          "sharesNow": 122166,
+          "sharesPrev": 189971,
+          "estDollarsMoved": 34777184.2779906
+        }
+      ],
+      "score": 2.5,
+      "estDollarsAdded": 903706206.8201733,
+      "estDollarsNew": 230805000
+    },
+    {
+      "name": "MICRON TECHNOLOGY INC",
+      "cusip": "595112103",
+      "ticker": "MU",
+      "priceAtPeriod": 1065.1100001337588,
+      "estBuyPrice": 1109.7000001405563,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "ADD",
+          "pctChange": 28.205128205128204,
+          "sharesNow": 1250000,
+          "sharesPrev": 975000,
+          "estDollarsMoved": 292905250
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 4.218671284985468,
+          "sharesNow": 3274831,
+          "sharesPrev": 3142269,
+          "estDollarsMoved": 141193111.84388262
+        }
+      ],
+      "sellers": [],
+      "score": 2.5,
+      "estDollarsAdded": 434098361.8438826,
+      "estDollarsNew": 0
+    },
+    {
+      "name": "APPLIED MATLS INC",
+      "cusip": "038222105",
+      "ticker": "AMAT",
+      "priceAtPeriod": 511.3799999932687,
+      "estBuyPrice": 617.1899999966344,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 225000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 115060500
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 7.180781315600419,
+          "sharesNow": 4516044,
+          "sharesPrev": 4213483,
+          "estDollarsMoved": 154723644.19875914
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "TRIM",
+          "pctChange": -26.396480844989306,
+          "sharesNow": 1201364,
+          "sharesPrev": 1632210,
+          "estDollarsMoved": 220326027.3652382
+        }
+      ],
+      "score": 2.5,
+      "estDollarsAdded": 49458116.83352095,
+      "estDollarsNew": 115060500
+    },
+    {
+      "name": "LAM RESEARCH CORP",
+      "cusip": "512807306",
+      "ticker": "LRCX",
+      "priceAtPeriod": 328.50999998509144,
+      "estBuyPrice": 380.19580347815,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "ADD",
+          "pctChange": 63.39869281045751,
+          "sharesNow": 625000,
+          "sharesPrev": 382500,
+          "estDollarsMoved": 79663675
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 5.130770696459066,
+          "sharesNow": 9926030,
+          "sharesPrev": 9441603,
+          "estDollarsMoved": 159139113.7553589
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "TRIM",
+          "pctChange": -30.667220905991634,
+          "sharesNow": 2193339,
+          "sharesPrev": 3163495,
+          "estDollarsMoved": 318705947.60865515
+        }
+      ],
+      "score": 2,
+      "estDollarsAdded": -79903158.85329625,
+      "estDollarsNew": 0
+    },
+    {
+      "name": "SALESFORCE INC",
+      "cusip": "79466L302",
+      "ticker": "CRM",
+      "priceAtPeriod": 229.57000001234923,
+      "estBuyPrice": 229.57000001234923,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 8032477,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1844015745
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 1844015745,
+      "estDollarsNew": 1844015745
+    },
+    {
+      "name": "ALCON AG",
+      "cusip": "H01301128",
+      "ticker": "ALC",
+      "priceAtPeriod": 64.75,
+      "estBuyPrice": 64.75,
+      "buyers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 14736308,
+          "sharesPrev": 0,
+          "estDollarsMoved": 954175943
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 954175943,
+      "estDollarsNew": 954175943
+    },
+    {
+      "name": "BENDING SPOONS SPA",
+      "cusip": "T19377109",
+      "ticker": "BSP",
+      "priceAtPeriod": 33.320000009349066,
+      "estBuyPrice": 33.320000009349066,
+      "buyers": [
+        {
+          "fund": "Berkshire Hathaway",
+          "manager": "Greg Abel",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 20689655,
+          "sharesPrev": 0,
+          "estDollarsMoved": 689379305
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 689379305,
+      "estDollarsNew": 689379305
+    },
+    {
+      "name": "UNUM GROUP",
+      "cusip": "91529Y106",
+      "ticker": "UNM",
+      "priceAtPeriod": 87.73,
+      "estBuyPrice": 87.73,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 5000000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 438650000
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 438650000,
+      "estDollarsNew": 438650000
+    },
+    {
+      "name": "FERRARI N V",
+      "cusip": "N3167Y103",
+      "ticker": "RACE",
+      "priceAtPeriod": 392.85,
+      "estBuyPrice": 392.85,
+      "buyers": [
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 602700,
+          "sharesPrev": 0,
+          "estDollarsMoved": 236770695
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 236770695,
+      "estDollarsNew": 236770695
+    },
+    {
+      "name": "OKTA INC",
+      "cusip": "679295105",
+      "ticker": "OKTA",
+      "priceAtPeriod": 209.10999972794792,
+      "estBuyPrice": 209.10999972794792,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 882184,
+          "sharesPrev": 0,
+          "estDollarsMoved": 184473496
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 184473496,
+      "estDollarsNew": 184473496
+    },
+    {
+      "name": "ORACLE CORP",
+      "cusip": "68389X105",
+      "ticker": "ORCL",
+      "priceAtPeriod": 137.30000031899655,
+      "estBuyPrice": 137.30000031899655,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 1253932,
+          "sharesPrev": 0,
+          "estDollarsMoved": 172164864
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 172164864,
+      "estDollarsNew": 172164864
+    },
+    {
+      "name": "CASEYS GEN STORES INC",
+      "cusip": "147528103",
+      "ticker": "CASY",
+      "priceAtPeriod": 608.46,
+      "estBuyPrice": 608.46,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 185000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 112565100
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 112565100,
+      "estDollarsNew": 112565100
+    },
+    {
+      "name": "MARKETAXESS HLDGS INC",
+      "cusip": "57060D108",
+      "ticker": "MKTX",
+      "priceAtPeriod": 163.92000065465913,
+      "estBuyPrice": 163.92000065465913,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 488804,
+          "sharesPrev": 0,
+          "estDollarsMoved": 80124752
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 80124752,
+      "estDollarsNew": 80124752
+    },
+    {
+      "name": "QUANTA SVCS INC",
+      "cusip": "74762E102",
+      "ticker": "PWR",
+      "priceAtPeriod": 642.5100041533489,
+      "estBuyPrice": 642.5100041533489,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 110754,
+          "sharesPrev": 0,
+          "estDollarsMoved": 71160553
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 71160553,
+      "estDollarsNew": 71160553
+    },
+    {
+      "name": "EXPEDIA GROUP INC",
+      "cusip": "30212P303",
+      "ticker": "EXPE",
+      "priceAtPeriod": 263.3599978746297,
+      "estBuyPrice": 263.3599978746297,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 225843,
+          "sharesPrev": 0,
+          "estDollarsMoved": 59478011.99999999
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 59478011.99999999,
+      "estDollarsNew": 59478011.99999999
+    },
+    {
+      "name": "AES CORP",
+      "cusip": "00130H105",
+      "ticker": "AES",
+      "priceAtPeriod": 14.899999889745992,
+      "estBuyPrice": 14.899999889745992,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 3627986,
+          "sharesPrev": 0,
+          "estDollarsMoved": 54056991
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 54056991,
+      "estDollarsNew": 54056991
+    },
+    {
+      "name": "MODINE MFG CO",
+      "cusip": "607828100",
+      "ticker": "MOD",
+      "priceAtPeriod": 187.20000070681618,
+      "estBuyPrice": 187.20000070681618,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 282959,
+          "sharesPrev": 0,
+          "estDollarsMoved": 52969925
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 52969925,
+      "estDollarsNew": 52969925
+    },
+    {
+      "name": "ISHARES TR",
+      "cusip": "46432F842",
+      "ticker": "IEFA",
+      "priceAtPeriod": 96.88000055955906,
+      "estBuyPrice": 96.88000055955906,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 500394,
+          "sharesPrev": 0,
+          "estDollarsMoved": 48478171
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 48478171,
+      "estDollarsNew": 48478171
+    }
+  ],
+  "topNewPositions": [
+    {
+      "name": "INTERCONTINENTAL EXCHANGE IN",
+      "cusip": "45866F104",
+      "ticker": "ICE",
+      "priceAtPeriod": 152.0300000682197,
+      "estBuyPrice": 152.0300000682197,
+      "buyers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 6635899,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1008855725
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 6556771,
+          "sharesPrev": 0,
+          "estDollarsMoved": 996825896
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 2005681621,
+      "estDollarsNew": 2005681621
+    },
+    {
+      "name": "SALESFORCE INC",
+      "cusip": "79466L302",
+      "ticker": "CRM",
+      "priceAtPeriod": 229.57000001234923,
+      "estBuyPrice": 229.57000001234923,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 8032477,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1844015745
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 1844015745,
+      "estDollarsNew": 1844015745
+    },
+    {
+      "name": "SK HYNIX INC",
+      "cusip": "78392B206",
+      "ticker": "SKHY",
+      "priceAtPeriod": 184.149999969462,
+      "estBuyPrice": 184.149999969462,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 325000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 59848750
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 9498822,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1749208071
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 1809056821,
+      "estDollarsNew": 1809056821
+    },
+    {
+      "name": "SHOPIFY INC",
+      "cusip": "82509L107",
+      "ticker": "SHOP",
+      "priceAtPeriod": 148.2999999875298,
+      "estBuyPrice": 148.2999999875298,
+      "buyers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 222745,
+          "sharesPrev": 0,
+          "estDollarsMoved": 33033084.000000004
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 7796372,
+          "sharesPrev": 0,
+          "estDollarsMoved": 1156201967
+        }
+      ],
+      "sellers": [],
+      "score": 4,
+      "estDollarsAdded": 1189235051,
+      "estDollarsNew": 1189235051
+    },
+    {
+      "name": "ALCON AG",
+      "cusip": "H01301128",
+      "ticker": "ALC",
+      "priceAtPeriod": 64.75,
+      "estBuyPrice": 64.75,
+      "buyers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 14736308,
+          "sharesPrev": 0,
+          "estDollarsMoved": 954175943
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 954175943,
+      "estDollarsNew": 954175943
+    },
+    {
+      "name": "VISA INC",
+      "cusip": "92826C839",
+      "ticker": "V",
+      "priceAtPeriod": 323.0965509082761,
+      "estBuyPrice": 307.8982067614457,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 2577666,
+          "sharesPrev": 0,
+          "estDollarsMoved": 926232723
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "TRIM",
+          "pctChange": -12.223013817585851,
+          "sharesNow": 2870720,
+          "sharesPrev": 3270470,
+          "estDollarsMoved": 143642167.5557003
+        }
+      ],
+      "score": 1.5,
+      "estDollarsAdded": 782590555.4442997,
+      "estDollarsNew": 926232723
+    },
+    {
+      "name": "MASTERCARD INCORPORATED",
+      "cusip": "57636Q104",
+      "ticker": "MA",
+      "priceAtPeriod": 551.4699998381018,
+      "estBuyPrice": 532.5349999654525,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 1601860,
+          "sharesPrev": 0,
+          "estDollarsMoved": 883377734
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "TRIM",
+          "pctChange": -11.118416903333543,
+          "sharesNow": 1888419,
+          "sharesPrev": 2124646,
+          "estDollarsMoved": 130272103.69875649
+        }
+      ],
+      "score": 1.5,
+      "estDollarsAdded": 753105630.3012435,
+      "estDollarsNew": 883377734
+    },
+    {
+      "name": "BENDING SPOONS SPA",
+      "cusip": "T19377109",
+      "ticker": "BSP",
+      "priceAtPeriod": 33.320000009349066,
+      "estBuyPrice": 33.320000009349066,
+      "buyers": [
+        {
+          "fund": "Berkshire Hathaway",
+          "manager": "Greg Abel",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 20689655,
+          "sharesPrev": 0,
+          "estDollarsMoved": 689379305
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 689379305,
+      "estDollarsNew": 689379305
+    },
+    {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": "META",
+      "priceAtPeriod": 725.1800001866828,
+      "estBuyPrice": 644.2350000316669,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 655000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 474992899.99999994
+        },
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "ADD",
+          "pctChange": 595.7430198383541,
+          "sharesNow": 151505,
+          "sharesPrev": 21776,
+          "estDollarsMoved": 94076876.30562688
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 78.7171502679284,
+          "sharesNow": 4514481,
+          "sharesPrev": 2526048,
+          "estDollarsMoved": 1441971843.5654483
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "TRIM",
+          "pctChange": -11.350311727369494,
+          "sharesNow": 2833299,
+          "sharesPrev": 3196062,
+          "estDollarsMoved": 263068472.3630464
+        },
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "TRIM",
+          "pctChange": -22.22222222222222,
+          "sharesNow": 525000,
+          "sharesPrev": 675000,
+          "estDollarsMoved": 108776999.99999999
+        },
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "TRIM",
+          "pctChange": -20.361542657570542,
+          "sharesNow": 2248337,
+          "sharesPrev": 2823180,
+          "estDollarsMoved": 416864646.8269294
+        }
+      ],
+      "score": 3.5,
+      "estDollarsAdded": 1222331500.6810994,
+      "estDollarsNew": 474992899.99999994
+    },
+    {
+      "name": "UNUM GROUP",
+      "cusip": "91529Y106",
+      "ticker": "UNM",
+      "priceAtPeriod": 87.73,
+      "estBuyPrice": 87.73,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 5000000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 438650000
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 438650000,
+      "estDollarsNew": 438650000
+    },
+    {
+      "name": "NVIDIA CORPORATION",
+      "cusip": "67066G104",
+      "ticker": "NVDA",
+      "priceAtPeriod": 228.37999993985207,
+      "estBuyPrice": 214.23499995858737,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "ADD",
+          "pctChange": 31.147540983606557,
+          "sharesNow": 2000000,
+          "sharesPrev": 1525000,
+          "estDollarsMoved": 108480500
+        },
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 1500000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 342570000
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 3.251801716773212,
+          "sharesNow": 6252100,
+          "sharesPrev": 6055197,
+          "estDollarsMoved": 44968707.108506106
+        },
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "ADD",
+          "pctChange": 7.154596311578063,
+          "sharesNow": 12000000,
+          "sharesPrev": 11198773,
+          "estDollarsMoved": 182984222.26
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "TRIM",
+          "pctChange": -19.331789768324356,
+          "sharesNow": 858822,
+          "sharesPrev": 1064635,
+          "estDollarsMoved": 47003572.85372755
+        }
+      ],
+      "score": 5,
+      "estDollarsAdded": 631999856.5147785,
+      "estDollarsNew": 342570000
+    },
+    {
+      "name": "FERRARI N V",
+      "cusip": "N3167Y103",
+      "ticker": "RACE",
+      "priceAtPeriod": 392.85,
+      "estBuyPrice": 392.85,
+      "buyers": [
+        {
+          "fund": "Tiger Global",
+          "manager": "Chase Coleman",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 602700,
+          "sharesPrev": 0,
+          "estDollarsMoved": 236770695
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 236770695,
+      "estDollarsNew": 236770695
+    },
+    {
+      "name": "MICROSOFT CORP",
+      "cusip": "594918104",
+      "ticker": "MSFT",
+      "priceAtPeriod": 512.8999999775482,
+      "estBuyPrice": 442.9599999689466,
+      "buyers": [
+        {
+          "fund": "Third Point",
+          "manager": "Dan Loeb",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 450000,
+          "sharesPrev": 0,
+          "estDollarsMoved": 230805000
+        },
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "ADD",
+          "pctChange": 119.93254345699118,
+          "sharesNow": 6458119,
+          "sharesPrev": 2936409,
+          "estDollarsMoved": 1806285058.9454684
+        }
+      ],
+      "sellers": [
+        {
+          "fund": "Pershing Square",
+          "manager": "Bill Ackman",
+          "type": "TRIM",
+          "pctChange": -34.510136577553716,
+          "sharesNow": 4064779,
+          "sharesPrev": 6206730,
+          "estDollarsMoved": 1098606667.8473046
+        },
+        {
+          "fund": "Soros Fund Management",
+          "manager": "Soros family office",
+          "type": "TRIM",
+          "pctChange": -35.69228987582315,
+          "sharesNow": 122166,
+          "sharesPrev": 189971,
+          "estDollarsMoved": 34777184.2779906
+        }
+      ],
+      "score": 2.5,
+      "estDollarsAdded": 903706206.8201733,
+      "estDollarsNew": 230805000
+    },
+    {
+      "name": "OKTA INC",
+      "cusip": "679295105",
+      "ticker": "OKTA",
+      "priceAtPeriod": 209.10999972794792,
+      "estBuyPrice": 209.10999972794792,
+      "buyers": [
+        {
+          "fund": "Coatue Management",
+          "manager": "Philippe Laffont",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 882184,
+          "sharesPrev": 0,
+          "estDollarsMoved": 184473496
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 184473496,
+      "estDollarsNew": 184473496
+    },
+    {
+      "name": "ORACLE CORP",
+      "cusip": "68389X105",
+      "ticker": "ORCL",
+      "priceAtPeriod": 137.30000031899655,
+      "estBuyPrice": 137.30000031899655,
+      "buyers": [
+        {
+          "fund": "Appaloosa",
+          "manager": "David Tepper",
+          "type": "NEW",
+          "pctChange": null,
+          "sharesNow": 1253932,
+          "sharesPrev": 0,
+          "estDollarsMoved": 172164864
+        }
+      ],
+      "sellers": [],
+      "score": 2,
+      "estDollarsAdded": 172164864,
+      "estDollarsNew": 172164864
+    }
+  ]
+}

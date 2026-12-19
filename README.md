@@ -74,12 +74,13 @@ The test flatters holding and the monthly buys in one way: today's list only has
 
 ## Jobs that say when they are broken
 
-Two GitHub Actions jobs update the data once a day and commit it. Each commit starts a new deployment. A third sends one message.
+Three GitHub Actions jobs update the data once a day and commit what changed. Each commit starts a new deployment. A fourth sends one message.
 
 - **Signal scan** ([`scan.yml`](.github/workflows/scan.yml)): two calls for each of the 108 symbols, and the backtests. The free plan allows 8 calls a minute, so the job waits 9.5 seconds between calls and needs about 35 minutes. If fewer than 90% of the symbols work, it writes nothing, and the site keeps the last good data.
 - **Daily brief** ([`brief.yml`](.github/workflows/brief.yml)): see above.
+- **Fund holdings** ([`smart-money.yml`](.github/workflows/smart-money.yml)): reads the newest 13F filings of every fund on the list, which takes 10 to 20 seconds. If the SEC doesn't send one of them, the job tries again and then writes nothing: half a report is never saved. Most days nothing changed, and then there is no commit.
 - **Daily message** ([`digest.yml`](.github/workflows/digest.yml)): after each scan, one Telegram message about my watchlist: what turned since the last scan, new insider buys and earnings in the next 3 days. It compares with the previous version of the data in git, so a weekend doesn't repeat Friday. The repo is public, and so are its logs, so the job logs counts only, never the message or the watchlist.
-- The scan and the brief run all tests before they commit.
+- The jobs that commit run all tests before they commit.
 - When a job fails or runs out of time, it opens one GitHub issue. When it works again, it closes the issue.
 - GitHub sometimes starts a job hours late, once 19 hours. So the scan checks the clock in New York and leaves out a trading day that is not finished.
 
@@ -91,7 +92,7 @@ Two GitHub Actions jobs update the data once a day and commit it. Each commit st
 flowchart LR
   browser(["Browser"]) --> api["API routes<br/>check tickers,<br/>set the CDN cache"]
   api --> market["market.ts<br/>picks the provider,<br/>caches the answer"]
-  api --> sec["SEC filings<br/>Form 4 and 13F"]
+  api --> sec["SEC filings<br/>Form 4"]
   market --> td["Twelve Data<br/>stock charts"]
   market --> fh["Finnhub<br/>stock prices, earnings"]
   market --> bn["Binance<br/>crypto"]
@@ -100,15 +101,16 @@ flowchart LR
   style corner fill:none,stroke:none
 ```
 
-**Once a day** GitHub Actions prepares what would be too slow or too costly on a visit: the Flips board with its backtests, and the brief.
+**Once a day** GitHub Actions prepares what would be too slow or too costly on a visit: the Flips board with its backtests, the brief, and what the funds bought.
 
 ```mermaid
 flowchart LR
   scan["Signal scan<br/>and backtests"] --> tests{"Tests"}
   brief["Gemini brief"] --> check{"Check against<br/>the filings"}
   check --> tests
+  funds["13F filings<br/>of the funds"] --> tests
   tests --> json[("JSON files<br/>in the repo")]
-  json --> pages(["/flips, the brief<br/>on /insiders"])
+  json --> pages(["/flips, /smart-money,<br/>the brief on /insiders"])
   json --> message(["One Telegram<br/>message"])
 ```
 
