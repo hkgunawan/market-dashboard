@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:24:42.710Z",
+  "generatedAt": "2026-12-20T02:03:07.591Z",
   "symbols": [
     {
       "symbol": "AAPL",
@@ -624,7 +624,7 @@
           "to": "2026-12-18",
           "trades": 44,
           "winRate": 0.47727,
-          "perYear": 0.16154,
+          "perYear": 0.16151,
           "worstDrop": -0.40944,
           "longestLosingStreak": 5,
           "inMarket": 0.62446
@@ -831,11 +831,11 @@
       "symbol": "BK",
       "name": "BNY Mellon",
       "class": "equity",
-      "close": 139.32001,
-      "asOf": "2026-12-17",
+      "close": 140.61,
+      "asOf": "2026-12-18",
       "daily": {
         "trend": -1,
-        "macdHist": -1.2835374707517642,
+        "macdHist": -0.7732472486721775,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -846,42 +846,42 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-19",
-          "to": "2026-12-17",
+          "from": "2007-11-20",
+          "to": "2026-12-18",
           "trades": 72,
           "winRate": 0.40278,
-          "perYear": -0.01854,
-          "worstDrop": -0.71909,
+          "perYear": -0.01848,
+          "worstDrop": -0.71879,
           "longestLosingStreak": 8,
-          "inMarket": 0.54167
+          "inMarket": 0.54146
         },
         "ha": {
-          "from": "2007-11-19",
-          "to": "2026-12-17",
+          "from": "2007-11-20",
+          "to": "2026-12-18",
           "trades": 50,
           "winRate": 0.4,
-          "perYear": -0.01323,
+          "perYear": -0.01317,
           "worstDrop": -0.6999,
           "longestLosingStreak": 5,
-          "inMarket": 0.55354
+          "inMarket": 0.55333
         },
         "hold": {
-          "from": "2007-11-19",
-          "to": "2026-12-17",
+          "from": "2007-11-20",
+          "to": "2026-12-18",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05927,
+          "perYear": 0.05984,
           "worstDrop": -0.64472,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
-          "from": "2007-11-19",
-          "to": "2026-12-17",
+          "from": "2007-11-20",
+          "to": "2026-12-18",
           "putIn": 23000,
-          "worth": 81000.8,
-          "perYear": 0.11856,
-          "worstVsPutIn": -0.50558,
+          "worth": 81751.13,
+          "perYear": 0.11934,
+          "worstVsPutIn": -0.50555,
           "worstOn": "2009-01-20"
         }
       }
@@ -6200,11 +6200,11 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "class": "crypto",
-      "close": 45741.63,
-      "asOf": "2026-12-18",
+      "close": 47076.66,
+      "asOf": "2026-12-19",
       "daily": {
         "trend": -1,
-        "macdHist": 515.5734139302476,
+        "macdHist": 716.5411875704349,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
@@ -6216,40 +6216,40 @@
       "backtest": {
         "candles": {
           "from": "2018-03-16",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 43,
           "winRate": 0.4186,
-          "perYear": 0.24516,
+          "perYear": 0.24508,
           "worstDrop": -0.58279,
           "longestLosingStreak": 5,
-          "inMarket": 0.50563
+          "inMarket": 0.50547
         },
         "ha": {
           "from": "2018-03-16",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 27,
           "winRate": 0.48148,
-          "perYear": 0.27104,
+          "perYear": 0.27095,
           "worstDrop": -0.55042,
           "longestLosingStreak": 3,
-          "inMarket": 0.52719
+          "inMarket": 0.52702
         },
         "hold": {
           "from": "2018-03-16",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.21585,
+          "perYear": 0.21978,
           "worstDrop": -0.76631,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2018-03-16",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "putIn": 10600,
-          "worth": 29378.04,
-          "perYear": 0.22321,
+          "worth": 30235.48,
+          "perYear": 0.2293,
           "worstVsPutIn": -0.52157,
           "worstOn": "2018-12-15"
         }
@@ -6259,11 +6259,11 @@
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "class": "crypto",
-      "close": 1515.79,
-      "asOf": "2026-12-18",
+      "close": 1564.01,
+      "asOf": "2026-12-19",
       "daily": {
         "trend": -1,
-        "macdHist": 23.188813906680636,
+        "macdHist": 32.54695429215498,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
@@ -6275,40 +6275,40 @@
       "backtest": {
         "candles": {
           "from": "2018-08-05",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 42,
           "winRate": 0.5,
-          "perYear": 0.35515,
+          "perYear": 0.35501,
           "worstDrop": -0.52437,
           "longestLosingStreak": 4,
-          "inMarket": 0.46675
+          "inMarket": 0.4666
         },
         "ha": {
           "from": "2018-08-05",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 24,
           "winRate": 0.58333,
-          "perYear": 0.51702,
+          "perYear": 0.51682,
           "worstDrop": -0.55616,
           "longestLosingStreak": 3,
-          "inMarket": 0.49558
+          "inMarket": 0.49542
         },
         "hold": {
           "from": "2018-08-05",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.16988,
+          "perYear": 0.1742,
           "worstDrop": -0.79544,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2018-08-05",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "putIn": 10100,
-          "worth": 27516.09,
-          "perYear": 0.23152,
+          "worth": 28391.42,
+          "perYear": 0.23855,
           "worstVsPutIn": -0.59637,
           "worstOn": "2018-12-14"
         }
@@ -6318,11 +6318,11 @@
       "symbol": "PAXG/USD",
       "name": "Gold (PAXG)",
       "class": "crypto",
-      "close": 3634.050049,
-      "asOf": "2026-12-18",
+      "close": 3636.88989,
+      "asOf": "2026-12-19",
       "daily": {
         "trend": -1,
-        "macdHist": -4.311930188878957,
+        "macdHist": -5.081390818955089,
         "flippedAt": "2026-11-12"
       },
       "weekly": {
@@ -6334,40 +6334,40 @@
       "backtest": {
         "candles": {
           "from": "2022-11-24",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 23,
           "winRate": 0.47826,
-          "perYear": 0.07495,
+          "perYear": 0.0749,
           "worstDrop": -0.25362,
           "longestLosingStreak": 4,
-          "inMarket": 0.55518
+          "inMarket": 0.55481
         },
         "ha": {
           "from": "2022-11-24",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 11,
           "winRate": 0.90909,
-          "perYear": 0.19026,
+          "perYear": 0.19012,
           "worstDrop": -0.1432,
           "longestLosingStreak": 1,
-          "inMarket": 0.52288
+          "inMarket": 0.52253
         },
         "hold": {
           "from": "2022-11-24",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.19761,
+          "perYear": 0.1977,
           "worstDrop": -0.3615,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2022-11-24",
-          "to": "2026-12-18",
+          "to": "2026-12-19",
           "putIn": 5000,
-          "worth": 6884.63,
-          "perYear": 0.15712,
+          "worth": 6890.01,
+          "perYear": 0.15731,
           "worstVsPutIn": -0.03003,
           "worstOn": "2023-10-03"
         }
