@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:41:56.664Z",
+  "generatedAt": "2026-12-28T03:00:53.228Z",
   "symbols": [
     {
       "symbol": "AAPL",
@@ -14,7 +14,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -2.744631864354245,
+        "macdHist": -2.800654568264349,
         "flippedAt": "2026-05-04"
       },
       "alignment": "mixed",
@@ -73,7 +73,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -1.2948812055122882,
+        "macdHist": -1.5556341603253987,
         "flippedAt": "2026-06-22"
       },
       "alignment": "up",
@@ -132,7 +132,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.01965425247126029,
+        "macdHist": 0.09049612380584271,
         "flippedAt": "2026-07-20"
       },
       "alignment": "mixed",
@@ -191,7 +191,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.1471289236977622,
+        "macdHist": -1.8789964165426216,
         "flippedAt": "2026-08-24"
       },
       "alignment": "mixed",
@@ -250,7 +250,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -5.131481278419847,
+        "macdHist": -4.949564142637488,
         "flippedAt": "2026-08-17"
       },
       "alignment": "mixed",
@@ -309,7 +309,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.4938742615291195,
+        "macdHist": -0.5464686290173214,
         "flippedAt": "2026-01-05"
       },
       "alignment": "down",
@@ -368,7 +368,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -18.56190413885441,
+        "macdHist": -14.093825364419185,
         "flippedAt": "2026-11-16"
       },
       "alignment": "down",
@@ -427,7 +427,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 2.571650960951615,
+        "macdHist": 1.4992045358192811,
         "flippedAt": "2025-11-03"
       },
       "alignment": "up",
@@ -486,7 +486,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.570039512889887,
+        "macdHist": 2.1833137686591737,
         "flippedAt": "2026-12-14"
       },
       "alignment": "up",
@@ -545,7 +545,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.1374224853499424,
+        "macdHist": 1.3788187082566972,
         "flippedAt": "2026-04-13"
       },
       "alignment": "up",
@@ -604,7 +604,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 5.013758066551986,
+        "macdHist": 9.344503114521968,
         "flippedAt": "2026-10-12"
       },
       "alignment": "mixed",
@@ -663,7 +663,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.1757220875110317,
+        "macdHist": -1.0161289969786367,
         "flippedAt": "2026-09-28"
       },
       "alignment": "down",
@@ -722,7 +722,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -2.7315614396852865,
+        "macdHist": -1.7581029585032422,
         "flippedAt": "2026-03-09"
       },
       "alignment": "down",
@@ -781,7 +781,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.0298545320705956,
+        "macdHist": -0.7601014884740114,
         "flippedAt": "2026-09-28"
       },
       "alignment": "down",
@@ -840,7 +840,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.9389756206545692,
+        "macdHist": -1.8283415727752994,
         "flippedAt": "2026-10-05"
       },
       "alignment": "down",
@@ -899,7 +899,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.5365911566354482,
+        "macdHist": -0.027558808102339682,
         "flippedAt": "2026-09-21"
       },
       "alignment": "down",
@@ -958,7 +958,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -5.741900133341307,
+        "macdHist": -5.65270333645751,
         "flippedAt": "2026-08-10"
       },
       "alignment": "mixed",
@@ -1017,7 +1017,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.7399050038953487,
+        "macdHist": -0.9167273139315115,
         "flippedAt": "2026-12-14"
       },
       "alignment": "down",
@@ -1076,7 +1076,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 3.8703844476195677,
+        "macdHist": 3.226178971960394,
         "flippedAt": "2026-08-03"
       },
       "alignment": "up",
@@ -1135,7 +1135,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -2.4975346511461853,
+        "macdHist": -2.0808740135035952,
         "flippedAt": "2026-11-02"
       },
       "alignment": "down",
@@ -1194,7 +1194,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -21.032692851158636,
+        "macdHist": -12.107724851590724,
         "flippedAt": "2026-08-24"
       },
       "alignment": "down",
@@ -1253,7 +1253,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 11.73154491081419,
+        "macdHist": 12.33006788264977,
         "flippedAt": "2026-11-23"
       },
       "alignment": "up",
@@ -1312,7 +1312,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.47444358832588307,
+        "macdHist": 0.1765443024434017,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -1371,7 +1371,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.6422521552631097,
+        "macdHist": 0.6741867484338766,
         "flippedAt": "2026-12-07"
       },
       "alignment": "up",
@@ -1430,7 +1430,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -4.526057436403919,
+        "macdHist": -4.2885873969907715,
         "flippedAt": "2026-11-16"
       },
       "alignment": "down",
@@ -1489,7 +1489,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -2.6960210264620876,
+        "macdHist": -2.4780280479910273,
         "flippedAt": "2026-08-17"
       },
       "alignment": "up",
@@ -1548,7 +1548,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 10.460702158384947,
+        "macdHist": 5.501420350781942,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -1607,7 +1607,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -11.77514756728798,
+        "macdHist": -11.797399053817726,
         "flippedAt": "2026-11-16"
       },
       "alignment": "down",
@@ -1666,7 +1666,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.694493353628014,
+        "macdHist": 3.324684337137569,
         "flippedAt": "2026-12-14"
       },
       "alignment": "up",
@@ -1725,7 +1725,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.5702559350057834,
+        "macdHist": -1.4062137674891693,
         "flippedAt": "2026-09-14"
       },
       "alignment": "down",
@@ -1784,7 +1784,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -4.227963044176924,
+        "macdHist": -3.849604884668926,
         "flippedAt": "2026-12-07"
       },
       "alignment": "mixed",
@@ -1843,7 +1843,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -8.292221963788936,
+        "macdHist": -7.920479441938873,
         "flippedAt": "2024-09-16"
       },
       "alignment": "mixed",
@@ -1902,7 +1902,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.4720785868115538,
+        "macdHist": -0.014947412414576533,
         "flippedAt": "2026-07-13"
       },
       "alignment": "up",
@@ -1961,7 +1961,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 2.7232245359788547,
+        "macdHist": 2.8556464068164455,
         "flippedAt": "2026-10-19"
       },
       "alignment": "up",
@@ -2020,7 +2020,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.9221593083429742,
+        "macdHist": 0.6950852014307777,
         "flippedAt": "2026-10-26"
       },
       "alignment": "mixed",
@@ -2079,7 +2079,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.9150231246885472,
+        "macdHist": -0.7076753365435406,
         "flippedAt": "2026-08-03"
       },
       "alignment": "mixed",
@@ -2138,7 +2138,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.04755265304652467,
+        "macdHist": 0.041068287958618166,
         "flippedAt": "2026-10-19"
       },
       "alignment": "mixed",
@@ -2197,7 +2197,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.44235527374116956,
+        "macdHist": -0.36574828181876584,
         "flippedAt": "2025-11-10"
       },
       "alignment": "mixed",
@@ -2256,7 +2256,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 2.6605306856485718,
+        "macdHist": 3.2706362507531583,
         "flippedAt": "2026-10-26"
       },
       "alignment": "up",
@@ -2315,7 +2315,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 4.1812140075527555,
+        "macdHist": 5.7151380532735665,
         "flippedAt": "2026-10-19"
       },
       "alignment": "mixed",
@@ -2374,7 +2374,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.04534742513339651,
+        "macdHist": -0.8047877860068411,
         "flippedAt": "2026-08-31"
       },
       "alignment": "mixed",
@@ -2433,7 +2433,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.03423855858100611,
+        "macdHist": 0.4209893790222674,
         "flippedAt": "2025-08-18"
       },
       "alignment": "up",
@@ -2492,7 +2492,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -6.284734718035155,
+        "macdHist": -3.3807685555121267,
         "flippedAt": "2026-07-20"
       },
       "alignment": "mixed",
@@ -2551,7 +2551,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -6.205237990795126,
+        "macdHist": -3.2539531692975867,
         "flippedAt": "2026-07-20"
       },
       "alignment": "mixed",
@@ -2610,7 +2610,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -13.792396572615317,
+        "macdHist": -10.626472384903082,
         "flippedAt": "2026-09-28"
       },
       "alignment": "down",
@@ -2669,7 +2669,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 5.197857734657273,
+        "macdHist": 3.1408359240395622,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -2728,7 +2728,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 2.2922812977359937,
+        "macdHist": 2.569005961547952,
         "flippedAt": "2026-08-03"
       },
       "alignment": "up",
@@ -2786,11 +2786,11 @@
         "flippedAt": "2026-12-02"
       },
       "weekly": {
-        "trend": -1,
-        "macdHist": 6.0628061272402265,
-        "flippedAt": "2026-07-13"
+        "trend": 1,
+        "macdHist": 6.798682895677239,
+        "flippedAt": "2026-12-21"
       },
-      "alignment": "mixed",
+      "alignment": "up",
       "backtest": {
         "candles": {
           "from": "2007-11-27",
@@ -2846,7 +2846,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -5.098957449765257,
+        "macdHist": -3.704265485529204,
         "flippedAt": "2026-10-26"
       },
       "alignment": "down",
@@ -2905,7 +2905,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -2.513202086693159,
+        "macdHist": -2.136712991087265,
         "flippedAt": "2025-08-18"
       },
       "alignment": "down",
@@ -2964,7 +2964,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -2.928971185040975,
+        "macdHist": -3.5226519271180656,
         "flippedAt": "2025-02-17"
       },
       "alignment": "mixed",
@@ -3023,7 +3023,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -6.088896050124674,
+        "macdHist": -5.488789128647593,
         "flippedAt": "2026-11-16"
       },
       "alignment": "down",
@@ -3082,7 +3082,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.035152392858582085,
+        "macdHist": -0.006382181368806528,
         "flippedAt": "2026-07-13"
       },
       "alignment": "mixed",
@@ -3141,7 +3141,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.2708522239036233,
+        "macdHist": -0.5171057785714654,
         "flippedAt": "2025-02-10"
       },
       "alignment": "mixed",
@@ -3200,7 +3200,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.9704380121379597,
+        "macdHist": 0.012382167113470288,
         "flippedAt": "2026-11-09"
       },
       "alignment": "mixed",
@@ -3259,7 +3259,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 2.5810847724144423,
+        "macdHist": -3.925218277099674,
         "flippedAt": "2026-06-01"
       },
       "alignment": "mixed",
@@ -3318,7 +3318,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 6.019430535396408,
+        "macdHist": 5.813275728903793,
         "flippedAt": "2026-08-10"
       },
       "alignment": "up",
@@ -3377,7 +3377,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 5.152376011913926,
+        "macdHist": 3.6087273760455725,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -3436,7 +3436,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 3.6405805763816197,
+        "macdHist": 3.6815153644156204,
         "flippedAt": "2026-07-27"
       },
       "alignment": "up",
@@ -3495,7 +3495,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 6.769170476442901,
+        "macdHist": 6.160756029593478,
         "flippedAt": "2026-11-02"
       },
       "alignment": "up",
@@ -3554,7 +3554,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.03807259274791375,
+        "macdHist": -0.17309062174848022,
         "flippedAt": "2026-02-09"
       },
       "alignment": "mixed",
@@ -3613,7 +3613,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.5353300452086369,
+        "macdHist": -0.7284700857380226,
         "flippedAt": "2026-08-10"
       },
       "alignment": "mixed",
@@ -3672,7 +3672,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -1.8729569915927393,
+        "macdHist": -1.9426790648768781,
         "flippedAt": "2026-05-18"
       },
       "alignment": "mixed",
@@ -3731,7 +3731,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 2.128983711071303,
+        "macdHist": 8.654058312473214,
         "flippedAt": "2026-11-16"
       },
       "alignment": "mixed",
@@ -3790,7 +3790,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.743774890368491,
+        "macdHist": 1.273768978338798,
         "flippedAt": "2026-07-20"
       },
       "alignment": "mixed",
@@ -3849,7 +3849,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.23524473140742286,
+        "macdHist": 0.11581516194908037,
         "flippedAt": "2026-02-02"
       },
       "alignment": "mixed",
@@ -3908,7 +3908,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -2.576647728220574,
+        "macdHist": -2.4998556926408355,
         "flippedAt": "2025-11-10"
       },
       "alignment": "mixed",
@@ -3967,7 +3967,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -3.5004802693690538,
+        "macdHist": -2.8381013847397076,
         "flippedAt": "2026-10-12"
       },
       "alignment": "down",
@@ -4026,7 +4026,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -14.907016883916825,
+        "macdHist": -13.809025535018652,
         "flippedAt": "2026-11-30"
       },
       "alignment": "down",
@@ -4085,7 +4085,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.4521889126198049,
+        "macdHist": 0.37023297204811145,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -4144,7 +4144,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.05709863853424224,
+        "macdHist": 0.5705264622832305,
         "flippedAt": "2026-06-15"
       },
       "alignment": "mixed",
@@ -4203,7 +4203,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 0.09245509240538574,
+        "macdHist": 0.03167363848591176,
         "flippedAt": "2025-11-03"
       },
       "alignment": "down",
@@ -4262,7 +4262,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -11.72386214953525,
+        "macdHist": -9.556164582294464,
         "flippedAt": "2026-11-02"
       },
       "alignment": "down",
@@ -4321,7 +4321,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.6726845299657285,
+        "macdHist": -0.08929004675014696,
         "flippedAt": "2026-06-22"
       },
       "alignment": "mixed",
@@ -4380,7 +4380,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.166614632207771,
+        "macdHist": 1.112439261428692,
         "flippedAt": "2026-11-09"
       },
       "alignment": "mixed",
@@ -4439,7 +4439,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.43547714916860636,
+        "macdHist": -0.49058343455751396,
         "flippedAt": "2026-12-14"
       },
       "alignment": "down",
@@ -4498,7 +4498,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 2.3587761436845716,
+        "macdHist": 2.0212216560211216,
         "flippedAt": "2026-10-26"
       },
       "alignment": "up",
@@ -4557,7 +4557,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.7196504284306897,
+        "macdHist": 1.5705169862207278,
         "flippedAt": "2026-11-16"
       },
       "alignment": "mixed",
@@ -4616,7 +4616,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -3.4423380564531856,
+        "macdHist": -3.325137008518441,
         "flippedAt": "2026-07-13"
       },
       "alignment": "mixed",
@@ -4675,7 +4675,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.32749139117993775,
+        "macdHist": -0.315357910135865,
         "flippedAt": "2026-07-13"
       },
       "alignment": "mixed",
@@ -4734,7 +4734,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.492635947614856,
+        "macdHist": -1.0539332945164244,
         "flippedAt": "2026-07-27"
       },
       "alignment": "down",
@@ -4792,11 +4792,11 @@
         "flippedAt": "2026-10-16"
       },
       "weekly": {
-        "trend": -1,
-        "macdHist": 1.2029389149608614,
-        "flippedAt": "2026-09-21"
+        "trend": 1,
+        "macdHist": 1.7862667058492276,
+        "flippedAt": "2026-12-21"
       },
-      "alignment": "mixed",
+      "alignment": "up",
       "backtest": {
         "candles": {
           "from": "2007-11-27",
@@ -4852,7 +4852,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.6983219549093683,
+        "macdHist": 0.567158886290315,
         "flippedAt": "2026-02-02"
       },
       "alignment": "mixed",
@@ -4911,7 +4911,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.5586304240336082,
+        "macdHist": -0.045118471995903464,
         "flippedAt": "2026-10-12"
       },
       "alignment": "mixed",
@@ -4970,7 +4970,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.6078695879057345,
+        "macdHist": 0.5332173198824471,
         "flippedAt": "2026-10-26"
       },
       "alignment": "mixed",
@@ -5029,7 +5029,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.567831688336172,
+        "macdHist": 0.7166978841903244,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -5088,7 +5088,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 0.14715921304247337,
+        "macdHist": 0.28400717493641003,
         "flippedAt": "2026-10-19"
       },
       "alignment": "mixed",
@@ -5147,7 +5147,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 0.21034664400950653,
+        "macdHist": -0.7297068899352119,
         "flippedAt": "2026-01-05"
       },
       "alignment": "mixed",
@@ -5206,7 +5206,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -3.4225526060138094,
+        "macdHist": -1.9766027459055024,
         "flippedAt": "2026-07-20"
       },
       "alignment": "up",
@@ -5265,7 +5265,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 2.1892272068346657,
+        "macdHist": 2.6481536644549175,
         "flippedAt": "2026-06-01"
       },
       "alignment": "mixed",
@@ -5324,7 +5324,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": 2.981627106766262,
+        "macdHist": 3.2626340398181872,
         "flippedAt": "2026-03-16"
       },
       "alignment": "down",
@@ -5383,7 +5383,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -0.9541971597211552,
+        "macdHist": -0.47195711633015147,
         "flippedAt": "2026-01-05"
       },
       "alignment": "mixed",
@@ -5442,7 +5442,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -8.965576808756294,
+        "macdHist": -8.298414818239742,
         "flippedAt": "2026-11-16"
       },
       "alignment": "down",
@@ -5501,7 +5501,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": -1.802078735176483,
+        "macdHist": -1.9759917623085999,
         "flippedAt": "2026-06-01"
       },
       "alignment": "mixed",
@@ -5560,7 +5560,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.6498664326131818,
+        "macdHist": 1.5389062308578332,
         "flippedAt": "2026-11-09"
       },
       "alignment": "mixed",
@@ -5619,7 +5619,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.0824255794519984,
+        "macdHist": -1.0904995471449754,
         "flippedAt": "2026-11-16"
       },
       "alignment": "down",
@@ -5678,7 +5678,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.9926214817081274,
+        "macdHist": 2.340043982389634,
         "flippedAt": "2026-06-29"
       },
       "alignment": "up",
@@ -5736,11 +5736,11 @@
         "flippedAt": "2026-11-04"
       },
       "weekly": {
-        "trend": -1,
-        "macdHist": 0.5254082257785215,
-        "flippedAt": "2026-10-05"
+        "trend": 1,
+        "macdHist": 0.7010746265102247,
+        "flippedAt": "2026-12-21"
       },
-      "alignment": "mixed",
+      "alignment": "up",
       "backtest": {
         "candles": {
           "from": "2007-11-27",
@@ -5796,7 +5796,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -0.9298845326963598,
+        "macdHist": -0.7853725692042148,
         "flippedAt": "2026-12-07"
       },
       "alignment": "mixed",
@@ -5855,7 +5855,7 @@
       },
       "weekly": {
         "trend": 1,
-        "macdHist": 1.2469679793873008,
+        "macdHist": 0.7311807860952309,
         "flippedAt": "2026-11-02"
       },
       "alignment": "mixed",
@@ -5914,7 +5914,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -3.912102010456623,
+        "macdHist": -3.560682302072438,
         "flippedAt": "2026-12-07"
       },
       "alignment": "mixed",
@@ -5973,7 +5973,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -9.608619123080352,
+        "macdHist": -5.61314371934831,
         "flippedAt": "2026-11-02"
       },
       "alignment": "down",
@@ -6032,7 +6032,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -8.444999160223297,
+        "macdHist": -5.782992817044853,
         "flippedAt": "2026-11-16"
       },
       "alignment": "mixed",
@@ -6091,7 +6091,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -4.457349878763175,
+        "macdHist": -3.729720306981246,
         "flippedAt": "2026-06-01"
       },
       "alignment": "mixed",
@@ -6150,7 +6150,7 @@
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -1.280998840067884,
+        "macdHist": -0.9963378018163915,
         "flippedAt": "2026-03-16"
       },
       "alignment": "mixed",
@@ -6200,56 +6200,56 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "class": "crypto",
-      "close": 49345.75,
-      "asOf": "2026-12-26",
+      "close": 49282.2,
+      "asOf": "2026-12-27",
       "daily": {
         "trend": -1,
-        "macdHist": 1361.0758941948975,
+        "macdHist": 1304.1115017386892,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -4898.640407859453,
+        "macdHist": -4460.859002631429,
         "flippedAt": "2026-11-09"
       },
       "alignment": "down",
       "backtest": {
         "candles": {
           "from": "2018-03-16",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 43,
           "winRate": 0.4186,
-          "perYear": 0.24448,
+          "perYear": 0.24439,
           "worstDrop": -0.58279,
           "longestLosingStreak": 5,
-          "inMarket": 0.50436
+          "inMarket": 0.50421
         },
         "ha": {
           "from": "2018-03-16",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 27,
           "winRate": 0.48148,
-          "perYear": 0.27028,
+          "perYear": 0.27019,
           "worstDrop": -0.55042,
           "longestLosingStreak": 3,
-          "inMarket": 0.52587
+          "inMarket": 0.52571
         },
         "hold": {
           "from": "2018-03-16",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.2258,
+          "perYear": 0.22555,
           "worstDrop": -0.76631,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2018-03-16",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "putIn": 10600,
-          "worth": 31692.82,
-          "perYear": 0.23858,
+          "worth": 31652.01,
+          "perYear": 0.23817,
           "worstVsPutIn": -0.52157,
           "worstOn": "2018-12-15"
         }
@@ -6259,56 +6259,56 @@
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "class": "crypto",
-      "close": 1579.52,
-      "asOf": "2026-12-26",
+      "close": 1578.97,
+      "asOf": "2026-12-27",
       "daily": {
         "trend": -1,
-        "macdHist": 32.660623061670826,
+        "macdHist": 29.490459406728228,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -132.98774799077736,
+        "macdHist": -111.92044897503537,
         "flippedAt": "2026-11-09"
       },
       "alignment": "down",
       "backtest": {
         "candles": {
           "from": "2018-08-05",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 42,
           "winRate": 0.5,
-          "perYear": 0.35407,
+          "perYear": 0.35394,
           "worstDrop": -0.52437,
           "longestLosingStreak": 4,
-          "inMarket": 0.46553
+          "inMarket": 0.46538
         },
         "ha": {
           "from": "2018-08-05",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 24,
           "winRate": 0.58333,
-          "perYear": 0.51537,
+          "perYear": 0.51517,
           "worstDrop": -0.55616,
           "longestLosingStreak": 3,
-          "inMarket": 0.49428
+          "inMarket": 0.49412
         },
         "hold": {
           "from": "2018-08-05",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.17515,
+          "perYear": 0.17504,
           "worstDrop": -0.79544,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2018-08-05",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "putIn": 10100,
-          "worth": 28672.98,
-          "perYear": 0.23987,
+          "worth": 28662.99,
+          "perYear": 0.23965,
           "worstVsPutIn": -0.59637,
           "worstOn": "2018-12-14"
         }
@@ -6318,56 +6318,56 @@
       "symbol": "PAXG/USD",
       "name": "Gold (PAXG)",
       "class": "crypto",
-      "close": 3616.65991,
-      "asOf": "2026-12-26",
+      "close": 3599.97998,
+      "asOf": "2026-12-27",
       "daily": {
         "trend": -1,
-        "macdHist": -1.5415305285833298,
+        "macdHist": -0.8413325675880685,
         "flippedAt": "2026-11-12"
       },
       "weekly": {
         "trend": -1,
-        "macdHist": -49.02291657047485,
+        "macdHist": -44.32880465776918,
         "flippedAt": "2026-06-01"
       },
       "alignment": "down",
       "backtest": {
         "candles": {
           "from": "2022-11-24",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 23,
           "winRate": 0.47826,
-          "perYear": 0.07454,
+          "perYear": 0.07448,
           "worstDrop": -0.25362,
           "longestLosingStreak": 4,
-          "inMarket": 0.55221
+          "inMarket": 0.55184
         },
         "ha": {
           "from": "2022-11-24",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 11,
           "winRate": 0.90909,
-          "perYear": 0.18915,
+          "perYear": 0.18901,
           "worstDrop": -0.1432,
           "longestLosingStreak": 1,
-          "inMarket": 0.52008
+          "inMarket": 0.51973
         },
         "hold": {
           "from": "2022-11-24",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.19505,
+          "perYear": 0.19356,
           "worstDrop": -0.3615,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2022-11-24",
-          "to": "2026-12-26",
+          "to": "2026-12-27",
           "putIn": 5000,
-          "worth": 6851.69,
-          "perYear": 0.15313,
+          "worth": 6820.09,
+          "perYear": 0.15064,
           "worstVsPutIn": -0.03003,
           "worstOn": "2023-10-03"
         }
