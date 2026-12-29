@@ -12,6 +12,7 @@ export type Feed = Pick<InsiderReport, "clusterBuys" | "bigBuys">;
 /** One place in a ranking. Equal values share a place. */
 export interface Place {
   value: number;
+  /** A company that isn't listed stands here by its name: "Vinebrook Homes Trust". */
   tickers: string[];
 }
 
@@ -41,7 +42,8 @@ function places(rows: InsiderBuy[], read: (row: InsiderBuy) => number | null): P
   for (const row of rows) {
     const value = read(row);
     if (value === null) continue;
-    byValue.set(value, (byValue.get(value) ?? new Set()).add(row.ticker.toUpperCase()));
+    const name = row.ticker.toUpperCase() || row.company.split(",")[0];
+    byValue.set(value, (byValue.get(value) ?? new Set()).add(name));
   }
   return [...byValue]
     .sort(([a], [b]) => b - a)

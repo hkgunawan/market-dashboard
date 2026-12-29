@@ -124,7 +124,7 @@ function BuyTable({
                   <TvLink symbol={r.ticker} />
                 </span>
               ) : (
-                <span className="text-[#58a6ff]">{r.ticker}</span>
+                <span className="text-xs text-[#7d8590]" title="this company has no ticker">—</span>
               )}
             </td>
             <td className="max-w-[14rem] truncate py-2 pr-3 text-sm text-[#e6edf3]" title={r.company}>
@@ -134,7 +134,7 @@ function BuyTable({
                 got 96 px, the sector wrapped over five lines, and every row was more than 100 px high. */}
             <td
               className="min-w-[10rem] max-w-[11rem] py-2 pr-3 text-xs text-[#8b949e]"
-              title={isCluster ? `${r.insiders} bought — open ↗ for their names · sector: ${r.title}` : `${r.insiders} ${r.title}`}
+              title={isCluster ? `${r.insiders} bought${r.ticker ? " — open ↗ for their names" : ""} · sector: ${r.title}` : `${r.insiders} ${r.title}`}
             >
               {isCluster ? (
                 <div className="flex flex-col items-start gap-0.5">

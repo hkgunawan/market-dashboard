@@ -49,6 +49,12 @@ describe("rankFeed", () => {
     ]);
   });
 
+  it("calls a company without a ticker by its name", () => {
+    const vinebrook = { ...row("", "+$650,023", "2 insiders"), company: "Vinebrook Homes Trust, Inc." };
+    const { group } = rankFeed({ clusterBuys: [vinebrook, row("SCM", "+$657,218")], bigBuys: [] });
+    expect(group.map((p) => p.tickers)).toEqual([["SCM"], ["Vinebrook Homes Trust"]]);
+  });
+
   it("skips cells without a number and handles an empty feed", () => {
     expect(rankFeed({ clusterBuys: [row("X", "", "insiders")], bigBuys: [] })).toEqual({
       group: [], buyers: [], single: [],

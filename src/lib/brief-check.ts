@@ -153,7 +153,10 @@ export function checkRankings(text: string, ranking: Ranking): string[] {
       const first = claimKinds(m[0], after)
         .flatMap((kind) => ranking[kind].slice(0, depth))
         .flatMap((place) => place.tickers);
-      const named = first.some((ticker) => new RegExp(`\\b${ticker.replace(/\W/g, "\\$&")}\\b`).test(sentence));
+      // a ticker counts only in capitals ("ALL" is one), a company's name in any spelling
+      const named = first.some((name) =>
+        new RegExp(`\\b${name.replace(/\W/g, "\\$&")}\\b`, /[a-z]/.test(name) ? "i" : "").test(sentence)
+      );
       if (named) continue;
       const phrase = `${m[0]}${after.split(CLAUSE_END)[0]}`.replace(/[.!?]$/, "");
       problems.add(`ranking not confirmed: "${phrase}" (first is ${[...new Set(first)].slice(0, 4).join(" or ") || "nobody"})`);

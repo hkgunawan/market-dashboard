@@ -146,6 +146,15 @@ describe("checkRankings", () => {
     expect(checkRankings("RMIX drew the most insiders.", tie)).toEqual([]);
   });
 
+  it("knows a company without a ticker by its name", () => {
+    const ranking = rankFeed({
+      clusterBuys: [row("", "+$9,000,000", { company: "Vinebrook Homes Trust, Inc." }), row("SCM", "+$657,218")],
+      bigBuys: [],
+    });
+    expect(checkRankings("VineBrook Homes Trust has the largest cluster total.", ranking)).toEqual([]);
+    expect(checkRankings("SCM has the largest cluster total.", ranking)).toHaveLength(1);
+  });
+
   it("holds back a ranking inside a smaller group, because code can't confirm it", () => {
     expect(problems("Outside of funds, the largest individual purchase came from LRN.")).toHaveLength(1);
   });

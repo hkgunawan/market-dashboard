@@ -120,6 +120,10 @@ describe("toPromptRows", () => {
     );
   });
 
+  it("marks a company that has no ticker", () => {
+    expect(toPromptRows([row({ ticker: "", company: "Vinebrook Homes Trust, Inc." })])).toMatch(/^— \| Vinebrook Homes Trust, Inc\. \| /);
+  });
+
   it("handles an empty feed without producing a stray newline", () => {
     expect(toPromptRows([])).toBe("");
   });

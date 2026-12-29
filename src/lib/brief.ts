@@ -64,7 +64,7 @@ const MAX_OUTPUT_TOKENS = 4000;
  */
 export function toPromptRows(rows: InsiderBuy[]): string {
   return rows
-    .map((r) => [r.ticker, r.company, r.insiders, r.title, r.value.replace(/^\+/, "")].join(" | "))
+    .map((r) => [r.ticker || "—", r.company, r.insiders, r.title, r.value.replace(/^\+/, "")].join(" | "))
     .join("\n");
 }
 

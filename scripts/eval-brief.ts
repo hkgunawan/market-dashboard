@@ -99,7 +99,7 @@ async function main() {
           length: text.length >= 80 && text.length <= 900,
           grounded: check.problems.every(isRanking),
           ranked: !check.problems.some(isRanking),
-          mentionsTop: top !== null && text.toUpperCase().includes(top),
+          mentionsTop: top !== null && text.toUpperCase().includes(top.toUpperCase()),
           problems: check.problems,
           text,
         });
