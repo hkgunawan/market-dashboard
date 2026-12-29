@@ -12,6 +12,7 @@ import QuoteCard from "@/components/quote-card";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
 import { useChart } from "@/components/use-chart";
+import { askList } from "@/lib/ask-list";
 import { barSizeLabel } from "@/lib/position-size";
 import { isValidSymbol } from "@/lib/symbols";
 import { DEFAULT_WATCHLIST, STORAGE_KEY, canRemove, loadWatchlist, type WatchItem } from "@/lib/watchlist";
@@ -89,22 +90,16 @@ export default function Dashboard() {
       // would make this "optimisation" a regression.
       if (Date.now() - lastLoadedAt < 60_000) return;
       lastLoadedAt = Date.now();
-      try {
-        const res = await fetch(`/api/quotes?symbols=${encodeURIComponent(symbolsKey)}`);
-        if (!res.ok || cancelled) return;
-        const data: { quotes: Quote[]; failed: string[] } = await res.json();
+      for await (const { group, answer } of askList<{ quotes: Quote[]; failed: string[] }>("/api/quotes", symbolsKey.split(","))) {
         if (cancelled) return;
-        setQuotes((prev) => {
-          const next = { ...prev };
-          for (const q of data.quotes) next[q.symbol] = q;
-          return next;
-        });
-        setUnavailable(data.failed ?? []);
-      } catch {
-        // Offline, or waking from sleep before the network is back. Keep showing
-        // the last known quotes and let the next tick retry — an unhandled
-        // rejection here would surface as a dev error overlay for nothing.
-        lastLoadedAt = 0; // allow an immediate retry rather than waiting out the window
+        if (!answer) {
+          // Offline, or waking from sleep before the network is back. Keep showing
+          // the last known quotes and let the next tick retry.
+          lastLoadedAt = 0; // allow an immediate retry rather than waiting out the window
+          continue;
+        }
+        setQuotes((prev) => ({ ...prev, ...Object.fromEntries(answer.quotes.map((q) => [q.symbol, q])) }));
+        setUnavailable((prev) => [...prev.filter((s) => !group.includes(s)), ...answer.failed]);
       }
     };
     load();

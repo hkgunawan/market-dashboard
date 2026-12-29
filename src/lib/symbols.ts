@@ -14,6 +14,9 @@ export function isValidSymbol(symbol: string): boolean {
   return SYMBOL_RE.test(symbol.toUpperCase());
 }
 
+/** How many tickers of a watchlist one request can name. The browser asks for more in groups (ask-list.ts). */
+export const MAX_SYMBOLS = 20;
+
 // Parse a comma-separated `symbols` query param: trimmed, upper-cased, validated,
 // de-duplicated, capped. Invalid entries are dropped rather than failing the batch.
 export function parseSymbols(param: string | null, max: number): string[] {

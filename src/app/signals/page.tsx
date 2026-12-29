@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Quote } from "@/lib/yahoo";
 import { askChart } from "@/lib/ask-chart";
+import { askList } from "@/lib/ask-list";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
 import { loadWatchlist } from "@/lib/watchlist";
@@ -65,12 +66,14 @@ export default function Signals() {
     /* eslint-disable-next-line react-hooks/set-state-in-effect */
     setRows(watch.map((w) => ({ symbol: w.symbol, label: w.label ?? w.symbol })));
 
-    getJson<{ quotes: Quote[] }>(`/api/quotes?symbols=${encodeURIComponent(watch.map((w) => w.symbol).join(","))}`)
-      .then((d) => new Map(d.quotes.map((q) => [q.symbol, q])))
-      .catch(() => new Map<string, Quote>())
-      .then((quotes) =>
-        fill((s) => ({ price: quotes.get(s)?.price ?? null, changePct: quotes.get(s)?.changePct ?? null }))
-      );
+    const fillPrices = async () => {
+      for await (const { group, answer } of askList<{ quotes: Quote[] }>("/api/quotes", watch.map((w) => w.symbol))) {
+        if (cancelled) return; // the visitor left, and every ticker costs a call
+        const quotes = new Map(answer?.quotes.map((q) => [q.symbol, q]));
+        fill((s) => (group.includes(s) ? { price: quotes.get(s)?.price ?? null, changePct: quotes.get(s)?.changePct ?? null } : {}));
+      }
+    };
+    fillPrices();
 
     for (const { symbol } of watch) {
       askChart(symbol, "6mo", "candles", { signal: stop.signal })

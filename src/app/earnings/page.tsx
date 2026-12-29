@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { EarningsInfo } from "@/lib/finnhub";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
+import { askList } from "@/lib/ask-list";
 import { daysUntilReport, whenLabel } from "@/lib/days";
 import { loadWatchlist } from "@/lib/watchlist";
 
@@ -35,23 +36,27 @@ export default function Earnings() {
   const [error, setError] = useState(false);
 
   useEffect(() => {
-    const symbols = loadWatchlist().map((w) => w.symbol).join(",");
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
+    let earnings: EarningsInfo[] = [];
 
-    // Finnhub's free plan allows 60 calls a minute. When they are used up, ask again a
+    // Finnhub's free plan allows 60 calls a minute. When they are used up, ask for the rest a
     // minute later, at most twice.
-    const load = async (triesLeft: number) => {
-      const answer: Payload | null = await fetch(`/api/earnings?symbols=${encodeURIComponent(symbols)}`)
-        .then((res) => (res.ok ? res.json() : null))
-        .catch(() => null);
-      if (cancelled) return;
-      if (answer) setData(answer);
-      setError(!answer);
-      if (triesLeft > 0 && (!answer || answer.failed.length > 0)) timer = setTimeout(() => load(triesLeft - 1), 60_000);
+    const load = async (symbols: string[], triesLeft: number) => {
+      let answered = false;
+      const failed: string[] = [];
+      for await (const { group, answer } of askList<Payload>("/api/earnings", symbols)) {
+        if (cancelled) return;
+        answered ||= answer !== null;
+        earnings = [...earnings, ...(answer?.earnings ?? [])];
+        failed.push(...(answer?.failed ?? group));
+      }
+      if (answered) setData({ earnings, failed });
+      setError(!answered);
+      if (triesLeft > 0 && failed.length > 0) timer = setTimeout(() => load(failed, triesLeft - 1), 60_000);
     };
 
-    load(2);
+    load(loadWatchlist().map((w) => w.symbol), 2);
     return () => {
       cancelled = true;
       clearTimeout(timer);

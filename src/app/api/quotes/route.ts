@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getQuotes } from "@/lib/market";
-import { cdnCache, parseSymbols } from "@/lib/symbols";
+import { cdnCache, MAX_SYMBOLS, parseSymbols } from "@/lib/symbols";
 
 export async function GET(req: NextRequest) {
-  const symbols = parseSymbols(req.nextUrl.searchParams.get("symbols"), 20);
+  const symbols = parseSymbols(req.nextUrl.searchParams.get("symbols"), MAX_SYMBOLS);
   if (symbols.length === 0) {
     return NextResponse.json({ error: "symbols query param required" }, { status: 400 });
   }
