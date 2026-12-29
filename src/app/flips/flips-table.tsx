@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useTableSort, SortTh } from "@/components/sortable";
+import { utcDate } from "@/lib/bars";
+import { daysBetween } from "@/lib/days";
 import { linkSymbol, tradingViewUrl, type SymbolSignal } from "@/lib/flips";
 import { percent } from "@/lib/format";
 
@@ -10,8 +12,7 @@ const trendLabel = (t: 1 | -1 | null) =>
   : t === -1 ? <span className="text-[#f85149]">down</span>
   : <span className="text-[#7d8590]">—</span>;
 
-const daysSince = (iso: string | null, now: number) =>
-  iso == null ? null : Math.round((now - Date.parse(`${iso}T00:00:00Z`)) / 86400_000);
+const daysSince = (iso: string | null, now: number) => (iso == null ? null : daysBetween(iso, utcDate(new Date(now))));
 
 export default function FlipsTable({ rows, now }: { rows: SymbolSignal[]; now: number }) {
   const { sorted, sort, toggle } = useTableSort<SymbolSignal>(

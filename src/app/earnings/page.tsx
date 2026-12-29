@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { EarningsInfo } from "@/lib/finnhub";
 import SiteFooter from "@/components/site-footer";
 import TvLink from "@/components/tv-link";
+import { daysUntilReport, whenLabel } from "@/lib/days";
 import { loadWatchlist } from "@/lib/watchlist";
 
 // Upcoming earnings dates for the watchlist's stocks, with each company's recent
@@ -19,19 +20,6 @@ function fmtRev(n: number | null): string {
   if (n >= 1e9) return `$${(n / 1e9).toFixed(1)}B`;
   if (n >= 1e6) return `$${(n / 1e6).toFixed(0)}M`;
   return `$${n}`;
-}
-
-function daysUntil(date: string): number {
-  return Math.round((new Date(date + "T00:00:00").getTime() - Date.now()) / 86_400_000);
-}
-
-function whenLabel(date: string): string {
-  const d = daysUntil(date);
-  if (d < 0) return "reported";
-  if (d === 0) return "today";
-  if (d === 1) return "tomorrow";
-  if (d <= 14) return `in ${d}d`;
-  return `in ${Math.round(d / 7)}w`;
 }
 
 const fmtDate = (d: string) =>
@@ -180,7 +168,7 @@ export default function Earnings() {
                           <span className="text-[#e6edf3]">{fmtDate(e.nextDate)}</span>
                           <span
                             className={
-                              daysUntil(e.nextDate) <= 7 ? "text-[#d29922]" : "text-[#8b949e]"
+                              daysUntilReport(e.nextDate) <= 7 ? "text-[#d29922]" : "text-[#8b949e]"
                             }
                           >
                             {whenLabel(e.nextDate)}

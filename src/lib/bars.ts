@@ -19,7 +19,7 @@ export function isoWeekStartUtc(d: Date): string {
 const US_DAY_DONE_HOUR = 17;
 
 /** The date and hour on the clock in New York, with daylight saving. */
-function newYorkClock(now: Date): { day: string; hour: number } {
+export function newYorkClock(now: Date): { day: string; hour: number } {
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/New_York",
     hourCycle: "h23",
