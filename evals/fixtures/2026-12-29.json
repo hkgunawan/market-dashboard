@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:11:26.676Z",
+  "generatedAt": "2026-12-29T16:59:42.613Z",
   "clusterBuys": [
     {
       "filingDate": "2026-12-28",
@@ -8,10 +8,10 @@
       "company": "Bluerock Private Real Estate Fund",
       "insiders": "3 insiders",
       "title": "Closed-End Funds",
-      "price": "$12.35",
-      "qty": "+4,205,372",
-      "deltaOwn": "+791%",
-      "value": "+$51,916,150"
+      "price": "$12.32",
+      "qty": "+3,775,002",
+      "deltaOwn": "+392%",
+      "value": "+$46,504,943"
     },
     {
       "filingDate": "2026-12-28",
@@ -28,7 +28,7 @@
     {
       "filingDate": "2026-12-28",
       "tradeDate": "2026-12-22",
-      "ticker": "NA",
+      "ticker": "",
       "company": "Vinebrook Homes Trust, Inc.",
       "insiders": "2 insiders",
       "title": "Real Estate Investment Trusts",
@@ -304,6 +304,42 @@
   ],
   "bigBuys": [
     {
+      "filingDate": "2026-12-29",
+      "tradeDate": "2026-12-17",
+      "ticker": "NTB",
+      "company": "Bank of N.T. Butterfield & Son Ltd",
+      "insiders": "Lynch Mark T",
+      "title": "Dir",
+      "price": "$51.15",
+      "qty": "+1,818",
+      "deltaOwn": "+1%",
+      "value": "+$92,991"
+    },
+    {
+      "filingDate": "2026-12-29",
+      "tradeDate": "2026-12-24",
+      "ticker": "MDXG",
+      "company": "Mimedx Group, Inc.",
+      "insiders": "Capper Joseph H",
+      "title": "CEO",
+      "price": "$3.35",
+      "qty": "+286,500",
+      "deltaOwn": "+32%",
+      "value": "+$958,371"
+    },
+    {
+      "filingDate": "2026-12-29",
+      "tradeDate": "2026-12-24",
+      "ticker": "SAGT",
+      "company": "Sagtec Global Ltd",
+      "insiders": "Ng Chen Lok",
+      "title": "CEO, 10%",
+      "price": "$1.50",
+      "qty": "+3,850,000",
+      "deltaOwn": "+43%",
+      "value": "+$5,775,000"
+    },
+    {
       "filingDate": "2026-12-28",
       "tradeDate": "2026-12-22",
       "ticker": "SNES",
@@ -534,7 +570,7 @@
     {
       "filingDate": "2026-12-28",
       "tradeDate": "2026-12-22",
-      "ticker": "NA",
+      "ticker": "",
       "company": "Vinebrook Homes Trust, Inc.",
       "insiders": "McGraner Matt",
       "title": "See Remarks",
@@ -546,7 +582,7 @@
     {
       "filingDate": "2026-12-28",
       "tradeDate": "2026-12-22",
-      "ticker": "NA",
+      "ticker": "",
       "company": "Vinebrook Homes Trust, Inc.",
       "insiders": "Richards Paul",
       "title": "See Remarks",
@@ -566,42 +602,6 @@
       "qty": "+6,972",
       "deltaOwn": "0%",
       "value": "+$139,558"
-    },
-    {
-      "filingDate": "2026-12-28",
-      "tradeDate": "2026-12-17",
-      "ticker": "BBCI",
-      "company": "Bradbury Capital Inc.",
-      "insiders": "Loo See Yuen",
-      "title": "CEO, 10%",
-      "price": "$3.82",
-      "qty": "+114,153",
-      "deltaOwn": "+1%",
-      "value": "+$435,872"
-    },
-    {
-      "filingDate": "2026-12-28",
-      "tradeDate": "2026-12-22",
-      "ticker": "BNC",
-      "company": "Bnb Standard Corp",
-      "insiders": "Yzilabs Management Ltd.",
-      "title": "10%",
-      "price": "$2.91",
-      "qty": "+482,694",
-      "deltaOwn": "+5%",
-      "value": "+$1,405,484"
-    },
-    {
-      "filingDate": "2026-12-28",
-      "tradeDate": "2026-12-23",
-      "ticker": "YSG",
-      "company": "Yatsen Holding Ltd",
-      "insiders": "Yang Donghao",
-      "title": "CFO",
-      "price": "$0.13",
-      "qty": "+1,059,960",
-      "deltaOwn": "+1%",
-      "value": "+$132,990"
     }
   ]
 }
