@@ -30,6 +30,7 @@ If something visible changed, look at it on a computer and at 390 px, the width 
 The model only writes. Code does the ranking and the checks.
 
 - **Never let the model calculate or rank.** It added rows together, and its "largest" was only the largest of the rows it got. It gets every row of the table, and `src/lib/insider-ranking.ts` works out the order.
+- **Know what one row of a source means before a table or the model gets it:** OpenInsider has one row per filing, not per purchase.
 - **Never loosen `src/lib/brief-check.ts` to get today's brief out.** A day without a new brief is fine. A wrong brief is not.
 - **To change the prompt:** raise `PROMPT_VERSION` in `src/lib/brief.ts` and write down why. Run the workflow "Evaluate insider brief" on your branch and compare the result with the older ones in `evals/results/`. Then read the answers yourself: 5 of 5 once passed, and all five had a wrong "largest" or "most".
 - **To change the check:** first add the real text that it got wrong to `evals/real-briefs.json`, with what it must find. Work that out by hand, from the table, before you run the check.

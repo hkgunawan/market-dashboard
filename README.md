@@ -58,6 +58,10 @@ All 16 texts that could be compared with the full table of their day had at leas
 
 Now the model gets every row, and code works out who is first. A brief is held back when a sentence says "largest" or "most" without naming that ticker. Ten real briefs, read by hand first, are the [test set](src/lib/brief-replay.test.ts) of the check itself.
 
+In the last week of December it happened again, in a different way. The brief of the 28th said that PRLD's $8 million were "two separate transactions of that exact amount". It was one purchase. The investment firm had filed it, and so had its person on the company's board, and the data source has one row for every filing. The ticker and the dollars were real, so the check found nothing. Of the five briefs that mentioned PRLD, two said this outright, two could be read that way, and one was right.
+
+This time the model had read its rows correctly, so the fix is in the data: filings of the same purchase become one row before the page or the model gets them ([`openinsider.ts`](src/lib/openinsider.ts)). The first idea for that rule was too simple. On 4,000 real rows it would have hidden somebody's own purchase in 14 cases, because two directors can buy the same number of shares at the same price on the same day. Now one of the two must also hold the shares indirectly, for example through a fund. That can still be wrong, and a known gap is in the [limits](evals/README.md#limits-stated-plainly).
+
 ## Did the signal work? A backtest of my own rule
 
 I trade by the Supertrend turns that the site draws, so the site should say whether they worked. Every night the scan replays them on up to 20 years of daily prices for each symbol ([`backtest.ts`](src/lib/backtest.ts)):
