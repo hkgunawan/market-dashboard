@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T03:53:25.804Z",
+  "generatedAt": "2027-01-02T03:34:33.052Z",
   "symbols": [
     {
       "symbol": "AAPL",
       "name": "Apple",
       "class": "equity",
-      "close": 336.84,
+      "close": 337.32999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.7947900007328346,
+        "macdHist": 0.8295344641706048,
         "flippedAt": "2026-12-14"
       },
       "weekly": {
@@ -44,7 +44,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.22989,
+          "perYear": 0.22998,
           "worstDrop": -0.60867,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -53,8 +53,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 387839.51,
-          "perYear": 0.25215,
+          "worth": 388403.69,
+          "perYear": 0.25227,
           "worstVsPutIn": -0.46216,
           "worstOn": "2008-11-20"
         }
@@ -64,11 +64,11 @@
       "symbol": "ABBV",
       "name": "AbbVie",
       "class": "equity",
-      "close": 290.67001,
+      "close": 290.78,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.8071944336052247,
+        "macdHist": 0.8149936612088785,
         "flippedAt": "2026-08-19"
       },
       "weekly": {
@@ -83,7 +83,7 @@
           "to": "2026-12-31",
           "trades": 47,
           "winRate": 0.53191,
-          "perYear": 0.06089,
+          "perYear": 0.06092,
           "worstDrop": -0.36718,
           "longestLosingStreak": 4,
           "inMarket": 0.58446
@@ -93,7 +93,7 @@
           "to": "2026-12-31",
           "trades": 33,
           "winRate": 0.42424,
-          "perYear": 0.05243,
+          "perYear": 0.05246,
           "worstDrop": -0.3669,
           "longestLosingStreak": 5,
           "inMarket": 0.57693
@@ -103,7 +103,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14796,
+          "perYear": 0.148,
           "worstDrop": -0.48884,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -112,8 +112,8 @@
           "from": "2013-10-17",
           "to": "2026-12-31",
           "putIn": 15900,
-          "worth": 49546.53,
-          "perYear": 0.15885,
+          "worth": 49565.28,
+          "perYear": 0.1589,
           "worstVsPutIn": -0.15055,
           "worstOn": "2015-10-22"
         }
@@ -123,11 +123,11 @@
       "symbol": "ABT",
       "name": "Abbott Laboratories",
       "class": "equity",
-      "close": 110,
+      "close": 110.010002,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.7943910644268123,
+        "macdHist": 0.7951002913973831,
         "flippedAt": "2026-12-30"
       },
       "weekly": {
@@ -142,7 +142,7 @@
           "to": "2026-12-31",
           "trades": 75,
           "winRate": 0.44,
-          "perYear": -0.00271,
+          "perYear": -0.0027,
           "worstDrop": -0.41726,
           "longestLosingStreak": 7,
           "inMarket": 0.58271
@@ -152,7 +152,7 @@
           "to": "2026-12-31",
           "trades": 43,
           "winRate": 0.53488,
-          "perYear": 0.0353,
+          "perYear": 0.03531,
           "worstDrop": -0.37225,
           "longestLosingStreak": 3,
           "inMarket": 0.57375
@@ -162,7 +162,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07528,
+          "perYear": 0.07529,
           "worstDrop": -0.41637,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -171,7 +171,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 54502.54,
+          "worth": 54507.5,
           "perYear": 0.08378,
           "worstVsPutIn": -0.22368,
           "worstOn": "2009-04-30"
@@ -182,11 +182,11 @@
       "symbol": "ACN",
       "name": "Accenture",
       "class": "equity",
-      "close": 234.080002,
+      "close": 234.039993,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.54510945042342,
+        "macdHist": 1.5422724716326601,
         "flippedAt": "2026-12-16"
       },
       "weekly": {
@@ -221,7 +221,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10552,
+          "perYear": 0.10551,
           "worstDrop": -0.70045,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -230,8 +230,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 59027.43,
-          "perYear": 0.09099,
+          "worth": 59017.34,
+          "perYear": 0.09097,
           "worstVsPutIn": -0.28048,
           "worstOn": "2008-11-20"
         }
@@ -241,11 +241,11 @@
       "symbol": "ADBE",
       "name": "Adobe",
       "class": "equity",
-      "close": 202.239,
+      "close": 202.2,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.3088221569697236,
+        "macdHist": 1.3060567248709596,
         "flippedAt": "2026-11-06"
       },
       "weekly": {
@@ -280,7 +280,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.086,
+          "perYear": 0.08599,
           "worstDrop": -0.71903,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -289,8 +289,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 62853.69,
-          "perYear": 0.09663,
+          "worth": 62841.57,
+          "perYear": 0.09661,
           "worstVsPutIn": -0.48845,
           "worstOn": "2009-02-26"
         }
@@ -300,11 +300,11 @@
       "symbol": "AIG",
       "name": "American International Group",
       "class": "equity",
-      "close": 76.92,
+      "close": 76.93,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.5899260022303605,
+        "macdHist": 0.5906350873838899,
         "flippedAt": "2026-12-28"
       },
       "weekly": {
@@ -319,7 +319,7 @@
           "to": "2026-12-31",
           "trades": 69,
           "winRate": 0.36232,
-          "perYear": 0.0114,
+          "perYear": 0.01141,
           "worstDrop": -0.56213,
           "longestLosingStreak": 9,
           "inMarket": 0.50708
@@ -339,7 +339,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.13239,
+          "perYear": -0.13238,
           "worstDrop": -0.99431,
           "longestLosingStreak": 1,
           "inMarket": 1
@@ -348,8 +348,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 37166.3,
-          "perYear": 0.04819,
+          "worth": 37171.14,
+          "perYear": 0.0482,
           "worstVsPutIn": -0.94532,
           "worstOn": "2008-09-17"
         }
@@ -359,11 +359,11 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "class": "equity",
-      "close": 466.25,
+      "close": 466.37,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.563887554958563,
+        "macdHist": 1.572396576800966,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -398,7 +398,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.22421,
+          "perYear": 0.22423,
           "worstDrop": -0.84055,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -407,8 +407,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 1415520.12,
-          "perYear": 0.36143,
+          "worth": 1415884.44,
+          "perYear": 0.36145,
           "worstVsPutIn": -0.69272,
           "worstOn": "2008-11-25"
         }
@@ -418,11 +418,11 @@
       "symbol": "AMGN",
       "name": "Amgen",
       "class": "equity",
-      "close": 470.28,
+      "close": 470.32999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -0.7851273554152081,
+        "macdHist": -0.7815826387326803,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -437,7 +437,7 @@
           "to": "2026-12-31",
           "trades": 74,
           "winRate": 0.44595,
-          "perYear": 0.00719,
+          "perYear": 0.0072,
           "worstDrop": -0.51404,
           "longestLosingStreak": 4,
           "inMarket": 0.55708
@@ -466,8 +466,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 91625.82,
-          "perYear": 0.12987,
+          "worth": 91635.56,
+          "perYear": 0.12988,
           "worstVsPutIn": -0.16537,
           "worstOn": "2008-03-19"
         }
@@ -477,11 +477,11 @@
       "symbol": "AMT",
       "name": "American Tower",
       "class": "equity",
-      "close": 195.86,
+      "close": 195.84,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -0.22477651345086747,
+        "macdHist": -0.22619468375795115,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -496,7 +496,7 @@
           "to": "2026-12-31",
           "trades": 60,
           "winRate": 0.41667,
-          "perYear": 0.02888,
+          "perYear": 0.02887,
           "worstDrop": -0.37696,
           "longestLosingStreak": 8,
           "inMarket": 0.56917
@@ -506,7 +506,7 @@
           "to": "2026-12-31",
           "trades": 44,
           "winRate": 0.43182,
-          "perYear": 0.0093,
+          "perYear": 0.00929,
           "worstDrop": -0.43548,
           "longestLosingStreak": 6,
           "inMarket": 0.53042
@@ -516,7 +516,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07981,
+          "perYear": 0.0798,
           "worstDrop": -0.55949,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -525,8 +525,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 49649.21,
-          "perYear": 0.07526,
+          "worth": 49644.14,
+          "perYear": 0.07525,
           "worstVsPutIn": -0.49972,
           "worstOn": "2008-11-20"
         }
@@ -536,11 +536,11 @@
       "symbol": "AMZN",
       "name": "Amazon",
       "class": "equity",
-      "close": 269.89001,
+      "close": 270.019989,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.3528798618137583,
+        "macdHist": 1.3620964797307997,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -555,7 +555,7 @@
           "to": "2026-12-31",
           "trades": 76,
           "winRate": 0.5,
-          "perYear": 0.09559,
+          "perYear": 0.09562,
           "worstDrop": -0.53909,
           "longestLosingStreak": 4,
           "inMarket": 0.5875
@@ -565,7 +565,7 @@
           "to": "2026-12-31",
           "trades": 49,
           "winRate": 0.44898,
-          "perYear": 0.13529,
+          "perYear": 0.13532,
           "worstDrop": -0.56466,
           "longestLosingStreak": 9,
           "inMarket": 0.63438
@@ -575,7 +575,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.23928,
+          "perYear": 0.23931,
           "worstDrop": -0.63605,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -584,8 +584,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 388524.77,
-          "perYear": 0.2523,
+          "worth": 388711.89,
+          "perYear": 0.25234,
           "worstVsPutIn": -0.53516,
           "worstOn": "2008-11-20"
         }
@@ -595,11 +595,11 @@
       "symbol": "AVGO",
       "name": "Broadcom",
       "class": "equity",
-      "close": 386.70999,
+      "close": 386.85001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.0005658872947656,
+        "macdHist": 1.0104944976145163,
         "flippedAt": "2026-12-16"
       },
       "weekly": {
@@ -614,7 +614,7 @@
           "to": "2026-12-31",
           "trades": 64,
           "winRate": 0.53125,
-          "perYear": 0.16589,
+          "perYear": 0.16592,
           "worstDrop": -0.43568,
           "longestLosingStreak": 4,
           "inMarket": 0.62063
@@ -624,7 +624,7 @@
           "to": "2026-12-31",
           "trades": 44,
           "winRate": 0.47727,
-          "perYear": 0.16036,
+          "perYear": 0.16038,
           "worstDrop": -0.40944,
           "longestLosingStreak": 5,
           "inMarket": 0.62518
@@ -634,7 +634,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.37402,
+          "perYear": 0.37405,
           "worstDrop": -0.48789,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -643,8 +643,8 @@
           "from": "2010-05-24",
           "to": "2026-12-31",
           "putIn": 20000,
-          "worth": 777097.56,
-          "perYear": 0.37645,
+          "worth": 777378.94,
+          "perYear": 0.37649,
           "worstVsPutIn": -0.1031,
           "worstOn": "2010-09-10"
         }
@@ -654,11 +654,11 @@
       "symbol": "AXP",
       "name": "American Express",
       "class": "equity",
-      "close": 298.79999,
+      "close": 298.79001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.0673442214861035,
+        "macdHist": 1.0666365545028622,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -702,8 +702,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 93315.02,
-          "perYear": 0.13146,
+          "worth": 93311.9,
+          "perYear": 0.13145,
           "worstVsPutIn": -0.65832,
           "worstOn": "2009-03-06"
         }
@@ -713,11 +713,11 @@
       "symbol": "BA",
       "name": "Boeing",
       "class": "equity",
-      "close": 158.94,
+      "close": 158.98,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.2369079363835516,
+        "macdHist": 1.2397442769976692,
         "flippedAt": "2026-08-21"
       },
       "weekly": {
@@ -752,7 +752,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.02873,
+          "perYear": 0.02874,
           "worstDrop": -0.78437,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -761,8 +761,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 30982.39,
-          "perYear": 0.03058,
+          "worth": 30990.19,
+          "perYear": 0.0306,
           "worstVsPutIn": -0.50286,
           "worstOn": "2009-03-03"
         }
@@ -831,11 +831,11 @@
       "symbol": "BK",
       "name": "BNY Mellon",
       "class": "equity",
-      "close": 140.25999,
-      "asOf": "2026-12-30",
+      "close": 138.67999,
+      "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.7530585966406687,
+        "macdHist": 0.5021471556414019,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -846,42 +846,42 @@
       "alignment": "down",
       "backtest": {
         "candles": {
-          "from": "2007-11-30",
-          "to": "2026-12-30",
+          "from": "2007-12-03",
+          "to": "2026-12-31",
           "trades": 71,
           "winRate": 0.40845,
-          "perYear": -0.0158,
+          "perYear": -0.01581,
           "worstDrop": -0.71098,
           "longestLosingStreak": 7,
           "inMarket": 0.54063
         },
         "ha": {
-          "from": "2007-11-30",
-          "to": "2026-12-30",
+          "from": "2007-12-03",
+          "to": "2026-12-31",
           "trades": 50,
           "winRate": 0.4,
-          "perYear": -0.01495,
+          "perYear": -0.01498,
           "worstDrop": -0.6999,
           "longestLosingStreak": 5,
-          "inMarket": 0.55188
+          "inMarket": 0.55167
         },
         "hold": {
-          "from": "2007-11-30",
-          "to": "2026-12-30",
+          "from": "2007-12-03",
+          "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05777,
+          "perYear": 0.05713,
           "worstDrop": -0.64472,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
-          "from": "2007-11-30",
-          "to": "2026-12-30",
-          "putIn": 23000,
-          "worth": 81537.36,
-          "perYear": 0.11879,
-          "worstVsPutIn": -0.50648,
+          "from": "2007-12-03",
+          "to": "2026-12-31",
+          "putIn": 22900,
+          "worth": 80330.11,
+          "perYear": 0.11837,
+          "worstVsPutIn": -0.49949,
           "worstOn": "2009-01-20"
         }
       }
@@ -890,11 +890,11 @@
       "symbol": "BKNG",
       "name": "Booking Holdings",
       "class": "equity",
-      "close": 145.34,
+      "close": 145.33,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -0.3370124499301457,
+        "macdHist": -0.33772153508364977,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -938,8 +938,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 157366.83,
-          "perYear": 0.17627,
+          "worth": 157356,
+          "perYear": 0.17626,
           "worstVsPutIn": -0.54707,
           "worstOn": "2008-10-27"
         }
@@ -949,11 +949,11 @@
       "symbol": "BLK",
       "name": "BlackRock",
       "class": "equity",
-      "close": 1104.96997,
+      "close": 1104.58997,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 4.747874404642383,
+        "macdHist": 4.720929168808166,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -988,7 +988,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09315,
+          "perYear": 0.09313,
           "worstDrop": -0.6075,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -997,8 +997,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 75892.87,
-          "perYear": 0.11338,
+          "worth": 75866.77,
+          "perYear": 0.11335,
           "worstVsPutIn": -0.49448,
           "worstOn": "2008-11-19"
         }
@@ -1008,11 +1008,11 @@
       "symbol": "BMY",
       "name": "Bristol-Myers Squibb",
       "class": "equity",
-      "close": 55.31,
+      "close": 55.3,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.22906980570290525,
+        "macdHist": 0.22836072054938228,
         "flippedAt": "2026-12-11"
       },
       "weekly": {
@@ -1047,7 +1047,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03337,
+          "perYear": 0.03336,
           "worstDrop": -0.51115,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1056,8 +1056,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 29743.88,
-          "perYear": 0.02655,
+          "worth": 29738.5,
+          "perYear": 0.02654,
           "worstVsPutIn": -0.23729,
           "worstOn": "2008-10-16"
         }
@@ -1067,11 +1067,11 @@
       "symbol": "BRK.B",
       "name": "Berkshire Hathaway B",
       "class": "equity",
-      "close": 586.94,
+      "close": 587.01001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 2.3206756471698657,
+        "macdHist": 2.3256399523297406,
         "flippedAt": "2026-12-22"
       },
       "weekly": {
@@ -1096,7 +1096,7 @@
           "to": "2026-12-31",
           "trades": 54,
           "winRate": 0.5,
-          "perYear": 0.02266,
+          "perYear": 0.02267,
           "worstDrop": -0.39192,
           "longestLosingStreak": 6,
           "inMarket": 0.57958
@@ -1106,7 +1106,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10064,
+          "perYear": 0.10065,
           "worstDrop": -0.53862,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1115,8 +1115,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 95189.21,
-          "perYear": 0.13318,
+          "worth": 95200.57,
+          "perYear": 0.13319,
           "worstVsPutIn": -0.4104,
           "worstOn": "2009-02-23"
         }
@@ -1126,11 +1126,11 @@
       "symbol": "C",
       "name": "Citigroup",
       "class": "equity",
-      "close": 109.69,
+      "close": 109.7,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.733439175854516,
+        "macdHist": 0.7341482610080456,
         "flippedAt": "2026-07-14"
       },
       "weekly": {
@@ -1165,7 +1165,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.0566,
+          "perYear": -0.05659,
           "worstDrop": -0.97066,
           "longestLosingStreak": 1,
           "inMarket": 1
@@ -1174,8 +1174,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 47355.77,
-          "perYear": 0.07091,
+          "worth": 47360.09,
+          "perYear": 0.07092,
           "worstVsPutIn": -0.88776,
           "worstOn": "2009-02-27"
         }
@@ -1185,11 +1185,11 @@
       "symbol": "CAT",
       "name": "Caterpillar",
       "class": "equity",
-      "close": 567.72498,
+      "close": 567.73999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 4.594870184582078,
+        "macdHist": 4.595934521397516,
         "flippedAt": "2026-10-13"
       },
       "weekly": {
@@ -1233,7 +1233,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 121692.53,
+          "worth": 121695.75,
           "perYear": 0.15436,
           "worstVsPutIn": -0.58433,
           "worstOn": "2009-03-02"
@@ -1244,11 +1244,11 @@
       "symbol": "CHTR",
       "name": "Charter Communications",
       "class": "equity",
-      "close": 177.75,
+      "close": 177.66,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -1.6092443472738989,
+        "macdHist": -1.6156261136556633,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -1263,7 +1263,7 @@
           "to": "2026-12-31",
           "trades": 54,
           "winRate": 0.46296,
-          "perYear": 0.08103,
+          "perYear": 0.08099,
           "worstDrop": -0.65792,
           "longestLosingStreak": 8,
           "inMarket": 0.57536
@@ -1273,7 +1273,7 @@
           "to": "2026-12-31",
           "trades": 34,
           "winRate": 0.5,
-          "perYear": 0.11648,
+          "perYear": 0.11644,
           "worstDrop": -0.67381,
           "longestLosingStreak": 7,
           "inMarket": 0.57094
@@ -1283,7 +1283,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10912,
+          "perYear": 0.10908,
           "worstDrop": -0.87554,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1292,8 +1292,8 @@
           "from": "2010-10-20",
           "to": "2026-12-31",
           "putIn": 19500,
-          "worth": 21078.86,
-          "perYear": 0.00946,
+          "worth": 21068.19,
+          "perYear": 0.0094,
           "worstVsPutIn": -0.38042,
           "worstOn": "2026-10-26"
         }
@@ -1303,11 +1303,11 @@
       "symbol": "CL",
       "name": "Colgate-Palmolive",
       "class": "equity",
-      "close": 94.010002,
+      "close": 94.059998,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -0.10925639913636731,
+        "macdHist": -0.1057112570027906,
         "flippedAt": "2026-12-16"
       },
       "weekly": {
@@ -1332,7 +1332,7 @@
           "to": "2026-12-31",
           "trades": 53,
           "winRate": 0.39623,
-          "perYear": -0.01121,
+          "perYear": -0.01118,
           "worstDrop": -0.40035,
           "longestLosingStreak": 5,
           "inMarket": 0.50396
@@ -1342,7 +1342,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04576,
+          "perYear": 0.04579,
           "worstDrop": -0.32366,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1351,8 +1351,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 35872.29,
-          "perYear": 0.0448,
+          "worth": 35891.37,
+          "perYear": 0.04485,
           "worstVsPutIn": -0.27355,
           "worstOn": "2008-10-27"
         }
@@ -1480,11 +1480,11 @@
       "symbol": "COP",
       "name": "ConocoPhillips",
       "class": "equity",
-      "close": 139.39999,
+      "close": 139.42,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.7542461895602415,
+        "macdHist": 1.7556650689524191,
         "flippedAt": "2026-12-22"
       },
       "weekly": {
@@ -1499,7 +1499,7 @@
           "to": "2026-12-31",
           "trades": 75,
           "winRate": 0.44,
-          "perYear": 0.03841,
+          "perYear": 0.03842,
           "worstDrop": -0.59453,
           "longestLosingStreak": 9,
           "inMarket": 0.51479
@@ -1509,7 +1509,7 @@
           "to": "2026-12-31",
           "trades": 54,
           "winRate": 0.46296,
-          "perYear": -0.00123,
+          "perYear": -0.00122,
           "worstDrop": -0.57089,
           "longestLosingStreak": 4,
           "inMarket": 0.49104
@@ -1519,7 +1519,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04491,
+          "perYear": 0.04492,
           "worstDrop": -0.7387,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1528,8 +1528,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 53750.19,
-          "perYear": 0.08251,
+          "worth": 53757.9,
+          "perYear": 0.08253,
           "worstVsPutIn": -0.56668,
           "worstOn": "2020-03-18"
         }
@@ -1539,11 +1539,11 @@
       "symbol": "COST",
       "name": "Costco",
       "class": "equity",
-      "close": 1051.28503,
+      "close": 1051.37,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.766610849624941,
+        "macdHist": 2.7726359461742556,
         "flippedAt": "2026-12-11"
       },
       "weekly": {
@@ -1578,7 +1578,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15482,
+          "perYear": 0.15483,
           "worstDrop": -0.48513,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1587,8 +1587,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 170800.83,
-          "perYear": 0.18321,
+          "worth": 170814.64,
+          "perYear": 0.18322,
           "worstVsPutIn": -0.35959,
           "worstOn": "2009-03-09"
         }
@@ -1598,11 +1598,11 @@
       "symbol": "CRM",
       "name": "Salesforce",
       "class": "equity",
-      "close": 152.50999,
+      "close": 152.53,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.4391931155192843,
+        "macdHist": 1.440611994911487,
         "flippedAt": "2026-11-06"
       },
       "weekly": {
@@ -1646,8 +1646,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 76176.06,
-          "perYear": 0.1137,
+          "worth": 76186.05,
+          "perYear": 0.11372,
           "worstVsPutIn": -0.60173,
           "worstOn": "2008-11-19"
         }
@@ -1657,11 +1657,11 @@
       "symbol": "CSCO",
       "name": "Cisco",
       "class": "equity",
-      "close": 134.25,
+      "close": 134.31,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.47970468915896447,
+        "macdHist": 0.4839592000801538,
         "flippedAt": "2026-12-03"
       },
       "weekly": {
@@ -1676,7 +1676,7 @@
           "to": "2026-12-31",
           "trades": 72,
           "winRate": 0.41667,
-          "perYear": 0.02199,
+          "perYear": 0.02201,
           "worstDrop": -0.44666,
           "longestLosingStreak": 7,
           "inMarket": 0.53979
@@ -1686,7 +1686,7 @@
           "to": "2026-12-31",
           "trades": 52,
           "winRate": 0.48077,
-          "perYear": 0.0365,
+          "perYear": 0.03653,
           "worstDrop": -0.4267,
           "longestLosingStreak": 4,
           "inMarket": 0.53083
@@ -1696,7 +1696,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08558,
+          "perYear": 0.0856,
           "worstDrop": -0.53131,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1705,8 +1705,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 99087.13,
-          "perYear": 0.13666,
+          "worth": 99131.41,
+          "perYear": 0.1367,
           "worstVsPutIn": -0.3945,
           "worstOn": "2008-11-20"
         }
@@ -1716,11 +1716,11 @@
       "symbol": "CVS",
       "name": "CVS Health",
       "class": "equity",
-      "close": 79.615,
+      "close": 79.63,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.40329605298983506,
+        "macdHist": 0.4043596807201293,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -1755,7 +1755,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0371,
+          "perYear": 0.03711,
           "worstDrop": -0.67915,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1764,8 +1764,8 @@
           "from": "2007-12-04",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 31756.51,
-          "perYear": 0.033,
+          "worth": 31762.49,
+          "perYear": 0.03301,
           "worstVsPutIn": -0.37198,
           "worstOn": "2008-10-27"
         }
@@ -1775,11 +1775,11 @@
       "symbol": "CVX",
       "name": "Chevron",
       "class": "equity",
-      "close": 215.73,
+      "close": 215.87,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 2.635694647218628,
+        "macdHist": 2.6456218393680646,
         "flippedAt": "2026-12-22"
       },
       "weekly": {
@@ -1794,7 +1794,7 @@
           "to": "2026-12-31",
           "trades": 71,
           "winRate": 0.52113,
-          "perYear": 0.03053,
+          "perYear": 0.03056,
           "worstDrop": -0.31968,
           "longestLosingStreak": 5,
           "inMarket": 0.54021
@@ -1804,7 +1804,7 @@
           "to": "2026-12-31",
           "trades": 48,
           "winRate": 0.47917,
-          "perYear": 0.02945,
+          "perYear": 0.02949,
           "worstDrop": -0.45864,
           "longestLosingStreak": 4,
           "inMarket": 0.525
@@ -1814,7 +1814,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04864,
+          "perYear": 0.04867,
           "worstDrop": -0.59792,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1823,8 +1823,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 45216.72,
-          "perYear": 0.06663,
+          "worth": 45246.06,
+          "perYear": 0.06669,
           "worstVsPutIn": -0.45254,
           "worstOn": "2020-03-23"
         }
@@ -1834,11 +1834,11 @@
       "symbol": "DE",
       "name": "Deere",
       "class": "equity",
-      "close": 615.71997,
+      "close": 615.51001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.1479868037562886,
+        "macdHist": 1.1330988518727985,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -1873,7 +1873,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10732,
+          "perYear": 0.1073,
           "worstDrop": -0.73778,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1882,8 +1882,8 @@
           "from": "2007-12-04",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 126329.65,
-          "perYear": 0.15756,
+          "worth": 126286.57,
+          "perYear": 0.15753,
           "worstVsPutIn": -0.60856,
           "worstOn": "2008-10-27"
         }
@@ -1893,11 +1893,11 @@
       "symbol": "DHR",
       "name": "Danaher",
       "class": "equity",
-      "close": 236.28999,
+      "close": 236.33,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.6186720285604803,
+        "macdHist": 0.6215090782597423,
         "flippedAt": "2026-07-27"
       },
       "weekly": {
@@ -1912,7 +1912,7 @@
           "to": "2026-12-31",
           "trades": 69,
           "winRate": 0.43478,
-          "perYear": 0.0229,
+          "perYear": 0.02291,
           "worstDrop": -0.41972,
           "longestLosingStreak": 6,
           "inMarket": 0.61833
@@ -1922,7 +1922,7 @@
           "to": "2026-12-31",
           "trades": 52,
           "winRate": 0.46154,
-          "perYear": 0.02717,
+          "perYear": 0.02718,
           "worstDrop": -0.45079,
           "longestLosingStreak": 6,
           "inMarket": 0.59229
@@ -1932,7 +1932,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11562,
+          "perYear": 0.11563,
           "worstDrop": -0.45802,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -1941,8 +1941,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 93618.92,
-          "perYear": 0.13174,
+          "worth": 93634.77,
+          "perYear": 0.13175,
           "worstVsPutIn": -0.35107,
           "worstOn": "2008-11-20"
         }
@@ -1952,11 +1952,11 @@
       "symbol": "DIS",
       "name": "Walt Disney",
       "class": "equity",
-      "close": 133.070007,
+      "close": 133.12,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -0.00639732002610538,
+        "macdHist": -0.002852390618047096,
         "flippedAt": "2026-10-12"
       },
       "weekly": {
@@ -1971,7 +1971,7 @@
           "to": "2026-12-31",
           "trades": 63,
           "winRate": 0.52381,
-          "perYear": 0.07208,
+          "perYear": 0.0721,
           "worstDrop": -0.52599,
           "longestLosingStreak": 5,
           "inMarket": 0.55458
@@ -1981,7 +1981,7 @@
           "to": "2026-12-31",
           "trades": 42,
           "winRate": 0.57143,
-          "perYear": 0.08846,
+          "perYear": 0.08848,
           "worstDrop": -0.43493,
           "longestLosingStreak": 3,
           "inMarket": 0.54937
@@ -1991,7 +1991,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07567,
+          "perYear": 0.07569,
           "worstDrop": -0.60715,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2000,8 +2000,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 46926.78,
-          "perYear": 0.07007,
+          "worth": 46944.41,
+          "perYear": 0.0701,
           "worstVsPutIn": -0.4316,
           "worstOn": "2009-03-09"
         }
@@ -2011,11 +2011,11 @@
       "symbol": "DUK",
       "name": "Duke Energy",
       "class": "equity",
-      "close": 127.050003,
+      "close": 127.080002,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.24231309246110616,
+        "macdHist": 0.24444027701317989,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -2050,7 +2050,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04063,
+          "perYear": 0.04064,
           "worstDrop": -0.42836,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2059,8 +2059,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 38559.13,
-          "perYear": 0.05169,
+          "worth": 38568.23,
+          "perYear": 0.05171,
           "worstVsPutIn": -0.30644,
           "worstOn": "2009-03-09"
         }
@@ -2070,11 +2070,11 @@
       "symbol": "EMR",
       "name": "Emerson Electric",
       "class": "equity",
-      "close": 159.49001,
+      "close": 159.45,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.4610280224019334,
+        "macdHist": 0.45819097270267173,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -2109,7 +2109,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05488,
+          "perYear": 0.05486,
           "worstDrop": -0.57356,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2118,8 +2118,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 57651.18,
-          "perYear": 0.08886,
+          "worth": 57636.71,
+          "perYear": 0.08884,
           "worstVsPutIn": -0.41916,
           "worstOn": "2009-03-09"
         }
@@ -2129,11 +2129,11 @@
       "symbol": "F",
       "name": "Ford",
       "class": "equity",
-      "close": 12.38,
+      "close": 12.39,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.08541458577660915,
+        "macdHist": 0.08612367093014012,
         "flippedAt": "2026-11-27"
       },
       "weekly": {
@@ -2148,7 +2148,7 @@
           "to": "2026-12-31",
           "trades": 79,
           "winRate": 0.36709,
-          "perYear": 0.00172,
+          "perYear": 0.00176,
           "worstDrop": -0.72295,
           "longestLosingStreak": 6,
           "inMarket": 0.49208
@@ -2158,7 +2158,7 @@
           "to": "2026-12-31",
           "trades": 48,
           "winRate": 0.33333,
-          "perYear": 0.02185,
+          "perYear": 0.0219,
           "worstDrop": -0.70838,
           "longestLosingStreak": 5,
           "inMarket": 0.5225
@@ -2168,7 +2168,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.02642,
+          "perYear": 0.02647,
           "worstDrop": -0.85142,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2177,8 +2177,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 28451.3,
-          "perYear": 0.02214,
+          "worth": 28474.28,
+          "perYear": 0.02222,
           "worstVsPutIn": -0.757,
           "worstOn": "2008-11-19"
         }
@@ -2188,11 +2188,11 @@
       "symbol": "FDX",
       "name": "FedEx",
       "class": "equity",
-      "close": 308.39001,
+      "close": 308.42001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.0016847064531857,
+        "macdHist": 2.003811961913723,
         "flippedAt": "2026-12-10"
       },
       "weekly": {
@@ -2227,7 +2227,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07426,
+          "perYear": 0.07427,
           "worstDrop": -0.67013,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2236,8 +2236,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 63194.86,
-          "perYear": 0.09712,
+          "worth": 63201.01,
+          "perYear": 0.09713,
           "worstVsPutIn": -0.54167,
           "worstOn": "2009-03-09"
         }
@@ -2247,11 +2247,11 @@
       "symbol": "GD",
       "name": "General Dynamics",
       "class": "equity",
-      "close": 380.32999,
+      "close": 380.81,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.0723516524259131,
+        "macdHist": 1.1063884488804927,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -2266,7 +2266,7 @@
           "to": "2026-12-31",
           "trades": 73,
           "winRate": 0.46575,
-          "perYear": 0.03682,
+          "perYear": 0.03689,
           "worstDrop": -0.41925,
           "longestLosingStreak": 5,
           "inMarket": 0.59646
@@ -2276,7 +2276,7 @@
           "to": "2026-12-31",
           "trades": 48,
           "winRate": 0.39583,
-          "perYear": 0.03714,
+          "perYear": 0.03721,
           "worstDrop": -0.44961,
           "longestLosingStreak": 5,
           "inMarket": 0.63292
@@ -2286,7 +2286,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07898,
+          "perYear": 0.07905,
           "worstDrop": -0.61617,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2295,8 +2295,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 72257.57,
-          "perYear": 0.10904,
+          "worth": 72348.77,
+          "perYear": 0.10915,
           "worstVsPutIn": -0.4943,
           "worstOn": "2009-03-09"
         }
@@ -2306,11 +2306,11 @@
       "symbol": "GE",
       "name": "GE Aerospace",
       "class": "equity",
-      "close": 340.82501,
+      "close": 340.95999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.36491062235069194,
+        "macdHist": 0.374481853753025,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
@@ -2325,7 +2325,7 @@
           "to": "2026-12-31",
           "trades": 71,
           "winRate": 0.42254,
-          "perYear": 0.05845,
+          "perYear": 0.05847,
           "worstDrop": -0.46811,
           "longestLosingStreak": 8,
           "inMarket": 0.52083
@@ -2335,7 +2335,7 @@
           "to": "2026-12-31",
           "trades": 48,
           "winRate": 0.41667,
-          "perYear": 0.07159,
+          "perYear": 0.07162,
           "worstDrop": -0.60272,
           "longestLosingStreak": 9,
           "inMarket": 0.54792
@@ -2345,7 +2345,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03306,
+          "perYear": 0.03308,
           "worstDrop": -0.85143,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2354,8 +2354,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 92081.93,
-          "perYear": 0.1303,
+          "worth": 92118.4,
+          "perYear": 0.13033,
           "worstVsPutIn": -0.6978,
           "worstOn": "2009-03-05"
         }
@@ -2365,11 +2365,11 @@
       "symbol": "GILD",
       "name": "Gilead Sciences",
       "class": "equity",
-      "close": 163.78999,
+      "close": 163.84,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.0839056581561501,
+        "macdHist": 1.0874517930089413,
         "flippedAt": "2026-12-14"
       },
       "weekly": {
@@ -2404,7 +2404,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10772,
+          "perYear": 0.10774,
           "worstDrop": -0.53645,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2413,8 +2413,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 80147.82,
-          "perYear": 0.11817,
+          "worth": 80172.29,
+          "perYear": 0.1182,
           "worstVsPutIn": -0.3071,
           "worstOn": "2010-07-16"
         }
@@ -2424,11 +2424,11 @@
       "symbol": "GM",
       "name": "General Motors",
       "class": "equity",
-      "close": 90.32,
+      "close": 90.31,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.6717112551768751,
+        "macdHist": 0.6710021700233457,
         "flippedAt": "2026-12-21"
       },
       "weekly": {
@@ -2443,7 +2443,7 @@
           "to": "2026-12-31",
           "trades": 70,
           "winRate": 0.35714,
-          "perYear": -0.0227,
+          "perYear": -0.02271,
           "worstDrop": -0.66054,
           "longestLosingStreak": 6,
           "inMarket": 0.47385
@@ -2453,7 +2453,7 @@
           "to": "2026-12-31",
           "trades": 47,
           "winRate": 0.34043,
-          "perYear": 0.24334,
+          "perYear": 0.24333,
           "worstDrop": -0.60146,
           "longestLosingStreak": 11,
           "inMarket": 0.5377
@@ -2463,7 +2463,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.33517,
+          "perYear": 0.33516,
           "worstDrop": -0.63855,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2472,8 +2472,8 @@
           "from": "2009-11-17",
           "to": "2026-12-31",
           "putIn": 20500,
-          "worth": 237300.56,
-          "perYear": 0.24862,
+          "worth": 237274.29,
+          "perYear": 0.24861,
           "worstVsPutIn": -0.36746,
           "worstOn": "2010-08-11"
         }
@@ -2483,11 +2483,11 @@
       "symbol": "GOOG",
       "name": "Alphabet C",
       "class": "equity",
-      "close": 277.54501,
+      "close": 277.67999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.4424415232868646,
+        "macdHist": 1.4520127546891977,
         "flippedAt": "2026-12-24"
       },
       "weekly": {
@@ -2502,7 +2502,7 @@
           "to": "2026-12-31",
           "trades": 77,
           "winRate": 0.49351,
-          "perYear": 0.09717,
+          "perYear": 0.0972,
           "worstDrop": -0.35783,
           "longestLosingStreak": 6,
           "inMarket": 0.55646
@@ -2522,7 +2522,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15684,
+          "perYear": 0.15687,
           "worstDrop": -0.64166,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2531,8 +2531,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 218269.54,
-          "perYear": 0.20391,
+          "worth": 218375.7,
+          "perYear": 0.20395,
           "worstVsPutIn": -0.48672,
           "worstOn": "2008-11-24"
         }
@@ -2542,11 +2542,11 @@
       "symbol": "GOOGL",
       "name": "Alphabet A",
       "class": "equity",
-      "close": 281.040009,
+      "close": 281.25,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.3249064901939707,
+        "macdHist": 1.3397966402414707,
         "flippedAt": "2026-12-24"
       },
       "weekly": {
@@ -2561,7 +2561,7 @@
           "to": "2026-12-31",
           "trades": 72,
           "winRate": 0.52778,
-          "perYear": 0.10566,
+          "perYear": 0.1057,
           "worstDrop": -0.37124,
           "longestLosingStreak": 6,
           "inMarket": 0.55396
@@ -2581,7 +2581,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.15731,
+          "perYear": 0.15736,
           "worstDrop": -0.64166,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2590,8 +2590,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 219416.54,
-          "perYear": 0.20435,
+          "worth": 219580.48,
+          "perYear": 0.20441,
           "worstVsPutIn": -0.48672,
           "worstOn": "2008-11-24"
         }
@@ -2601,11 +2601,11 @@
       "symbol": "GS",
       "name": "Goldman Sachs",
       "class": "equity",
-      "close": 797.049988,
+      "close": 797.02002,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.7012362722728405,
+        "macdHist": 2.6991112858847632,
         "flippedAt": "2026-07-29"
       },
       "weekly": {
@@ -2649,8 +2649,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 90326.33,
-          "perYear": 0.12863,
+          "worth": 90322.94,
+          "perYear": 0.12862,
           "worstVsPutIn": -0.68581,
           "worstOn": "2008-11-20"
         }
@@ -2660,11 +2660,11 @@
       "symbol": "HD",
       "name": "Home Depot",
       "class": "equity",
-      "close": 319.67001,
+      "close": 319.85999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -1.4221901359261562,
+        "macdHist": -1.4087189361793864,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -2699,7 +2699,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.13478,
+          "perYear": 0.13482,
           "worstDrop": -0.41253,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2708,8 +2708,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 93160.44,
-          "perYear": 0.13131,
+          "worth": 93215.8,
+          "perYear": 0.13136,
           "worstVsPutIn": -0.31229,
           "worstOn": "2008-10-24"
         }
@@ -2719,11 +2719,11 @@
       "symbol": "HON",
       "name": "Honeywell",
       "class": "equity",
-      "close": 227.25999,
+      "close": 227.27,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.5605794464940206,
+        "macdHist": 0.5612892407326688,
         "flippedAt": "2026-10-01"
       },
       "weekly": {
@@ -2767,8 +2767,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 62944.67,
-          "perYear": 0.09676,
+          "worth": 62947.44,
+          "perYear": 0.09677,
           "worstVsPutIn": -0.53457,
           "worstOn": "2008-11-20"
         }
@@ -2778,11 +2778,11 @@
       "symbol": "IBM",
       "name": "IBM",
       "class": "equity",
-      "close": 279.25,
+      "close": 279.22,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -0.44731776845511284,
+        "macdHist": -0.44944502391575014,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -2817,7 +2817,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05475,
+          "perYear": 0.05474,
           "worstDrop": -0.56084,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2826,8 +2826,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 43671.1,
-          "perYear": 0.06339,
+          "worth": 43666.41,
+          "perYear": 0.06338,
           "worstVsPutIn": -0.3707,
           "worstOn": "2008-11-20"
         }
@@ -2837,11 +2837,11 @@
       "symbol": "INTC",
       "name": "Intel",
       "class": "equity",
-      "close": 55.51,
+      "close": 55.52,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.5792667009566097,
+        "macdHist": 0.5799757861101389,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -2876,7 +2876,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04044,
+          "perYear": 0.04045,
           "worstDrop": -0.73521,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2885,8 +2885,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 42496.96,
-          "perYear": 0.06085,
+          "worth": 42504.62,
+          "perYear": 0.06086,
           "worstVsPutIn": -0.43163,
           "worstOn": "2008-11-20"
         }
@@ -2896,11 +2896,11 @@
       "symbol": "INTU",
       "name": "Intuit",
       "class": "equity",
-      "close": 275.019989,
+      "close": 274.98999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.7988999633909781,
+        "macdHist": 1.7967727788388919,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -2935,7 +2935,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12469,
+          "perYear": 0.12468,
           "worstDrop": -0.68408,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -2944,8 +2944,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 73030.6,
-          "perYear": 0.10998,
+          "worth": 73022.63,
+          "perYear": 0.10997,
           "worstVsPutIn": -0.27751,
           "worstOn": "2008-11-19"
         }
@@ -2955,11 +2955,11 @@
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "class": "equity",
-      "close": 257,
+      "close": 257.089996,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.9937693266566296,
+        "macdHist": 1.0001508094043365,
         "flippedAt": "2026-12-03"
       },
       "weekly": {
@@ -2994,7 +2994,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07244,
+          "perYear": 0.07246,
           "worstDrop": -0.35475,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3003,8 +3003,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 57422.93,
-          "perYear": 0.0885,
+          "worth": 57443.04,
+          "perYear": 0.08854,
           "worstVsPutIn": -0.26116,
           "worstOn": "2009-03-09"
         }
@@ -3014,11 +3014,11 @@
       "symbol": "JPM",
       "name": "JPMorgan Chase",
       "class": "equity",
-      "close": 305.29999,
+      "close": 305.29001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.1181067507449463,
+        "macdHist": 2.117399083761705,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -3053,7 +3053,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10437,
+          "perYear": 0.10436,
           "worstDrop": -0.68104,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3062,7 +3062,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 99962.05,
+          "worth": 99958.78,
           "perYear": 0.13742,
           "worstVsPutIn": -0.57038,
           "worstOn": "2009-03-09"
@@ -3191,11 +3191,11 @@
       "symbol": "LIN",
       "name": "Linde",
       "class": "equity",
-      "close": 499.37,
+      "close": 499.12,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.3787974189683672,
+        "macdHist": 1.3610702901301326,
         "flippedAt": "2026-12-14"
       },
       "weekly": {
@@ -3230,7 +3230,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09767,
+          "perYear": 0.09764,
           "worstDrop": -0.5196,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3239,8 +3239,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 79507.2,
-          "perYear": 0.11747,
+          "worth": 79467.39,
+          "perYear": 0.11743,
           "worstVsPutIn": -0.42927,
           "worstOn": "2008-11-20"
         }
@@ -3250,11 +3250,11 @@
       "symbol": "LLY",
       "name": "Eli Lilly",
       "class": "equity",
-      "close": 1326.56006,
+      "close": 1326.72998,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.18368520902350127,
+        "macdHist": 0.19573398395229802,
         "flippedAt": "2026-12-18"
       },
       "weekly": {
@@ -3279,7 +3279,7 @@
           "to": "2026-12-31",
           "trades": 55,
           "winRate": 0.4,
-          "perYear": 0.06622,
+          "perYear": 0.06623,
           "worstDrop": -0.50958,
           "longestLosingStreak": 5,
           "inMarket": 0.60813
@@ -3289,7 +3289,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.18403,
+          "perYear": 0.18404,
           "worstDrop": -0.51959,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3298,8 +3298,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 391669.14,
-          "perYear": 0.25297,
+          "worth": 391719.31,
+          "perYear": 0.25298,
           "worstVsPutIn": -0.37824,
           "worstOn": "2008-10-27"
         }
@@ -3309,11 +3309,11 @@
       "symbol": "LMT",
       "name": "Lockheed Martin",
       "class": "equity",
-      "close": 628.21002,
+      "close": 628.87,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 3.2659104966169004,
+        "macdHist": 3.3127086985795007,
         "flippedAt": "2026-12-24"
       },
       "weekly": {
@@ -3328,7 +3328,7 @@
           "to": "2026-12-31",
           "trades": 68,
           "winRate": 0.45588,
-          "perYear": 0.03736,
+          "perYear": 0.03741,
           "worstDrop": -0.34962,
           "longestLosingStreak": 5,
           "inMarket": 0.60313
@@ -3348,7 +3348,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09482,
+          "perYear": 0.09488,
           "worstDrop": -0.5135,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3357,8 +3357,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 84118.36,
-          "perYear": 0.12241,
+          "worth": 84206.73,
+          "perYear": 0.1225,
           "worstVsPutIn": -0.38653,
           "worstOn": "2009-03-11"
         }
@@ -3368,11 +3368,11 @@
       "symbol": "LOW",
       "name": "Lowe's",
       "class": "equity",
-      "close": 212.64,
+      "close": 212.71001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -0.757049921843598,
+        "macdHist": -0.752085616683748,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -3407,7 +3407,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12009,
+          "perYear": 0.12011,
           "worstDrop": -0.5106,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3416,8 +3416,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 91545.37,
-          "perYear": 0.12979,
+          "worth": 91575.51,
+          "perYear": 0.12982,
           "worstVsPutIn": -0.38809,
           "worstOn": "2009-03-06"
         }
@@ -3427,11 +3427,11 @@
       "symbol": "MA",
       "name": "Mastercard",
       "class": "equity",
-      "close": 663.94,
+      "close": 663.59998,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.319750863212663,
+        "macdHist": 1.2956405498223251,
         "flippedAt": "2026-10-09"
       },
       "weekly": {
@@ -3446,7 +3446,7 @@
           "to": "2026-12-31",
           "trades": 66,
           "winRate": 0.5303,
-          "perYear": 0.06559,
+          "perYear": 0.06557,
           "worstDrop": -0.50644,
           "longestLosingStreak": 8,
           "inMarket": 0.59938
@@ -3456,7 +3456,7 @@
           "to": "2026-12-31",
           "trades": 48,
           "winRate": 0.45833,
-          "perYear": 0.066,
+          "perYear": 0.06597,
           "worstDrop": -0.56156,
           "longestLosingStreak": 9,
           "inMarket": 0.61021
@@ -3466,7 +3466,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.20146,
+          "perYear": 0.20143,
           "worstDrop": -0.62756,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3475,8 +3475,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 236917.19,
-          "perYear": 0.2108,
+          "worth": 236795.86,
+          "perYear": 0.21076,
           "worstVsPutIn": -0.44298,
           "worstOn": "2008-11-20"
         }
@@ -3486,11 +3486,11 @@
       "symbol": "MCD",
       "name": "McDonald's",
       "class": "equity",
-      "close": 288.52499,
+      "close": 288.54999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.2544697650655383,
+        "macdHist": 0.2562424779493364,
         "flippedAt": "2026-10-20"
       },
       "weekly": {
@@ -3505,7 +3505,7 @@
           "to": "2026-12-31",
           "trades": 67,
           "winRate": 0.43284,
-          "perYear": 0.0327,
+          "perYear": 0.03271,
           "worstDrop": -0.30596,
           "longestLosingStreak": 4,
           "inMarket": 0.55437
@@ -3534,8 +3534,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 54690.65,
-          "perYear": 0.08409,
+          "worth": 54695.39,
+          "perYear": 0.0841,
           "worstVsPutIn": -0.14012,
           "worstOn": "2008-01-29"
         }
@@ -3545,11 +3545,11 @@
       "symbol": "MDLZ",
       "name": "Mondelez",
       "class": "equity",
-      "close": 62.8,
+      "close": 62.79,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.07501953778489401,
+        "macdHist": 0.07431045263135827,
         "flippedAt": "2026-12-14"
       },
       "weekly": {
@@ -3593,8 +3593,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 34135.42,
-          "perYear": 0.04002,
+          "worth": 34129.99,
+          "perYear": 0.04,
           "worstVsPutIn": -0.29333,
           "worstOn": "2009-03-05"
         }
@@ -3604,11 +3604,11 @@
       "symbol": "MDT",
       "name": "Medtronic",
       "class": "equity",
-      "close": 92.62,
+      "close": 92.6,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.16145950388247832,
+        "macdHist": 0.1600413335754196,
         "flippedAt": "2026-11-24"
       },
       "weekly": {
@@ -3643,7 +3643,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03194,
+          "perYear": 0.03193,
           "worstDrop": -0.56888,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3652,8 +3652,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 33530.76,
-          "perYear": 0.03829,
+          "worth": 33523.52,
+          "perYear": 0.03827,
           "worstVsPutIn": -0.43152,
           "worstOn": "2009-03-09"
         }
@@ -3663,11 +3663,11 @@
       "symbol": "MET",
       "name": "MetLife",
       "class": "equity",
-      "close": 91.93,
+      "close": 91.92,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.8219376801333791,
+        "macdHist": 0.8212285949798375,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -3711,8 +3711,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 46587.19,
-          "perYear": 0.0694,
+          "worth": 46582.12,
+          "perYear": 0.06939,
           "worstVsPutIn": -0.714,
           "worstOn": "2009-03-05"
         }
@@ -3722,11 +3722,11 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "class": "equity",
-      "close": 703.039978,
+      "close": 703.13,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -0.9316206624838124,
+        "macdHist": -0.9252373361147583,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -3741,7 +3741,7 @@
           "to": "2026-12-31",
           "trades": 52,
           "winRate": 0.46154,
-          "perYear": 0.16654,
+          "perYear": 0.16655,
           "worstDrop": -0.45555,
           "longestLosingStreak": 5,
           "inMarket": 0.61018
@@ -3751,7 +3751,7 @@
           "to": "2026-12-31",
           "trades": 36,
           "winRate": 0.5,
-          "perYear": 0.12942,
+          "perYear": 0.12943,
           "worstDrop": -0.44327,
           "longestLosingStreak": 5,
           "inMarket": 0.61968
@@ -3761,7 +3761,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.26129,
+          "perYear": 0.2613,
           "worstDrop": -0.76736,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3770,8 +3770,8 @@
           "from": "2013-03-08",
           "to": "2026-12-31",
           "putIn": 16600,
-          "worth": 85610.89,
-          "perYear": 0.21499,
+          "worth": 85621.85,
+          "perYear": 0.21501,
           "worstVsPutIn": -0.1686,
           "worstOn": "2022-11-03"
         }
@@ -3781,11 +3781,11 @@
       "symbol": "MMM",
       "name": "3M",
       "class": "equity",
-      "close": 185.61,
+      "close": 185.69,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.3827927199160146,
+        "macdHist": 0.38846540114427497,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -3820,7 +3820,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05258,
+          "perYear": 0.0526,
           "worstDrop": -0.66903,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3829,8 +3829,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 41833.9,
-          "perYear": 0.05937,
+          "worth": 41851.93,
+          "perYear": 0.05941,
           "worstVsPutIn": -0.38661,
           "worstOn": "2009-03-06"
         }
@@ -3840,11 +3840,11 @@
       "symbol": "MO",
       "name": "Altria",
       "class": "equity",
-      "close": 76.56,
+      "close": 76.61,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.12482608224578584,
+        "macdHist": 0.12837150801344538,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -3869,7 +3869,7 @@
           "to": "2026-12-31",
           "trades": 51,
           "winRate": 0.54902,
-          "perYear": 0.02459,
+          "perYear": 0.02463,
           "worstDrop": -0.4094,
           "longestLosingStreak": 8,
           "inMarket": 0.53729
@@ -3879,7 +3879,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.00057,
+          "perYear": -0.00054,
           "worstDrop": -0.81757,
           "longestLosingStreak": 1,
           "inMarket": 1
@@ -3888,8 +3888,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 45779.19,
-          "perYear": 0.06778,
+          "worth": 45809.09,
+          "perYear": 0.06784,
           "worstVsPutIn": -0.70579,
           "worstOn": "2008-03-31"
         }
@@ -3899,11 +3899,11 @@
       "symbol": "MRK",
       "name": "Merck",
       "class": "equity",
-      "close": 137.33,
+      "close": 137.39,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.31996910562776915,
+        "macdHist": 0.3242236165489456,
         "flippedAt": "2026-10-05"
       },
       "weekly": {
@@ -3938,7 +3938,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04802,
+          "perYear": 0.04805,
           "worstDrop": -0.6546,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -3947,8 +3947,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 57847.99,
-          "perYear": 0.08917,
+          "worth": 57873.26,
+          "perYear": 0.08921,
           "worstVsPutIn": -0.40511,
           "worstOn": "2009-03-09"
         }
@@ -3958,11 +3958,11 @@
       "symbol": "MS",
       "name": "Morgan Stanley",
       "class": "equity",
-      "close": 163.39999,
+      "close": 163.47,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.6064133870040678,
+        "macdHist": 0.6113776921639178,
         "flippedAt": "2026-07-29"
       },
       "weekly": {
@@ -3997,7 +3997,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.06202,
+          "perYear": 0.06205,
           "worstDrop": -0.83273,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4006,8 +4006,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 97439.86,
-          "perYear": 0.13521,
+          "worth": 97481.61,
+          "perYear": 0.13525,
           "worstVsPutIn": -0.76489,
           "worstOn": "2008-10-10"
         }
@@ -4017,11 +4017,11 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "class": "equity",
-      "close": 456.98999,
+      "close": 457.31,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 5.155611677579165,
+        "macdHist": 5.178303111577325,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -4056,7 +4056,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14674,
+          "perYear": 0.14678,
           "worstDrop": -0.58618,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4065,8 +4065,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 189558.88,
-          "perYear": 0.19202,
+          "worth": 189691.62,
+          "perYear": 0.19208,
           "worstVsPutIn": -0.38652,
           "worstOn": "2009-03-09"
         }
@@ -4076,11 +4076,11 @@
       "symbol": "NEE",
       "name": "NextEra Energy",
       "class": "equity",
-      "close": 82.24,
+      "close": 82.25,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.23502707944466295,
+        "macdHist": 0.23573616459820496,
         "flippedAt": "2026-12-10"
       },
       "weekly": {
@@ -4115,7 +4115,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0848,
+          "perYear": 0.08481,
           "worstDrop": -0.48897,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4124,8 +4124,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 68269.95,
-          "perYear": 0.10401,
+          "worth": 68278.25,
+          "perYear": 0.10402,
           "worstVsPutIn": -0.41259,
           "worstOn": "2008-10-10"
         }
@@ -4135,11 +4135,11 @@
       "symbol": "NFLX",
       "name": "Netflix",
       "class": "equity",
-      "close": 62.33,
+      "close": 62.34,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.29052234460523213,
+        "macdHist": 0.2912314297587678,
         "flippedAt": "2026-12-23"
       },
       "weekly": {
@@ -4154,7 +4154,7 @@
           "to": "2026-12-31",
           "trades": 70,
           "winRate": 0.54286,
-          "perYear": 0.19746,
+          "perYear": 0.19747,
           "worstDrop": -0.54563,
           "longestLosingStreak": 5,
           "inMarket": 0.56708
@@ -4164,7 +4164,7 @@
           "to": "2026-12-31",
           "trades": 47,
           "winRate": 0.55319,
-          "perYear": 0.25138,
+          "perYear": 0.25139,
           "worstDrop": -0.60031,
           "longestLosingStreak": 4,
           "inMarket": 0.60333
@@ -4174,7 +4174,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.31347,
+          "perYear": 0.31348,
           "worstDrop": -0.8199,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4183,8 +4183,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 561304.98,
-          "perYear": 0.28316,
+          "worth": 561395.03,
+          "perYear": 0.28317,
           "worstVsPutIn": -0.38263,
           "worstOn": "2008-10-27"
         }
@@ -4194,11 +4194,11 @@
       "symbol": "NKE",
       "name": "Nike",
       "class": "equity",
-      "close": 32.445,
+      "close": 32.44,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.07933667239957742,
+        "macdHist": 0.07898212982281272,
         "flippedAt": "2026-11-17"
       },
       "weekly": {
@@ -4233,7 +4233,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.0369,
+          "perYear": 0.03689,
           "worstDrop": -0.82114,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4242,8 +4242,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 19687.69,
-          "perYear": -0.01606,
+          "worth": 19684.66,
+          "perYear": -0.01608,
           "worstVsPutIn": -0.33453,
           "worstOn": "2009-03-09"
         }
@@ -4253,11 +4253,11 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "class": "equity",
-      "close": 134.78,
+      "close": 134.85001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.56827114096739,
+        "macdHist": 2.5732354461272404,
         "flippedAt": "2026-10-14"
       },
       "weekly": {
@@ -4292,7 +4292,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.30824,
+          "perYear": 0.30828,
           "worstDrop": -0.83729,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4301,8 +4301,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 3840341.89,
-          "perYear": 0.44796,
+          "worth": 3842336.71,
+          "perYear": 0.448,
           "worstVsPutIn": -0.64934,
           "worstOn": "2008-11-20"
         }
@@ -4312,11 +4312,11 @@
       "symbol": "ORCL",
       "name": "Oracle",
       "class": "equity",
-      "close": 111.019997,
+      "close": 111.040001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.32406561692975167,
+        "macdHist": 0.3254840708708681,
         "flippedAt": "2026-12-17"
       },
       "weekly": {
@@ -4331,7 +4331,7 @@
           "to": "2026-12-31",
           "trades": 79,
           "winRate": 0.40506,
-          "perYear": 0.01357,
+          "perYear": 0.01358,
           "worstDrop": -0.46375,
           "longestLosingStreak": 9,
           "inMarket": 0.5425
@@ -4341,7 +4341,7 @@
           "to": "2026-12-31",
           "trades": 62,
           "winRate": 0.40323,
-          "perYear": -0.01755,
+          "perYear": -0.01754,
           "worstDrop": -0.48206,
           "longestLosingStreak": 7,
           "inMarket": 0.56604
@@ -4351,7 +4351,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.09329,
+          "perYear": 0.0933,
           "worstDrop": -0.71127,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4360,8 +4360,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 60129.5,
-          "perYear": 0.09266,
+          "worth": 60140.34,
+          "perYear": 0.09267,
           "worstVsPutIn": -0.28458,
           "worstOn": "2009-03-09"
         }
@@ -4371,11 +4371,11 @@
       "symbol": "PEP",
       "name": "PepsiCo",
       "class": "equity",
-      "close": 139.22,
+      "close": 139.25999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.37925069978520454,
+        "macdHist": 0.3820863313141779,
         "flippedAt": "2026-12-08"
       },
       "weekly": {
@@ -4410,7 +4410,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03112,
+          "perYear": 0.03114,
           "worstDrop": -0.42428,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4419,8 +4419,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 32636.87,
-          "perYear": 0.03567,
+          "worth": 32646.25,
+          "perYear": 0.03569,
           "worstVsPutIn": -0.27742,
           "worstOn": "2009-03-09"
         }
@@ -4430,11 +4430,11 @@
       "symbol": "PFE",
       "name": "Pfizer",
       "class": "equity",
-      "close": 26.405,
+      "close": 26.41,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.10263543595997504,
+        "macdHist": 0.10298997853673653,
         "flippedAt": "2026-11-17"
       },
       "weekly": {
@@ -4469,7 +4469,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.00858,
+          "perYear": 0.00859,
           "worstDrop": -0.64751,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4478,8 +4478,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 22925,
-          "perYear": 0.00011,
+          "worth": 22929.35,
+          "perYear": 0.00013,
           "worstVsPutIn": -0.37087,
           "worstOn": "2009-03-02"
         }
@@ -4489,11 +4489,11 @@
       "symbol": "PG",
       "name": "Procter & Gamble",
       "class": "equity",
-      "close": 172.56,
+      "close": 172.63,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": -0.371667316281866,
+        "macdHist": -0.36670372020716013,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
@@ -4508,7 +4508,7 @@
           "to": "2026-12-31",
           "trades": 68,
           "winRate": 0.44118,
-          "perYear": 0.01291,
+          "perYear": 0.01294,
           "worstDrop": -0.27454,
           "longestLosingStreak": 6,
           "inMarket": 0.57625
@@ -4518,7 +4518,7 @@
           "to": "2026-12-31",
           "trades": 52,
           "winRate": 0.46154,
-          "perYear": 0.00263,
+          "perYear": 0.00265,
           "worstDrop": -0.34344,
           "longestLosingStreak": 6,
           "inMarket": 0.55354
@@ -4528,7 +4528,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04533,
+          "perYear": 0.04535,
           "worstDrop": -0.40833,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4537,8 +4537,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 43904.07,
-          "perYear": 0.06389,
+          "worth": 43921.88,
+          "perYear": 0.06393,
           "worstVsPutIn": -0.31315,
           "worstOn": "2009-03-09"
         }
@@ -4548,11 +4548,11 @@
       "symbol": "PLTR",
       "name": "Palantir",
       "class": "equity",
-      "close": 210.44,
+      "close": 210.53999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.559848391823687,
+        "macdHist": 1.5669385342738114,
         "flippedAt": "2026-12-01"
       },
       "weekly": {
@@ -4567,7 +4567,7 @@
           "to": "2026-12-31",
           "trades": 20,
           "winRate": 0.4,
-          "perYear": 0.32666,
+          "perYear": 0.32678,
           "worstDrop": -0.47832,
           "longestLosingStreak": 4,
           "inMarket": 0.52516
@@ -4577,7 +4577,7 @@
           "to": "2026-12-31",
           "trades": 17,
           "winRate": 0.41176,
-          "perYear": 0.06942,
+          "perYear": 0.06952,
           "worstDrop": -0.55254,
           "longestLosingStreak": 4,
           "inMarket": 0.53683
@@ -4587,7 +4587,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.52634,
+          "perYear": 0.52647,
           "worstDrop": -0.79145,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4596,8 +4596,8 @@
           "from": "2021-07-19",
           "to": "2026-12-31",
           "putIn": 6600,
-          "worth": 67149.43,
-          "perYear": 0.92639,
+          "worth": 67181.34,
+          "perYear": 0.92661,
           "worstVsPutIn": -0.6121,
           "worstOn": "2022-05-11"
         }
@@ -4607,11 +4607,11 @@
       "symbol": "PM",
       "name": "Philip Morris International",
       "class": "equity",
-      "close": 183.73,
+      "close": 183.75,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.0963590314024874,
+        "macdHist": 1.0977772017095457,
         "flippedAt": "2026-11-09"
       },
       "weekly": {
@@ -4655,8 +4655,8 @@
           "from": "2008-12-30",
           "to": "2026-12-31",
           "putIn": 21700,
-          "worth": 47923.64,
-          "perYear": 0.08137,
+          "worth": 47928.85,
+          "perYear": 0.08138,
           "worstVsPutIn": -0.1836,
           "worstOn": "2020-03-23"
         }
@@ -4666,11 +4666,11 @@
       "symbol": "PYPL",
       "name": "PayPal",
       "class": "equity",
-      "close": 54.47,
+      "close": 54.48,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.14794668081400253,
+        "macdHist": 0.14865576596753194,
         "flippedAt": "2026-12-14"
       },
       "weekly": {
@@ -4705,7 +4705,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03104,
+          "perYear": 0.03106,
           "worstDrop": -0.87333,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4714,8 +4714,8 @@
           "from": "2016-04-20",
           "to": "2026-12-31",
           "putIn": 12900,
-          "worth": 9494.96,
-          "perYear": -0.05803,
+          "worth": 9496.71,
+          "perYear": -0.05799,
           "worstVsPutIn": -0.4928,
           "worstOn": "2026-02-12"
         }
@@ -4725,11 +4725,11 @@
       "symbol": "QCOM",
       "name": "Qualcomm",
       "class": "equity",
-      "close": 158.28999,
+      "close": 158.28,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.2988266535777011,
+        "macdHist": 0.29811827750934117,
         "flippedAt": "2026-10-14"
       },
       "weekly": {
@@ -4773,7 +4773,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 51743.68,
+          "worth": 51740.41,
           "perYear": 0.07904,
           "worstVsPutIn": -0.33086,
           "worstOn": "2008-11-20"
@@ -4784,11 +4784,11 @@
       "symbol": "RTX",
       "name": "RTX",
       "class": "equity",
-      "close": 207.67,
+      "close": 207.66,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.5567531899549465,
+        "macdHist": 0.556044104801392,
         "flippedAt": "2026-10-16"
       },
       "weekly": {
@@ -4803,7 +4803,7 @@
           "to": "2026-12-31",
           "trades": 73,
           "winRate": 0.38356,
-          "perYear": 0.03689,
+          "perYear": 0.03688,
           "worstDrop": -0.3099,
           "longestLosingStreak": 7,
           "inMarket": 0.58813
@@ -4832,7 +4832,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 72145.82,
+          "worth": 72142.35,
           "perYear": 0.1089,
           "worstVsPutIn": -0.37954,
           "worstOn": "2009-03-09"
@@ -4843,11 +4843,11 @@
       "symbol": "SBUX",
       "name": "Starbucks",
       "class": "equity",
-      "close": 105.68,
+      "close": 105.71,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.43661427806870434,
+        "macdHist": 0.4387415335292925,
         "flippedAt": "2026-12-16"
       },
       "weekly": {
@@ -4882,7 +4882,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12265,
+          "perYear": 0.12267,
           "worstDrop": -0.69166,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4891,8 +4891,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 85755.33,
-          "perYear": 0.1241,
+          "worth": 85779.68,
+          "perYear": 0.12412,
           "worstVsPutIn": -0.57242,
           "worstOn": "2008-11-20"
         }
@@ -4902,11 +4902,11 @@
       "symbol": "SCHW",
       "name": "Charles Schwab",
       "class": "equity",
-      "close": 92.24,
+      "close": 92.25,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.15421891969815404,
+        "macdHist": 0.15492800485168345,
         "flippedAt": "2026-12-08"
       },
       "weekly": {
@@ -4921,7 +4921,7 @@
           "to": "2026-12-31",
           "trades": 67,
           "winRate": 0.40299,
-          "perYear": 0.04938,
+          "perYear": 0.04939,
           "worstDrop": -0.44568,
           "longestLosingStreak": 9,
           "inMarket": 0.56063
@@ -4941,7 +4941,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.07209,
+          "perYear": 0.0721,
           "worstDrop": -0.58654,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -4950,8 +4950,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 71404.04,
-          "perYear": 0.10799,
+          "worth": 71411.78,
+          "perYear": 0.108,
           "worstVsPutIn": -0.4185,
           "worstOn": "2009-03-05"
         }
@@ -4961,11 +4961,11 @@
       "symbol": "SO",
       "name": "Southern Company",
       "class": "equity",
-      "close": 92.62,
+      "close": 92.63,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.13005998992592221,
+        "macdHist": 0.13076907507946423,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -5009,8 +5009,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 42520.46,
-          "perYear": 0.0609,
+          "worth": 42525.05,
+          "perYear": 0.06091,
           "worstVsPutIn": -0.24764,
           "worstOn": "2009-03-12"
         }
@@ -5020,11 +5020,11 @@
       "symbol": "SPG",
       "name": "Simon Property Group",
       "class": "equity",
-      "close": 218.42,
+      "close": 218.39999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -0.21342090999583263,
+        "macdHist": -0.2148397893880356,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -5068,8 +5068,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 42331.57,
-          "perYear": 0.06048,
+          "worth": 42327.69,
+          "perYear": 0.06047,
           "worstVsPutIn": -0.62574,
           "worstOn": "2009-03-06"
         }
@@ -5079,11 +5079,11 @@
       "symbol": "T",
       "name": "AT&T",
       "class": "equity",
-      "close": 24.295,
+      "close": 24.27,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.14548150891500417,
+        "macdHist": 0.1437087960311807,
         "flippedAt": "2026-11-27"
       },
       "weekly": {
@@ -5098,7 +5098,7 @@
           "to": "2026-12-31",
           "trades": 71,
           "winRate": 0.3662,
-          "perYear": -0.04438,
+          "perYear": -0.04443,
           "worstDrop": -0.69763,
           "longestLosingStreak": 7,
           "inMarket": 0.47917
@@ -5108,7 +5108,7 @@
           "to": "2026-12-31",
           "trades": 52,
           "winRate": 0.32692,
-          "perYear": -0.04448,
+          "perYear": -0.04453,
           "worstDrop": -0.71004,
           "longestLosingStreak": 7,
           "inMarket": 0.46833
@@ -5118,7 +5118,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 0,
-          "perYear": -0.00942,
+          "perYear": -0.00947,
           "worstDrop": -0.59034,
           "longestLosingStreak": 1,
           "inMarket": 1
@@ -5127,8 +5127,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 24002.95,
-          "perYear": 0.00488,
+          "worth": 23978.25,
+          "perYear": 0.00478,
           "worstVsPutIn": -0.42892,
           "worstOn": "2023-07-18"
         }
@@ -5138,11 +5138,11 @@
       "symbol": "TGT",
       "name": "Target",
       "class": "equity",
-      "close": 157.0099945,
+      "close": 156.95,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -0.7866437338604726,
+        "macdHist": -0.7908978547848133,
         "flippedAt": "2026-12-15"
       },
       "weekly": {
@@ -5177,7 +5177,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.05166,
+          "perYear": 0.05164,
           "worstDrop": -0.68587,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5186,8 +5186,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 47662.38,
-          "perYear": 0.0715,
+          "worth": 47644.16,
+          "perYear": 0.07147,
           "worstVsPutIn": -0.46493,
           "worstOn": "2008-11-19"
         }
@@ -5197,11 +5197,11 @@
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific",
       "class": "equity",
-      "close": 720.41998,
+      "close": 720.35999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 2.476884828344004,
+        "macdHist": 2.4726310265079467,
         "flippedAt": "2026-05-28"
       },
       "weekly": {
@@ -5236,7 +5236,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14207,
+          "perYear": 0.14206,
           "worstDrop": -0.53907,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5245,7 +5245,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 142698.81,
+          "worth": 142686.92,
           "perYear": 0.16795,
           "worstVsPutIn": -0.475,
           "worstOn": "2008-11-20"
@@ -5256,11 +5256,11 @@
       "symbol": "TMUS",
       "name": "T-Mobile US",
       "class": "equity",
-      "close": 168.78999,
+      "close": 168.82001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.0497181586921158,
+        "macdHist": 1.0518468323230177,
         "flippedAt": "2026-12-21"
       },
       "weekly": {
@@ -5275,7 +5275,7 @@
           "to": "2026-12-31",
           "trades": 69,
           "winRate": 0.47826,
-          "perYear": 0.02592,
+          "perYear": 0.02593,
           "worstDrop": -0.52967,
           "longestLosingStreak": 6,
           "inMarket": 0.5744
@@ -5285,7 +5285,7 @@
           "to": "2026-12-31",
           "trades": 45,
           "winRate": 0.4,
-          "perYear": 0.06181,
+          "perYear": 0.06182,
           "worstDrop": -0.4913,
           "longestLosingStreak": 5,
           "inMarket": 0.57398
@@ -5295,7 +5295,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08295,
+          "perYear": 0.08296,
           "worstDrop": -0.74668,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5304,8 +5304,8 @@
           "from": "2008-02-04",
           "to": "2026-12-31",
           "putIn": 22700,
-          "worth": 91982.91,
-          "perYear": 0.13219,
+          "worth": 91999.27,
+          "perYear": 0.13221,
           "worstVsPutIn": -0.57436,
           "worstOn": "2009-11-10"
         }
@@ -5315,11 +5315,11 @@
       "symbol": "TSLA",
       "name": "Tesla",
       "class": "equity",
-      "close": 389.78,
+      "close": 389.98999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.6107001189790442,
+        "macdHist": 1.6255901981180425,
         "flippedAt": "2026-12-07"
       },
       "weekly": {
@@ -5354,7 +5354,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.41432,
+          "perYear": 0.41436,
           "worstDrop": -0.73632,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5363,8 +5363,8 @@
           "from": "2011-04-13",
           "to": "2026-12-31",
           "putIn": 18900,
-          "worth": 709202.95,
-          "perYear": 0.39841,
+          "worth": 709585.02,
+          "perYear": 0.39847,
           "worstVsPutIn": -0.21657,
           "worstOn": "2011-08-22"
         }
@@ -5374,11 +5374,11 @@
       "symbol": "TXN",
       "name": "Texas Instruments",
       "class": "equity",
-      "close": 283.75,
+      "close": 283.62,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.4158953025948082,
+        "macdHist": 0.40667719559897675,
         "flippedAt": "2026-11-05"
       },
       "weekly": {
@@ -5413,7 +5413,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.12191,
+          "perYear": 0.12189,
           "worstDrop": -0.59642,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5422,8 +5422,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 119935.36,
-          "perYear": 0.15311,
+          "worth": 119880.41,
+          "perYear": 0.15307,
           "worstVsPutIn": -0.48354,
           "worstOn": "2008-11-20"
         }
@@ -5433,11 +5433,11 @@
       "symbol": "UNH",
       "name": "UnitedHealth",
       "class": "equity",
-      "close": 349.89499,
+      "close": 350.10001,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.4002676882028595,
+        "macdHist": 2.4148053520204753,
         "flippedAt": "2026-11-18"
       },
       "weekly": {
@@ -5472,7 +5472,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.10253,
+          "perYear": 0.10256,
           "worstDrop": -0.72368,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5481,8 +5481,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 91994.71,
-          "perYear": 0.13022,
+          "worth": 92048.62,
+          "perYear": 0.13027,
           "worstVsPutIn": -0.52069,
           "worstOn": "2008-11-20"
         }
@@ -5492,11 +5492,11 @@
       "symbol": "UNP",
       "name": "Union Pacific",
       "class": "equity",
-      "close": 288.79999,
+      "close": 288.76999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 1.6502940157010548,
+        "macdHist": 1.648166760240517,
         "flippedAt": "2026-11-20"
       },
       "weekly": {
@@ -5531,7 +5531,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.1231,
+          "perYear": 0.12309,
           "worstDrop": -0.59928,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5540,8 +5540,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 81796.81,
-          "perYear": 0.11996,
+          "worth": 81788.32,
+          "perYear": 0.11995,
           "worstVsPutIn": -0.44733,
           "worstOn": "2009-03-09"
         }
@@ -5551,11 +5551,11 @@
       "symbol": "UPS",
       "name": "United Parcel Service",
       "class": "equity",
-      "close": 114.07,
+      "close": 114.050003,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.44745769373119515,
+        "macdHist": 0.44603973614966697,
         "flippedAt": "2026-12-29"
       },
       "weekly": {
@@ -5570,7 +5570,7 @@
           "to": "2026-12-31",
           "trades": 71,
           "winRate": 0.38028,
-          "perYear": -0.01735,
+          "perYear": -0.01736,
           "worstDrop": -0.63557,
           "longestLosingStreak": 9,
           "inMarket": 0.51313
@@ -5590,7 +5590,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.02362,
+          "perYear": 0.02361,
           "worstDrop": -0.64422,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5599,8 +5599,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 27156.97,
-          "perYear": 0.01747,
+          "worth": 27152.21,
+          "perYear": 0.01745,
           "worstVsPutIn": -0.36708,
           "worstOn": "2009-03-09"
         }
@@ -5610,11 +5610,11 @@
       "symbol": "USB",
       "name": "U.S. Bancorp",
       "class": "equity",
-      "close": 51.66,
+      "close": 51.65,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.29342780210503694,
+        "macdHist": 0.29271871695151375,
         "flippedAt": "2026-11-19"
       },
       "weekly": {
@@ -5649,7 +5649,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.02331,
+          "perYear": 0.0233,
           "worstDrop": -0.76783,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5658,8 +5658,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 31541.34,
-          "perYear": 0.03233,
+          "worth": 31535.24,
+          "perYear": 0.03231,
           "worstVsPutIn": -0.67241,
           "worstOn": "2009-03-06"
         }
@@ -5669,11 +5669,11 @@
       "symbol": "V",
       "name": "Visa",
       "class": "equity",
-      "close": 434.13,
+      "close": 434.23999,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.7959390378259616,
+        "macdHist": 0.8037382654296152,
         "flippedAt": "2026-12-02"
       },
       "weekly": {
@@ -5688,7 +5688,7 @@
           "to": "2026-12-31",
           "trades": 60,
           "winRate": 0.5,
-          "perYear": 0.07537,
+          "perYear": 0.07539,
           "worstDrop": -0.40358,
           "longestLosingStreak": 5,
           "inMarket": 0.62182
@@ -5698,7 +5698,7 @@
           "to": "2026-12-31",
           "trades": 44,
           "winRate": 0.45455,
-          "perYear": 0.07035,
+          "perYear": 0.07037,
           "worstDrop": -0.45777,
           "longestLosingStreak": 6,
           "inMarket": 0.61895
@@ -5708,7 +5708,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.21404,
+          "perYear": 0.21406,
           "worstDrop": -0.36365,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5717,8 +5717,8 @@
           "from": "2009-01-02",
           "to": "2026-12-31",
           "putIn": 21600,
-          "worth": 165415,
-          "perYear": 0.19761,
+          "worth": 165456.91,
+          "perYear": 0.19763,
           "worstVsPutIn": -0.19921,
           "worstOn": "2009-01-20"
         }
@@ -5728,11 +5728,11 @@
       "symbol": "VZ",
       "name": "Verizon",
       "class": "equity",
-      "close": 51.14,
+      "close": 51.16,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.16423891377343924,
+        "macdHist": 0.16565708408049162,
         "flippedAt": "2026-11-04"
       },
       "weekly": {
@@ -5747,7 +5747,7 @@
           "to": "2026-12-31",
           "trades": 76,
           "winRate": 0.31579,
-          "perYear": -0.04247,
+          "perYear": -0.04245,
           "worstDrop": -0.68151,
           "longestLosingStreak": 14,
           "inMarket": 0.50208
@@ -5757,7 +5757,7 @@
           "to": "2026-12-31",
           "trades": 54,
           "winRate": 0.2963,
-          "perYear": -0.03495,
+          "perYear": -0.03493,
           "worstDrop": -0.62789,
           "longestLosingStreak": 7,
           "inMarket": 0.46021
@@ -5767,7 +5767,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.01262,
+          "perYear": 0.01264,
           "worstDrop": -0.50588,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5776,8 +5776,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 27251.64,
-          "perYear": 0.01782,
+          "worth": 27262.3,
+          "perYear": 0.01786,
           "worstVsPutIn": -0.32678,
           "worstOn": "2008-10-24"
         }
@@ -5787,11 +5787,11 @@
       "symbol": "WFC",
       "name": "Wells Fargo",
       "class": "equity",
-      "close": 78.040001,
+      "close": 78.059998,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 0.4828167261632841,
+        "macdHist": 0.48423468374481216,
         "flippedAt": "2026-12-24"
       },
       "weekly": {
@@ -5806,7 +5806,7 @@
           "to": "2026-12-31",
           "trades": 71,
           "winRate": 0.39437,
-          "perYear": 0.01597,
+          "perYear": 0.01598,
           "worstDrop": -0.58053,
           "longestLosingStreak": 9,
           "inMarket": 0.57125
@@ -5826,7 +5826,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.04651,
+          "perYear": 0.04653,
           "worstDrop": -0.79598,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5835,8 +5835,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 44221.66,
-          "perYear": 0.06456,
+          "worth": 44232.99,
+          "perYear": 0.06458,
           "worstVsPutIn": -0.69079,
           "worstOn": "2009-03-05"
         }
@@ -5846,11 +5846,11 @@
       "symbol": "WMT",
       "name": "Walmart",
       "class": "equity",
-      "close": 123.19,
+      "close": 123.21,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 0.2982828821972324,
+        "macdHist": 0.29970105250429113,
         "flippedAt": "2026-12-14"
       },
       "weekly": {
@@ -5885,7 +5885,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.11322,
+          "perYear": 0.11323,
           "worstDrop": -0.37637,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5894,8 +5894,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 97709.13,
-          "perYear": 0.13545,
+          "worth": 97724.99,
+          "perYear": 0.13546,
           "worstVsPutIn": -0.13831,
           "worstOn": "2009-02-04"
         }
@@ -5905,11 +5905,11 @@
       "symbol": "XOM",
       "name": "Exxon Mobil",
       "class": "equity",
-      "close": 163.52,
+      "close": 163.73,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 1.9217291008826405,
+        "macdHist": 1.9366198891067574,
         "flippedAt": "2026-12-22"
       },
       "weekly": {
@@ -5924,7 +5924,7 @@
           "to": "2026-12-31",
           "trades": 67,
           "winRate": 0.37313,
-          "perYear": 0.02593,
+          "perYear": 0.026,
           "worstDrop": -0.41149,
           "longestLosingStreak": 8,
           "inMarket": 0.50667
@@ -5944,7 +5944,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.03236,
+          "perYear": 0.03243,
           "worstDrop": -0.6987,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -5953,8 +5953,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 46332.81,
-          "perYear": 0.06889,
+          "worth": 46392.31,
+          "perYear": 0.06901,
           "worstVsPutIn": -0.60672,
           "worstOn": "2020-03-23"
         }
@@ -5964,11 +5964,11 @@
       "symbol": "QQQ",
       "name": "Nasdaq 100 (QQQ)",
       "class": "index",
-      "close": 662.46997,
+      "close": 662.52002,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": 2.201446147439166,
+        "macdHist": 2.204995118632559,
         "flippedAt": "2026-10-14"
       },
       "weekly": {
@@ -6003,7 +6003,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.14369,
+          "perYear": 0.1437,
           "worstDrop": -0.51351,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -6012,7 +6012,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 149818.61,
+          "worth": 149829.93,
           "perYear": 0.1721,
           "worstVsPutIn": -0.42564,
           "worstOn": "2008-11-20"
@@ -6023,11 +6023,11 @@
       "symbol": "SPY",
       "name": "S&P 500 (SPY)",
       "class": "index",
-      "close": 723.090027,
+      "close": 723.40997,
       "asOf": "2026-12-31",
       "daily": {
         "trend": 1,
-        "macdHist": 2.8914912318644053,
+        "macdHist": 2.914177914991986,
         "flippedAt": "2026-12-23"
       },
       "weekly": {
@@ -6042,7 +6042,7 @@
           "to": "2026-12-31",
           "trades": 82,
           "winRate": 0.45122,
-          "perYear": 0.04864,
+          "perYear": 0.04866,
           "worstDrop": -0.18713,
           "longestLosingStreak": 4,
           "inMarket": 0.61604
@@ -6062,7 +6062,7 @@
           "to": "2026-12-31",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.08658,
+          "perYear": 0.0866,
           "worstDrop": -0.55214,
           "longestLosingStreak": 0,
           "inMarket": 1
@@ -6071,8 +6071,8 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 78989.92,
-          "perYear": 0.1169,
+          "worth": 79024.87,
+          "perYear": 0.11694,
           "worstVsPutIn": -0.41795,
           "worstOn": "2008-11-20"
         }
@@ -6082,11 +6082,11 @@
       "symbol": "GLD",
       "name": "Gold (SPDR Gold Shares)",
       "class": "metal",
-      "close": 326.91,
+      "close": 326.88,
       "asOf": "2026-12-31",
       "daily": {
         "trend": -1,
-        "macdHist": -0.5837410201810815,
+        "macdHist": -0.5858682756416691,
         "flippedAt": "2026-12-29"
       },
       "weekly": {
@@ -6130,7 +6130,7 @@
           "from": "2007-12-03",
           "to": "2026-12-31",
           "putIn": 22900,
-          "worth": 53357.29,
+          "worth": 53352.39,
           "perYear": 0.08184,
           "worstVsPutIn": -0.18474,
           "worstOn": "2008-10-23"
@@ -6200,11 +6200,11 @@
       "symbol": "BTC/USD",
       "name": "Bitcoin",
       "class": "crypto",
-      "close": 49382.95,
-      "asOf": "2026-12-31",
+      "close": 47381.01,
+      "asOf": "2027-01-01",
       "daily": {
         "trend": -1,
-        "macdHist": 877.1181758191208,
+        "macdHist": 621.4043331016962,
         "flippedAt": "2026-10-29"
       },
       "weekly": {
@@ -6216,40 +6216,40 @@
       "backtest": {
         "candles": {
           "from": "2018-03-16",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 43,
           "winRate": 0.4186,
-          "perYear": 0.24406,
+          "perYear": 0.24397,
           "worstDrop": -0.58279,
           "longestLosingStreak": 5,
-          "inMarket": 0.50358
+          "inMarket": 0.50342
         },
         "ha": {
           "from": "2018-03-16",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 27,
           "winRate": 0.48148,
-          "perYear": 0.26981,
+          "perYear": 0.26972,
           "worstDrop": -0.55042,
           "longestLosingStreak": 3,
-          "inMarket": 0.52505
+          "inMarket": 0.52489
         },
         "hold": {
           "from": "2018-03-16",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.22552,
+          "perYear": 0.21969,
           "worstDrop": -0.76631,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2018-03-16",
-          "to": "2026-12-31",
-          "putIn": 10600,
-          "worth": 31716.72,
-          "perYear": 0.23811,
+          "to": "2027-01-01",
+          "putIn": 10700,
+          "worth": 30526.8,
+          "perYear": 0.22908,
           "worstVsPutIn": -0.52157,
           "worstOn": "2018-12-15"
         }
@@ -6259,11 +6259,11 @@
       "symbol": "ETH/USD",
       "name": "Ethereum",
       "class": "crypto",
-      "close": 1599.62,
-      "asOf": "2026-12-31",
+      "close": 1550.28,
+      "asOf": "2027-01-01",
       "daily": {
         "trend": -1,
-        "macdHist": 18.182547673878236,
+        "macdHist": 12.856179367428695,
         "flippedAt": "2026-10-08"
       },
       "weekly": {
@@ -6275,40 +6275,40 @@
       "backtest": {
         "candles": {
           "from": "2018-08-05",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 42,
           "winRate": 0.5,
-          "perYear": 0.3534,
+          "perYear": 0.35327,
           "worstDrop": -0.52437,
           "longestLosingStreak": 4,
-          "inMarket": 0.46477
+          "inMarket": 0.46462
         },
         "ha": {
           "from": "2018-08-05",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 24,
           "winRate": 0.58333,
-          "perYear": 0.51435,
+          "perYear": 0.51414,
           "worstDrop": -0.55616,
           "longestLosingStreak": 3,
-          "inMarket": 0.49348
+          "inMarket": 0.49332
         },
         "hold": {
           "from": "2018-08-05",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.17661,
+          "perYear": 0.17217,
           "worstDrop": -0.79544,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2018-08-05",
-          "to": "2026-12-31",
-          "putIn": 10100,
-          "worth": 29037.85,
-          "perYear": 0.24207,
+          "to": "2027-01-01",
+          "putIn": 10200,
+          "worth": 28239,
+          "perYear": 0.23479,
           "worstVsPutIn": -0.59637,
           "worstOn": "2018-12-14"
         }
@@ -6318,11 +6318,11 @@
       "symbol": "PAXG/USD",
       "name": "Gold (PAXG)",
       "class": "crypto",
-      "close": 3560.31006,
-      "asOf": "2026-12-31",
+      "close": 3551.43994,
+      "asOf": "2027-01-01",
       "daily": {
         "trend": -1,
-        "macdHist": -6.10546411185598,
+        "macdHist": -4.941745842970704,
         "flippedAt": "2026-11-12"
       },
       "weekly": {
@@ -6334,40 +6334,40 @@
       "backtest": {
         "candles": {
           "from": "2022-11-24",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 23,
           "winRate": 0.47826,
-          "perYear": 0.07428,
+          "perYear": 0.07423,
           "worstDrop": -0.25362,
           "longestLosingStreak": 4,
-          "inMarket": 0.55037
+          "inMarket": 0.55
         },
         "ha": {
           "from": "2022-11-24",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 11,
           "winRate": 0.90909,
-          "perYear": 0.18846,
+          "perYear": 0.18832,
           "worstDrop": -0.1432,
           "longestLosingStreak": 1,
-          "inMarket": 0.51835
+          "inMarket": 0.518
         },
         "hold": {
           "from": "2022-11-24",
-          "to": "2026-12-31",
+          "to": "2027-01-01",
           "trades": 1,
           "winRate": 1,
-          "perYear": 0.18978,
+          "perYear": 0.18892,
           "worstDrop": -0.36643,
           "longestLosingStreak": 0,
           "inMarket": 1
         },
         "monthly": {
           "from": "2022-11-24",
-          "to": "2026-12-31",
-          "putIn": 5000,
-          "worth": 6744.93,
-          "perYear": 0.14439,
+          "to": "2027-01-01",
+          "putIn": 5100,
+          "worth": 6827.78,
+          "perYear": 0.14296,
           "worstVsPutIn": -0.03003,
           "worstOn": "2023-10-03"
         }
